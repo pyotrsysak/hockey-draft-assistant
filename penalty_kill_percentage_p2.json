@@ -1,0 +1,100 @@
+{
+  "sport": "Men's Ice Hockey",
+  "title": "Penalty Killing Percentage",
+  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "page": 2,
+  "pages": 2,
+  "data": [
+    {
+      "Rank": "51",
+      "Team": "Northern Mich.",
+      "Opp PPG": "20",
+      "Opp PP Att.": "82",
+      "Pct.": ".756"
+    },
+    {
+      "Rank": "52",
+      "Team": "Vermont",
+      "Opp PPG": "15",
+      "Opp PP Att.": "61",
+      "Pct.": ".754"
+    },
+    {
+      "Rank": "53",
+      "Team": "Lake Superior St.",
+      "Opp PPG": "19",
+      "Opp PP Att.": "75",
+      "Pct.": ".747"
+    },
+    {
+      "Rank": "54",
+      "Team": "Rensselaer",
+      "Opp PPG": "16",
+      "Opp PP Att.": "63",
+      "Pct.": ".746"
+    },
+    {
+      "Rank": "55",
+      "Team": "Ferris St.",
+      "Opp PPG": "25",
+      "Opp PP Att.": "98",
+      "Pct.": ".745"
+    },
+    {
+      "Rank": "56",
+      "Team": "Alas. Anchorage",
+      "Opp PPG": "16",
+      "Opp PP Att.": "60",
+      "Pct.": ".733"
+    },
+    {
+      "Rank": "57",
+      "Team": "St. Cloud St.",
+      "Opp PPG": "18",
+      "Opp PP Att.": "66",
+      "Pct.": ".727"
+    },
+    {
+      "Rank": "58",
+      "Team": "Brown",
+      "Opp PPG": "17",
+      "Opp PP Att.": "62",
+      "Pct.": ".726"
+    },
+    {
+      "Rank": "59",
+      "Team": "Omaha",
+      "Opp PPG": "23",
+      "Opp PP Att.": "82",
+      "Pct.": ".720"
+    },
+    {
+      "Rank": "60",
+      "Team": "Lindenwood",
+      "Opp PPG": "23",
+      "Opp PP Att.": "79",
+      "Pct.": ".709"
+    },
+    {
+      "Rank": "61",
+      "Team": "St. Lawrence",
+      "Opp PPG": "21",
+      "Opp PP Att.": "67",
+      "Pct.": ".687"
+    },
+    {
+      "Rank": "62",
+      "Team": "Minnesota",
+      "Opp PPG": "19",
+      "Opp PP Att.": "57",
+      "Pct.": ".667"
+    },
+    {
+      "Rank": "63",
+      "Team": "Mercyhurst",
+      "Opp PPG": "23",
+      "Opp PP Att.": "63",
+      "Pct.": ".635"
+    }
+  ]
+}

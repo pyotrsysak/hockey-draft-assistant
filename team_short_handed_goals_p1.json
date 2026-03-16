@@ -1,0 +1,309 @@
+{
+  "sport": "Men's Ice Hockey",
+  "title": "Tm. Short-Handed Goals",
+  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "page": 1,
+  "pages": 2,
+  "data": [
+    {
+      "Rank": "1",
+      "Team": "St. Thomas (MN)",
+      "GM": "22",
+      "SHG": "8"
+    },
+    {
+      "Rank": "2",
+      "Team": "Michigan",
+      "GM": "22",
+      "SHG": "7"
+    },
+    {
+      "Rank": "3",
+      "Team": "Boston U.",
+      "GM": "21",
+      "SHG": "6"
+    },
+    {
+      "Rank": "4",
+      "Team": "Maine",
+      "GM": "23",
+      "SHG": "5"
+    },
+    {
+      "Rank": "5",
+      "Team": "Augustana (SD)",
+      "GM": "23",
+      "SHG": "4"
+    },
+    {
+      "Rank": "-",
+      "Team": "Lake Superior St.",
+      "GM": "22",
+      "SHG": "4"
+    },
+    {
+      "Rank": "-",
+      "Team": "North Dakota",
+      "GM": "22",
+      "SHG": "4"
+    },
+    {
+      "Rank": "-",
+      "Team": "Rensselaer",
+      "GM": "21",
+      "SHG": "4"
+    },
+    {
+      "Rank": "-",
+      "Team": "St. Cloud St.",
+      "GM": "22",
+      "SHG": "4"
+    },
+    {
+      "Rank": "-",
+      "Team": "UMass Lowell",
+      "GM": "21",
+      "SHG": "4"
+    },
+    {
+      "Rank": "11",
+      "Team": "Air Force",
+      "GM": "22",
+      "SHG": "3"
+    },
+    {
+      "Rank": "-",
+      "Team": "Bentley",
+      "GM": "20",
+      "SHG": "3"
+    },
+    {
+      "Rank": "-",
+      "Team": "Cornell",
+      "GM": "15",
+      "SHG": "3"
+    },
+    {
+      "Rank": "-",
+      "Team": "Dartmouth",
+      "GM": "17",
+      "SHG": "3"
+    },
+    {
+      "Rank": "-",
+      "Team": "Denver",
+      "GM": "23",
+      "SHG": "3"
+    },
+    {
+      "Rank": "-",
+      "Team": "Holy Cross",
+      "GM": "20",
+      "SHG": "3"
+    },
+    {
+      "Rank": "-",
+      "Team": "Penn St.",
+      "GM": "20",
+      "SHG": "3"
+    },
+    {
+      "Rank": "18",
+      "Team": "Army West Point",
+      "GM": "23",
+      "SHG": "2"
+    },
+    {
+      "Rank": "-",
+      "Team": "Bemidji St.",
+      "GM": "22",
+      "SHG": "2"
+    },
+    {
+      "Rank": "-",
+      "Team": "Bowling Green",
+      "GM": "20",
+      "SHG": "2"
+    },
+    {
+      "Rank": "-",
+      "Team": "Brown",
+      "GM": "17",
+      "SHG": "2"
+    },
+    {
+      "Rank": "-",
+      "Team": "Ferris St.",
+      "GM": "24",
+      "SHG": "2"
+    },
+    {
+      "Rank": "-",
+      "Team": "Harvard",
+      "GM": "15",
+      "SHG": "2"
+    },
+    {
+      "Rank": "-",
+      "Team": "LIU",
+      "GM": "21",
+      "SHG": "2"
+    },
+    {
+      "Rank": "-",
+      "Team": "Michigan St.",
+      "GM": "20",
+      "SHG": "2"
+    },
+    {
+      "Rank": "-",
+      "Team": "Minn. Duluth",
+      "GM": "22",
+      "SHG": "2"
+    },
+    {
+      "Rank": "-",
+      "Team": "Princeton",
+      "GM": "16",
+      "SHG": "2"
+    },
+    {
+      "Rank": "-",
+      "Team": "UConn",
+      "GM": "21",
+      "SHG": "2"
+    },
+    {
+      "Rank": "-",
+      "Team": "Union (NY)",
+      "GM": "21",
+      "SHG": "2"
+    },
+    {
+      "Rank": "-",
+      "Team": "Western Mich.",
+      "GM": "22",
+      "SHG": "2"
+    },
+    {
+      "Rank": "-",
+      "Team": "Wisconsin",
+      "GM": "20",
+      "SHG": "2"
+    },
+    {
+      "Rank": "32",
+      "Team": "Alas. Anchorage",
+      "GM": "18",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Arizona St.",
+      "GM": "24",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Canisius",
+      "GM": "20",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Clarkson",
+      "GM": "22",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Colgate",
+      "GM": "20",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Lindenwood",
+      "GM": "20",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Massachusetts",
+      "GM": "20",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Merrimack",
+      "GM": "20",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Miami (OH)",
+      "GM": "22",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Michigan Tech",
+      "GM": "24",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Minnesota",
+      "GM": "21",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Minnesota St.",
+      "GM": "23",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "New Hampshire",
+      "GM": "19",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Northern Mich.",
+      "GM": "24",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Omaha",
+      "GM": "22",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Providence",
+      "GM": "20",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Quinnipiac",
+      "GM": "22",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "RIT",
+      "GM": "22",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "St. Lawrence",
+      "GM": "22",
+      "SHG": "1"
+    }
+  ]
+}

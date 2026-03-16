@@ -1,0 +1,409 @@
+{
+  "sport": "Men's Ice Hockey",
+  "title": "Faceoff win percentage",
+  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "page": 1,
+  "pages": 2,
+  "data": [
+    {
+      "Rank": "1",
+      "Team": "Quinnipiac",
+      "GM": "22",
+      "FO won": "742",
+      "FO lost": "574",
+      "Pct.": ".564"
+    },
+    {
+      "Rank": "2",
+      "Team": "Cornell",
+      "GM": "15",
+      "FO won": "537",
+      "FO lost": "416",
+      "Pct.": ".563"
+    },
+    {
+      "Rank": "3",
+      "Team": "Colorado Col.",
+      "GM": "22",
+      "FO won": "743",
+      "FO lost": "610",
+      "Pct.": ".549"
+    },
+    {
+      "Rank": "4",
+      "Team": "Wisconsin",
+      "GM": "20",
+      "FO won": "661",
+      "FO lost": "560",
+      "Pct.": ".541"
+    },
+    {
+      "Rank": "5",
+      "Team": "St. Cloud St.",
+      "GM": "22",
+      "FO won": "740",
+      "FO lost": "627",
+      "Pct.": ".541"
+    },
+    {
+      "Rank": "6",
+      "Team": "Bowling Green",
+      "GM": "20",
+      "FO won": "701",
+      "FO lost": "594",
+      "Pct.": ".541"
+    },
+    {
+      "Rank": "7",
+      "Team": "Ohio St.",
+      "GM": "20",
+      "FO won": "684",
+      "FO lost": "582",
+      "Pct.": ".540"
+    },
+    {
+      "Rank": "8",
+      "Team": "Western Mich.",
+      "GM": "22",
+      "FO won": "717",
+      "FO lost": "618",
+      "Pct.": ".537"
+    },
+    {
+      "Rank": "9",
+      "Team": "New Hampshire",
+      "GM": "19",
+      "FO won": "574",
+      "FO lost": "503",
+      "Pct.": ".533"
+    },
+    {
+      "Rank": "10",
+      "Team": "Union (NY)",
+      "GM": "21",
+      "FO won": "677",
+      "FO lost": "600",
+      "Pct.": ".530"
+    },
+    {
+      "Rank": "11",
+      "Team": "Notre Dame",
+      "GM": "20",
+      "FO won": "644",
+      "FO lost": "573",
+      "Pct.": ".529"
+    },
+    {
+      "Rank": "12",
+      "Team": "Arizona St.",
+      "GM": "24",
+      "FO won": "747",
+      "FO lost": "667",
+      "Pct.": ".528"
+    },
+    {
+      "Rank": "13",
+      "Team": "Holy Cross",
+      "GM": "20",
+      "FO won": "673",
+      "FO lost": "602",
+      "Pct.": ".528"
+    },
+    {
+      "Rank": "14",
+      "Team": "Providence",
+      "GM": "20",
+      "FO won": "664",
+      "FO lost": "595",
+      "Pct.": ".527"
+    },
+    {
+      "Rank": "15",
+      "Team": "Penn St.",
+      "GM": "20",
+      "FO won": "677",
+      "FO lost": "607",
+      "Pct.": ".527"
+    },
+    {
+      "Rank": "16",
+      "Team": "Dartmouth",
+      "GM": "17",
+      "FO won": "509",
+      "FO lost": "458",
+      "Pct.": ".526"
+    },
+    {
+      "Rank": "17",
+      "Team": "North Dakota",
+      "GM": "22",
+      "FO won": "694",
+      "FO lost": "626",
+      "Pct.": ".526"
+    },
+    {
+      "Rank": "18",
+      "Team": "Michigan",
+      "GM": "22",
+      "FO won": "707",
+      "FO lost": "641",
+      "Pct.": ".524"
+    },
+    {
+      "Rank": "19",
+      "Team": "Niagara",
+      "GM": "19",
+      "FO won": "647",
+      "FO lost": "609",
+      "Pct.": ".515"
+    },
+    {
+      "Rank": "20",
+      "Team": "Denver",
+      "GM": "23",
+      "FO won": "745",
+      "FO lost": "706",
+      "Pct.": ".513"
+    },
+    {
+      "Rank": "21",
+      "Team": "Michigan St.",
+      "GM": "20",
+      "FO won": "672",
+      "FO lost": "637",
+      "Pct.": ".513"
+    },
+    {
+      "Rank": "22",
+      "Team": "Maine",
+      "GM": "23",
+      "FO won": "705",
+      "FO lost": "676",
+      "Pct.": ".510"
+    },
+    {
+      "Rank": "23",
+      "Team": "Air Force",
+      "GM": "22",
+      "FO won": "710",
+      "FO lost": "688",
+      "Pct.": ".508"
+    },
+    {
+      "Rank": "24",
+      "Team": "Bentley",
+      "GM": "20",
+      "FO won": "610",
+      "FO lost": "592",
+      "Pct.": ".507"
+    },
+    {
+      "Rank": "25",
+      "Team": "Minn. Duluth",
+      "GM": "22",
+      "FO won": "648",
+      "FO lost": "632",
+      "Pct.": ".506"
+    },
+    {
+      "Rank": "26",
+      "Team": "Vermont",
+      "GM": "19",
+      "FO won": "550",
+      "FO lost": "539",
+      "Pct.": ".505"
+    },
+    {
+      "Rank": "27",
+      "Team": "RIT",
+      "GM": "22",
+      "FO won": "616",
+      "FO lost": "612",
+      "Pct.": ".502"
+    },
+    {
+      "Rank": "28",
+      "Team": "Boston U.",
+      "GM": "21",
+      "FO won": "611",
+      "FO lost": "610",
+      "Pct.": ".500"
+    },
+    {
+      "Rank": "29",
+      "Team": "Rensselaer",
+      "GM": "21",
+      "FO won": "617",
+      "FO lost": "617",
+      "Pct.": ".500"
+    },
+    {
+      "Rank": "30",
+      "Team": "Michigan Tech",
+      "GM": "24",
+      "FO won": "714",
+      "FO lost": "715",
+      "Pct.": ".500"
+    },
+    {
+      "Rank": "31",
+      "Team": "Clarkson",
+      "GM": "22",
+      "FO won": "662",
+      "FO lost": "671",
+      "Pct.": ".497"
+    },
+    {
+      "Rank": "32",
+      "Team": "Merrimack",
+      "GM": "20",
+      "FO won": "603",
+      "FO lost": "612",
+      "Pct.": ".496"
+    },
+    {
+      "Rank": "33",
+      "Team": "Bemidji St.",
+      "GM": "22",
+      "FO won": "696",
+      "FO lost": "707",
+      "Pct.": ".496"
+    },
+    {
+      "Rank": "34",
+      "Team": "UMass Lowell",
+      "GM": "21",
+      "FO won": "626",
+      "FO lost": "639",
+      "Pct.": ".495"
+    },
+    {
+      "Rank": "35",
+      "Team": "Army West Point",
+      "GM": "23",
+      "FO won": "700",
+      "FO lost": "715",
+      "Pct.": ".495"
+    },
+    {
+      "Rank": "36",
+      "Team": "Lake Superior St.",
+      "GM": "22",
+      "FO won": "653",
+      "FO lost": "668",
+      "Pct.": ".494"
+    },
+    {
+      "Rank": "37",
+      "Team": "St. Thomas (MN)",
+      "GM": "22",
+      "FO won": "644",
+      "FO lost": "659",
+      "Pct.": ".494"
+    },
+    {
+      "Rank": "38",
+      "Team": "Colgate",
+      "GM": "20",
+      "FO won": "577",
+      "FO lost": "591",
+      "Pct.": ".494"
+    },
+    {
+      "Rank": "39",
+      "Team": "Minnesota St.",
+      "GM": "23",
+      "FO won": "635",
+      "FO lost": "653",
+      "Pct.": ".493"
+    },
+    {
+      "Rank": "40",
+      "Team": "Lindenwood",
+      "GM": "20",
+      "FO won": "633",
+      "FO lost": "652",
+      "Pct.": ".493"
+    },
+    {
+      "Rank": "41",
+      "Team": "Northeastern",
+      "GM": "19",
+      "FO won": "532",
+      "FO lost": "548",
+      "Pct.": ".493"
+    },
+    {
+      "Rank": "42",
+      "Team": "Princeton",
+      "GM": "16",
+      "FO won": "469",
+      "FO lost": "489",
+      "Pct.": ".490"
+    },
+    {
+      "Rank": "43",
+      "Team": "Brown",
+      "GM": "17",
+      "FO won": "515",
+      "FO lost": "545",
+      "Pct.": ".486"
+    },
+    {
+      "Rank": "44",
+      "Team": "Augustana (SD)",
+      "GM": "23",
+      "FO won": "626",
+      "FO lost": "663",
+      "Pct.": ".486"
+    },
+    {
+      "Rank": "45",
+      "Team": "LIU",
+      "GM": "21",
+      "FO won": "620",
+      "FO lost": "657",
+      "Pct.": ".486"
+    },
+    {
+      "Rank": "46",
+      "Team": "UConn",
+      "GM": "21",
+      "FO won": "612",
+      "FO lost": "650",
+      "Pct.": ".485"
+    },
+    {
+      "Rank": "47",
+      "Team": "Stonehill",
+      "GM": "20",
+      "FO won": "593",
+      "FO lost": "635",
+      "Pct.": ".483"
+    },
+    {
+      "Rank": "48",
+      "Team": "Robert Morris",
+      "GM": "20",
+      "FO won": "590",
+      "FO lost": "632",
+      "Pct.": ".483"
+    },
+    {
+      "Rank": "49",
+      "Team": "Northern Mich.",
+      "GM": "24",
+      "FO won": "727",
+      "FO lost": "786",
+      "Pct.": ".481"
+    },
+    {
+      "Rank": "50",
+      "Team": "Ferris St.",
+      "GM": "24",
+      "FO won": "694",
+      "FO lost": "760",
+      "Pct.": ".477"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "sport": "Men's Ice Hockey",
+  "title": "Scoring Offense",
+  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "page": 2,
+  "pages": 2,
+  "data": [
+    {
+      "Rank": "51",
+      "Team": "Yale",
+      "GM": "16",
+      "Goals": "39",
+      "Avg.": "2.44"
+    },
+    {
+      "Rank": "52",
+      "Team": "Brown",
+      "GM": "17",
+      "Goals": "40",
+      "Avg.": "2.35"
+    },
+    {
+      "Rank": "53",
+      "Team": "Ferris St.",
+      "GM": "24",
+      "Goals": "55",
+      "Avg.": "2.29"
+    },
+    {
+      "Rank": "54",
+      "Team": "Robert Morris",
+      "GM": "20",
+      "Goals": "45",
+      "Avg.": "2.25"
+    },
+    {
+      "Rank": "-",
+      "Team": "Stonehill",
+      "GM": "20",
+      "Goals": "45",
+      "Avg.": "2.25"
+    },
+    {
+      "Rank": "56",
+      "Team": "New Hampshire",
+      "GM": "19",
+      "Goals": "42",
+      "Avg.": "2.21"
+    },
+    {
+      "Rank": "57",
+      "Team": "Alas. Fairbanks",
+      "GM": "19",
+      "Goals": "41",
+      "Avg.": "2.16"
+    },
+    {
+      "Rank": "58",
+      "Team": "St. Lawrence",
+      "GM": "22",
+      "Goals": "45",
+      "Avg.": "2.05"
+    },
+    {
+      "Rank": "59",
+      "Team": "Rensselaer",
+      "GM": "21",
+      "Goals": "41",
+      "Avg.": "1.95"
+    },
+    {
+      "Rank": "60",
+      "Team": "Vermont",
+      "GM": "19",
+      "Goals": "35",
+      "Avg.": "1.84"
+    },
+    {
+      "Rank": "61",
+      "Team": "Alas. Anchorage",
+      "GM": "18",
+      "Goals": "30",
+      "Avg.": "1.67"
+    },
+    {
+      "Rank": "62",
+      "Team": "Northern Mich.",
+      "GM": "24",
+      "Goals": "35",
+      "Avg.": "1.46"
+    },
+    {
+      "Rank": "63",
+      "Team": "Mercyhurst",
+      "GM": "20",
+      "Goals": "26",
+      "Avg.": "1.30"
+    }
+  ]
+}

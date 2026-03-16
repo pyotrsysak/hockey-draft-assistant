@@ -1,0 +1,113 @@
+{
+  "sport": "Men's Ice Hockey",
+  "title": "Winning Percentage",
+  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "page": 2,
+  "pages": 2,
+  "data": [
+    {
+      "Rank": "51",
+      "Team": "Omaha",
+      "Goalie Won": "8",
+      "Goalie Loss": "14",
+      "Goalie Tied": "0",
+      "Pct.": ".364"
+    },
+    {
+      "Rank": "52",
+      "Team": "Yale",
+      "Goalie Won": "5",
+      "Goalie Loss": "11",
+      "Goalie Tied": "0",
+      "Pct.": ".312"
+    },
+    {
+      "Rank": "53",
+      "Team": "Alas. Fairbanks",
+      "Goalie Won": "5",
+      "Goalie Loss": "13",
+      "Goalie Tied": "1",
+      "Pct.": ".289"
+    },
+    {
+      "Rank": "54",
+      "Team": "Robert Morris",
+      "Goalie Won": "4",
+      "Goalie Loss": "14",
+      "Goalie Tied": "2",
+      "Pct.": ".250"
+    },
+    {
+      "Rank": "-",
+      "Team": "Stonehill",
+      "Goalie Won": "4",
+      "Goalie Loss": "14",
+      "Goalie Tied": "2",
+      "Pct.": ".250"
+    },
+    {
+      "Rank": "56",
+      "Team": "Rensselaer",
+      "Goalie Won": "5",
+      "Goalie Loss": "16",
+      "Goalie Tied": "0",
+      "Pct.": ".238"
+    },
+    {
+      "Rank": "57",
+      "Team": "Brown",
+      "Goalie Won": "4",
+      "Goalie Loss": "13",
+      "Goalie Tied": "0",
+      "Pct.": ".235"
+    },
+    {
+      "Rank": "58",
+      "Team": "Notre Dame",
+      "Goalie Won": "4",
+      "Goalie Loss": "15",
+      "Goalie Tied": "1",
+      "Pct.": ".225"
+    },
+    {
+      "Rank": "59",
+      "Team": "Alas. Anchorage",
+      "Goalie Won": "3",
+      "Goalie Loss": "15",
+      "Goalie Tied": "0",
+      "Pct.": ".167"
+    },
+    {
+      "Rank": "-",
+      "Team": "Ferris St.",
+      "Goalie Won": "4",
+      "Goalie Loss": "20",
+      "Goalie Tied": "0",
+      "Pct.": ".167"
+    },
+    {
+      "Rank": "61",
+      "Team": "St. Lawrence",
+      "Goalie Won": "2",
+      "Goalie Loss": "18",
+      "Goalie Tied": "2",
+      "Pct.": ".136"
+    },
+    {
+      "Rank": "62",
+      "Team": "Mercyhurst",
+      "Goalie Won": "1",
+      "Goalie Loss": "18",
+      "Goalie Tied": "1",
+      "Pct.": ".075"
+    },
+    {
+      "Rank": "63",
+      "Team": "Northern Mich.",
+      "Goalie Won": "1",
+      "Goalie Loss": "23",
+      "Goalie Tied": "0",
+      "Pct.": ".042"
+    }
+  ]
+}

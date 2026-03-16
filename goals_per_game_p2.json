@@ -1,0 +1,279 @@
+{
+  "sport": "Men's Ice Hockey",
+  "title": "Goals per Game",
+  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "page": 2,
+  "pages": 2,
+  "data": [
+    {
+      "Rank": "51",
+      "Name": "Leonid Bulgakov",
+      "Team": "Augustana (SD)",
+      "Cl": "Fr.",
+      "Ind. Games": "22",
+      "Goals": "10",
+      "Avg.": ".45"
+    },
+    {
+      "Rank": "-",
+      "Name": "Barrett Hall",
+      "Team": "St. Cloud St.",
+      "Cl": "Jr.",
+      "Ind. Games": "22",
+      "Goals": "10",
+      "Avg.": ".45"
+    },
+    {
+      "Rank": "-",
+      "Name": "Chris Hedden",
+      "Team": "Air Force",
+      "Cl": "Sr.",
+      "Ind. Games": "22",
+      "Goals": "10",
+      "Avg.": ".45"
+    },
+    {
+      "Rank": "-",
+      "Name": "Connor McClennon",
+      "Team": "Bemidji St.",
+      "Cl": "Sr.",
+      "Ind. Games": "22",
+      "Goals": "10",
+      "Avg.": ".45"
+    },
+    {
+      "Rank": "-",
+      "Name": "Zaccharya Wisdom",
+      "Team": "Western Mich.",
+      "Cl": "Jr.",
+      "Ind. Games": "22",
+      "Goals": "10",
+      "Avg.": ".45"
+    },
+    {
+      "Rank": "56",
+      "Name": "Matteo Giampa",
+      "Team": "Miami (OH)",
+      "Cl": "Jr.",
+      "Ind. Games": "20",
+      "Goals": "9",
+      "Avg.": ".45"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jack Musa",
+      "Team": "Massachusetts",
+      "Cl": "Jr.",
+      "Ind. Games": "20",
+      "Goals": "9",
+      "Avg.": ".45"
+    },
+    {
+      "Rank": "-",
+      "Name": "Ben Muthersbaugh",
+      "Team": "Union (NY)",
+      "Cl": "So.",
+      "Ind. Games": "20",
+      "Goals": "9",
+      "Avg.": ".45"
+    },
+    {
+      "Rank": "-",
+      "Name": "Brett Rylance",
+      "Team": "LIU",
+      "Cl": "Sr.",
+      "Ind. Games": "20",
+      "Goals": "9",
+      "Avg.": ".45"
+    },
+    {
+      "Rank": "60",
+      "Name": "Jacob Fletcher",
+      "Team": "Lindenwood",
+      "Cl": "Fr.",
+      "Ind. Games": "18",
+      "Goals": "8",
+      "Avg.": ".44"
+    },
+    {
+      "Rank": "61",
+      "Name": "Tristan Lemyre",
+      "Team": "Minnesota St.",
+      "Cl": "Sr.",
+      "Ind. Games": "23",
+      "Goals": "10",
+      "Avg.": ".43"
+    },
+    {
+      "Rank": "-",
+      "Name": "Bennett Schimek",
+      "Team": "Arizona St.",
+      "Cl": "Jr.",
+      "Ind. Games": "23",
+      "Goals": "10",
+      "Avg.": ".43"
+    },
+    {
+      "Rank": "63",
+      "Name": "Jay Ahearn",
+      "Team": "UMass Lowell",
+      "Cl": "Sr.",
+      "Ind. Games": "21",
+      "Goals": "9",
+      "Avg.": ".43"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jake Braccini",
+      "Team": "St. Thomas (MN)",
+      "Cl": "Sr.",
+      "Ind. Games": "21",
+      "Goals": "9",
+      "Avg.": ".43"
+    },
+    {
+      "Rank": "-",
+      "Name": "Tyler Dunbar",
+      "Team": "Union (NY)",
+      "Cl": "Jr.",
+      "Ind. Games": "21",
+      "Goals": "9",
+      "Avg.": ".43"
+    },
+    {
+      "Rank": "-",
+      "Name": "Brody Lamb",
+      "Team": "Minnesota",
+      "Cl": "Sr.",
+      "Ind. Games": "21",
+      "Goals": "9",
+      "Avg.": ".43"
+    },
+    {
+      "Rank": "-",
+      "Name": "Rasmus Svartstrom",
+      "Team": "St. Lawrence",
+      "Cl": "Fr.",
+      "Ind. Games": "21",
+      "Goals": "9",
+      "Avg.": ".43"
+    },
+    {
+      "Rank": "68",
+      "Name": "Michael Citara",
+      "Team": "Alas. Fairbanks",
+      "Cl": "Sr.",
+      "Ind. Games": "19",
+      "Goals": "8",
+      "Avg.": ".42"
+    },
+    {
+      "Rank": "-",
+      "Name": "Joe Connor",
+      "Team": "Northeastern",
+      "Cl": "So.",
+      "Ind. Games": "19",
+      "Goals": "8",
+      "Avg.": ".42"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jaden Grant",
+      "Team": "Bowling Green",
+      "Cl": "Sr.",
+      "Ind. Games": "19",
+      "Goals": "8",
+      "Avg.": ".42"
+    },
+    {
+      "Rank": "71",
+      "Name": "Jack Brandt",
+      "Team": "Colgate",
+      "Cl": "So.",
+      "Ind. Games": "17",
+      "Goals": "7",
+      "Avg.": ".41"
+    },
+    {
+      "Rank": "-",
+      "Name": "David Deputy",
+      "Team": "Miami (OH)",
+      "Cl": "Fr.",
+      "Ind. Games": "17",
+      "Goals": "7",
+      "Avg.": ".41"
+    },
+    {
+      "Rank": "-",
+      "Name": "Nathan Morin",
+      "Team": "Dartmouth",
+      "Cl": "Fr.",
+      "Ind. Games": "17",
+      "Goals": "7",
+      "Avg.": ".41"
+    },
+    {
+      "Rank": "-",
+      "Name": "Walter Zacher",
+      "Team": "Canisius",
+      "Cl": "Jr.",
+      "Ind. Games": "17",
+      "Goals": "7",
+      "Avg.": ".41"
+    },
+    {
+      "Rank": "75",
+      "Name": "Josh Eernisse",
+      "Team": "Michigan",
+      "Cl": "Jr.",
+      "Ind. Games": "22",
+      "Goals": "9",
+      "Avg.": ".41"
+    },
+    {
+      "Rank": "-",
+      "Name": "Maximilion Helgeson",
+      "Team": "Miami (OH)",
+      "Cl": "Sr.",
+      "Ind. Games": "22",
+      "Goals": "9",
+      "Avg.": ".41"
+    },
+    {
+      "Rank": "-",
+      "Name": "T.J. Hughes",
+      "Team": "Michigan",
+      "Cl": "Sr.",
+      "Ind. Games": "22",
+      "Goals": "9",
+      "Avg.": ".41"
+    },
+    {
+      "Rank": "-",
+      "Name": "Calem Mangone",
+      "Team": "Lake Superior St.",
+      "Cl": "Fr.",
+      "Ind. Games": "22",
+      "Goals": "9",
+      "Avg.": ".41"
+    },
+    {
+      "Rank": "-",
+      "Name": "Zam Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "22",
+      "Goals": "9",
+      "Avg.": ".41"
+    },
+    {
+      "Rank": "-",
+      "Name": "Scout Truman",
+      "Team": "Minn. Duluth",
+      "Cl": "Sr.",
+      "Ind. Games": "22",
+      "Goals": "9",
+      "Avg.": ".41"
+    }
+  ]
+}

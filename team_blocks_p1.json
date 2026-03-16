@@ -1,0 +1,309 @@
+{
+  "sport": "Men's Ice Hockey",
+  "title": "Blocks",
+  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "page": 1,
+  "pages": 2,
+  "data": [
+    {
+      "Rank": "1",
+      "Team": "Northern Mich.",
+      "GM": "24",
+      "Blocks": "361"
+    },
+    {
+      "Rank": "2",
+      "Team": "Arizona St.",
+      "GM": "24",
+      "Blocks": "346"
+    },
+    {
+      "Rank": "3",
+      "Team": "Minnesota",
+      "GM": "21",
+      "Blocks": "343"
+    },
+    {
+      "Rank": "4",
+      "Team": "St. Lawrence",
+      "GM": "22",
+      "Blocks": "327"
+    },
+    {
+      "Rank": "5",
+      "Team": "Maine",
+      "GM": "23",
+      "Blocks": "324"
+    },
+    {
+      "Rank": "6",
+      "Team": "Air Force",
+      "GM": "22",
+      "Blocks": "315"
+    },
+    {
+      "Rank": "7",
+      "Team": "Ferris St.",
+      "GM": "24",
+      "Blocks": "311"
+    },
+    {
+      "Rank": "8",
+      "Team": "Michigan",
+      "GM": "22",
+      "Blocks": "309"
+    },
+    {
+      "Rank": "9",
+      "Team": "Merrimack",
+      "GM": "20",
+      "Blocks": "303"
+    },
+    {
+      "Rank": "10",
+      "Team": "St. Thomas (MN)",
+      "GM": "22",
+      "Blocks": "302"
+    },
+    {
+      "Rank": "11",
+      "Team": "Mercyhurst",
+      "GM": "20",
+      "Blocks": "298"
+    },
+    {
+      "Rank": "12",
+      "Team": "New Hampshire",
+      "GM": "19",
+      "Blocks": "295"
+    },
+    {
+      "Rank": "-",
+      "Team": "Sacred Heart",
+      "GM": "20",
+      "Blocks": "295"
+    },
+    {
+      "Rank": "14",
+      "Team": "Alas. Anchorage",
+      "GM": "18",
+      "Blocks": "294"
+    },
+    {
+      "Rank": "15",
+      "Team": "Canisius",
+      "GM": "20",
+      "Blocks": "289"
+    },
+    {
+      "Rank": "16",
+      "Team": "Lake Superior St.",
+      "GM": "22",
+      "Blocks": "288"
+    },
+    {
+      "Rank": "17",
+      "Team": "Miami (OH)",
+      "GM": "22",
+      "Blocks": "280"
+    },
+    {
+      "Rank": "-",
+      "Team": "Michigan Tech",
+      "GM": "24",
+      "Blocks": "280"
+    },
+    {
+      "Rank": "19",
+      "Team": "RIT",
+      "GM": "22",
+      "Blocks": "279"
+    },
+    {
+      "Rank": "20",
+      "Team": "Augustana (SD)",
+      "GM": "23",
+      "Blocks": "278"
+    },
+    {
+      "Rank": "-",
+      "Team": "Robert Morris",
+      "GM": "20",
+      "Blocks": "278"
+    },
+    {
+      "Rank": "22",
+      "Team": "Holy Cross",
+      "GM": "20",
+      "Blocks": "277"
+    },
+    {
+      "Rank": "23",
+      "Team": "LIU",
+      "GM": "21",
+      "Blocks": "273"
+    },
+    {
+      "Rank": "24",
+      "Team": "Clarkson",
+      "GM": "22",
+      "Blocks": "271"
+    },
+    {
+      "Rank": "25",
+      "Team": "Army West Point",
+      "GM": "23",
+      "Blocks": "269"
+    },
+    {
+      "Rank": "-",
+      "Team": "Bemidji St.",
+      "GM": "22",
+      "Blocks": "269"
+    },
+    {
+      "Rank": "27",
+      "Team": "Lindenwood",
+      "GM": "20",
+      "Blocks": "268"
+    },
+    {
+      "Rank": "-",
+      "Team": "Rensselaer",
+      "GM": "21",
+      "Blocks": "268"
+    },
+    {
+      "Rank": "29",
+      "Team": "Boston U.",
+      "GM": "21",
+      "Blocks": "266"
+    },
+    {
+      "Rank": "30",
+      "Team": "Colgate",
+      "GM": "20",
+      "Blocks": "265"
+    },
+    {
+      "Rank": "31",
+      "Team": "UConn",
+      "GM": "21",
+      "Blocks": "264"
+    },
+    {
+      "Rank": "32",
+      "Team": "Minnesota St.",
+      "GM": "23",
+      "Blocks": "257"
+    },
+    {
+      "Rank": "-",
+      "Team": "Providence",
+      "GM": "20",
+      "Blocks": "257"
+    },
+    {
+      "Rank": "34",
+      "Team": "North Dakota",
+      "GM": "22",
+      "Blocks": "256"
+    },
+    {
+      "Rank": "35",
+      "Team": "Brown",
+      "GM": "17",
+      "Blocks": "255"
+    },
+    {
+      "Rank": "-",
+      "Team": "Northeastern",
+      "GM": "19",
+      "Blocks": "255"
+    },
+    {
+      "Rank": "37",
+      "Team": "Alas. Fairbanks",
+      "GM": "19",
+      "Blocks": "248"
+    },
+    {
+      "Rank": "-",
+      "Team": "Bentley",
+      "GM": "20",
+      "Blocks": "248"
+    },
+    {
+      "Rank": "-",
+      "Team": "Niagara",
+      "GM": "19",
+      "Blocks": "248"
+    },
+    {
+      "Rank": "40",
+      "Team": "Massachusetts",
+      "GM": "20",
+      "Blocks": "247"
+    },
+    {
+      "Rank": "41",
+      "Team": "Ohio St.",
+      "GM": "20",
+      "Blocks": "245"
+    },
+    {
+      "Rank": "-",
+      "Team": "Vermont",
+      "GM": "19",
+      "Blocks": "245"
+    },
+    {
+      "Rank": "43",
+      "Team": "Denver",
+      "GM": "23",
+      "Blocks": "241"
+    },
+    {
+      "Rank": "-",
+      "Team": "Quinnipiac",
+      "GM": "22",
+      "Blocks": "241"
+    },
+    {
+      "Rank": "45",
+      "Team": "Penn St.",
+      "GM": "20",
+      "Blocks": "236"
+    },
+    {
+      "Rank": "46",
+      "Team": "Minn. Duluth",
+      "GM": "22",
+      "Blocks": "235"
+    },
+    {
+      "Rank": "47",
+      "Team": "UMass Lowell",
+      "GM": "21",
+      "Blocks": "225"
+    },
+    {
+      "Rank": "48",
+      "Team": "Stonehill",
+      "GM": "20",
+      "Blocks": "224"
+    },
+    {
+      "Rank": "49",
+      "Team": "Union (NY)",
+      "GM": "21",
+      "Blocks": "223"
+    },
+    {
+      "Rank": "50",
+      "Team": "Colorado Col.",
+      "GM": "22",
+      "Blocks": "221"
+    }
+  ]
+}

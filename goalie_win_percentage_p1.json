@@ -1,0 +1,499 @@
+{
+  "sport": "Men's Ice Hockey",
+  "title": "Goalie Winning Pct.",
+  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "page": 1,
+  "pages": 1,
+  "data": [
+    {
+      "Rank": "1",
+      "Name": "Jan \u0160punar",
+      "Team": "North Dakota",
+      "Cl": "Fr.",
+      "Goalie Won": "11",
+      "Goalie Loss": "1",
+      "Goalie Tied": "0",
+      "Pct.": ".917"
+    },
+    {
+      "Rank": "2",
+      "Name": "Daniel Hauser",
+      "Team": "Wisconsin",
+      "Cl": "Fr.",
+      "Goalie Won": "13",
+      "Goalie Loss": "2",
+      "Goalie Tied": "2",
+      "Pct.": ".824"
+    },
+    {
+      "Rank": "3",
+      "Name": "Matej Marinov",
+      "Team": "Quinnipiac",
+      "Cl": "Jr.",
+      "Goalie Won": "12",
+      "Goalie Loss": "2",
+      "Goalie Tied": "2",
+      "Pct.": ".812"
+    },
+    {
+      "Rank": "4",
+      "Name": "Jack Ivankovic",
+      "Team": "Michigan",
+      "Cl": "Fr.",
+      "Goalie Won": "17",
+      "Goalie Loss": "4",
+      "Goalie Tied": "0",
+      "Pct.": ".810"
+    },
+    {
+      "Rank": "5",
+      "Name": "Emmett Croteau",
+      "Team": "Dartmouth",
+      "Cl": "So.",
+      "Goalie Won": "7",
+      "Goalie Loss": "2",
+      "Goalie Tied": "0",
+      "Pct.": ".778"
+    },
+    {
+      "Rank": "6",
+      "Name": "Lukas Swedin",
+      "Team": "Bentley",
+      "Cl": "Sr.",
+      "Goalie Won": "8",
+      "Goalie Loss": "2",
+      "Goalie Tied": "1",
+      "Pct.": ".773"
+    },
+    {
+      "Rank": "7",
+      "Name": "Conor Callaghan",
+      "Team": "Princeton",
+      "Cl": "Jr.",
+      "Goalie Won": "6",
+      "Goalie Loss": "2",
+      "Goalie Tied": "0",
+      "Pct.": ".750"
+    },
+    {
+      "Rank": "-",
+      "Name": "Roan Clarke",
+      "Team": "Dartmouth",
+      "Cl": "Jr.",
+      "Goalie Won": "6",
+      "Goalie Loss": "2",
+      "Goalie Tied": "0",
+      "Pct.": ".750"
+    },
+    {
+      "Rank": "9",
+      "Name": "Alexis Cournoyer",
+      "Team": "Cornell",
+      "Cl": "Fr.",
+      "Goalie Won": "8",
+      "Goalie Loss": "3",
+      "Goalie Tied": "0",
+      "Pct.": ".727"
+    },
+    {
+      "Rank": "-",
+      "Name": "Kevin Reidler",
+      "Team": "Penn St.",
+      "Cl": "So.",
+      "Goalie Won": "8",
+      "Goalie Loss": "3",
+      "Goalie Tied": "0",
+      "Pct.": ".727"
+    },
+    {
+      "Rank": "-",
+      "Name": "Hampton Slukynsky",
+      "Team": "Western Mich.",
+      "Cl": "So.",
+      "Goalie Won": "16",
+      "Goalie Loss": "6",
+      "Goalie Tied": "0",
+      "Pct.": ".727"
+    },
+    {
+      "Rank": "12",
+      "Name": "Trey Augustine",
+      "Team": "Michigan St.",
+      "Cl": "Jr.",
+      "Goalie Won": "13",
+      "Goalie Loss": "5",
+      "Goalie Tied": "0",
+      "Pct.": ".722"
+    },
+    {
+      "Rank": "13",
+      "Name": "Adam Gajan",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Goalie Won": "15",
+      "Goalie Loss": "6",
+      "Goalie Tied": "0",
+      "Pct.": ".714"
+    },
+    {
+      "Rank": "-",
+      "Name": "Arthur Smith",
+      "Team": "Princeton",
+      "Cl": "Jr.",
+      "Goalie Won": "5",
+      "Goalie Loss": "2",
+      "Goalie Tied": "0",
+      "Pct.": ".714"
+    },
+    {
+      "Rank": "15",
+      "Name": "Louka Cloutier",
+      "Team": "Boston College",
+      "Cl": "Fr.",
+      "Goalie Won": "10",
+      "Goalie Loss": "4",
+      "Goalie Tied": "1",
+      "Pct.": ".700"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jacob Steinman",
+      "Team": "Bowling Green",
+      "Cl": "Fr.",
+      "Goalie Won": "6",
+      "Goalie Loss": "2",
+      "Goalie Tied": "2",
+      "Pct.": ".700"
+    },
+    {
+      "Rank": "17",
+      "Name": "Tyler Muszelik",
+      "Team": "UConn",
+      "Cl": "Sr.",
+      "Goalie Won": "11",
+      "Goalie Loss": "4",
+      "Goalie Tied": "3",
+      "Pct.": ".694"
+    },
+    {
+      "Rank": "18",
+      "Name": "Teagan Kendrick",
+      "Team": "Sacred Heart",
+      "Cl": "Fr.",
+      "Goalie Won": "5",
+      "Goalie Loss": "2",
+      "Goalie Tied": "1",
+      "Pct.": ".688"
+    },
+    {
+      "Rank": "19",
+      "Name": "Joshua Fleming",
+      "Team": "Penn St.",
+      "Cl": "Fr.",
+      "Goalie Won": "6",
+      "Goalie Loss": "3",
+      "Goalie Tied": "0",
+      "Pct.": ".667"
+    },
+    {
+      "Rank": "20",
+      "Name": "Owen Bartoszkiewicz",
+      "Team": "Michigan Tech",
+      "Cl": "Jr.",
+      "Goalie Won": "14",
+      "Goalie Loss": "7",
+      "Goalie Tied": "2",
+      "Pct.": ".652"
+    },
+    {
+      "Rank": "21",
+      "Name": "Jakub Krbecek",
+      "Team": "RIT",
+      "Cl": "So.",
+      "Goalie Won": "13",
+      "Goalie Loss": "7",
+      "Goalie Tied": "0",
+      "Pct.": ".650"
+    },
+    {
+      "Rank": "22",
+      "Name": "Josh Kotai",
+      "Team": "Augustana (SD)",
+      "Cl": "Jr.",
+      "Goalie Won": "12",
+      "Goalie Loss": "6",
+      "Goalie Tied": "3",
+      "Pct.": ".643"
+    },
+    {
+      "Rank": "-",
+      "Name": "Danick Leroux",
+      "Team": "Holy Cross",
+      "Cl": "Fr.",
+      "Goalie Won": "4",
+      "Goalie Loss": "2",
+      "Goalie Tied": "1",
+      "Pct.": ".643"
+    },
+    {
+      "Rank": "24",
+      "Name": "Patriks Berzins",
+      "Team": "St. Cloud St.",
+      "Cl": "So.",
+      "Goalie Won": "7",
+      "Goalie Loss": "4",
+      "Goalie Tied": "0",
+      "Pct.": ".636"
+    },
+    {
+      "Rank": "25",
+      "Name": "Alex Tracy",
+      "Team": "Minnesota St.",
+      "Cl": "Sr.",
+      "Goalie Won": "11",
+      "Goalie Loss": "6",
+      "Goalie Tied": "5",
+      "Pct.": ".614"
+    },
+    {
+      "Rank": "26",
+      "Name": "Connor MacKenzie",
+      "Team": "Holy Cross",
+      "Cl": "Jr.",
+      "Goalie Won": "5",
+      "Goalie Loss": "3",
+      "Goalie Tied": "1",
+      "Pct.": ".611"
+    },
+    {
+      "Rank": "27",
+      "Name": "Liam Beerman",
+      "Team": "Lindenwood",
+      "Cl": "Fr.",
+      "Goalie Won": "6",
+      "Goalie Loss": "4",
+      "Goalie Tied": "0",
+      "Pct.": ".600"
+    },
+    {
+      "Rank": "-",
+      "Name": "Gibson Homer",
+      "Team": "North Dakota",
+      "Cl": "Sr.",
+      "Goalie Won": "6",
+      "Goalie Loss": "4",
+      "Goalie Tied": "0",
+      "Pct.": ".600"
+    },
+    {
+      "Rank": "29",
+      "Name": "Carsen Musser",
+      "Team": "St. Thomas (MN)",
+      "Cl": "Jr.",
+      "Goalie Won": "6",
+      "Goalie Loss": "4",
+      "Goalie Tied": "1",
+      "Pct.": ".591"
+    },
+    {
+      "Rank": "30",
+      "Name": "Mikhail Yegorov",
+      "Team": "Boston U.",
+      "Cl": "So.",
+      "Goalie Won": "11",
+      "Goalie Loss": "8",
+      "Goalie Tied": "1",
+      "Pct.": ".575"
+    },
+    {
+      "Rank": "31",
+      "Name": "Matteo Drobac",
+      "Team": "Miami (OH)",
+      "Cl": "So.",
+      "Goalie Won": "11",
+      "Goalie Loss": "8",
+      "Goalie Tied": "2",
+      "Pct.": ".571"
+    },
+    {
+      "Rank": "-",
+      "Name": "Quentin Miller",
+      "Team": "Denver",
+      "Cl": "Fr.",
+      "Goalie Won": "11",
+      "Goalie Loss": "8",
+      "Goalie Tied": "2",
+      "Pct.": ".571"
+    },
+    {
+      "Rank": "-",
+      "Name": "Mathis Rousseau",
+      "Team": "Maine",
+      "Cl": "Fr.",
+      "Goalie Won": "4",
+      "Goalie Loss": "3",
+      "Goalie Tied": "0",
+      "Pct.": ".571"
+    },
+    {
+      "Rank": "34",
+      "Name": "Albin Boija",
+      "Team": "Maine",
+      "Cl": "Jr.",
+      "Goalie Won": "8",
+      "Goalie Loss": "6",
+      "Goalie Tied": "2",
+      "Pct.": ".562"
+    },
+    {
+      "Rank": "-",
+      "Name": "Cameron Korpi",
+      "Team": "Union (NY)",
+      "Cl": "So.",
+      "Goalie Won": "8",
+      "Goalie Loss": "6",
+      "Goalie Tied": "2",
+      "Pct.": ".562"
+    },
+    {
+      "Rank": "-",
+      "Name": "Philip Svedeb\u00e4ck",
+      "Team": "Providence",
+      "Cl": "Sr.",
+      "Goalie Won": "8",
+      "Goalie Loss": "6",
+      "Goalie Tied": "2",
+      "Pct.": ".562"
+    },
+    {
+      "Rank": "37",
+      "Name": "Dominik Wasik",
+      "Team": "Air Force",
+      "Cl": "Jr.",
+      "Goalie Won": "9",
+      "Goalie Loss": "7",
+      "Goalie Tied": "1",
+      "Pct.": ".559"
+    },
+    {
+      "Rank": "38",
+      "Name": "Kyle Chauvette",
+      "Team": "New Hampshire",
+      "Cl": "Sr.",
+      "Goalie Won": "10",
+      "Goalie Loss": "8",
+      "Goalie Tied": "0",
+      "Pct.": ".556"
+    },
+    {
+      "Rank": "39",
+      "Name": "Shane Soderwall",
+      "Team": "Clarkson",
+      "Cl": "So.",
+      "Goalie Won": "11",
+      "Goalie Loss": "9",
+      "Goalie Tied": "0",
+      "Pct.": ".550"
+    },
+    {
+      "Rank": "40",
+      "Name": "Raythan Robbins",
+      "Team": "Bemidji St.",
+      "Cl": "Jr.",
+      "Goalie Won": "5",
+      "Goalie Loss": "4",
+      "Goalie Tied": "2",
+      "Pct.": ".545"
+    },
+    {
+      "Rank": "41",
+      "Name": "Ajeet Gundarah",
+      "Team": "Sacred Heart",
+      "Cl": "So.",
+      "Goalie Won": "6",
+      "Goalie Loss": "5",
+      "Goalie Tied": "1",
+      "Pct.": ".542"
+    },
+    {
+      "Rank": "42",
+      "Name": "Michael Hrabal",
+      "Team": "Massachusetts",
+      "Cl": "Jr.",
+      "Goalie Won": "7",
+      "Goalie Loss": "6",
+      "Goalie Tied": "0",
+      "Pct.": ".538"
+    },
+    {
+      "Rank": "43",
+      "Name": "Connor Hasley",
+      "Team": "Arizona St.",
+      "Cl": "Sr.",
+      "Goalie Won": "8",
+      "Goalie Loss": "7",
+      "Goalie Tied": "0",
+      "Pct.": ".533"
+    },
+    {
+      "Rank": "-",
+      "Name": "Lawton Zacher",
+      "Team": "Northeastern",
+      "Cl": "Jr.",
+      "Goalie Won": "8",
+      "Goalie Loss": "7",
+      "Goalie Tied": "0",
+      "Pct.": ".533"
+    },
+    {
+      "Rank": "45",
+      "Name": "Ben Charette",
+      "Team": "Harvard",
+      "Cl": "So.",
+      "Goalie Won": "7",
+      "Goalie Loss": "7",
+      "Goalie Tied": "1",
+      "Pct.": ".500"
+    },
+    {
+      "Rank": "-",
+      "Name": "Luca Di Pasquo",
+      "Team": "Minnesota",
+      "Cl": "Jr.",
+      "Goalie Won": "5",
+      "Goalie Loss": "5",
+      "Goalie Tied": "0",
+      "Pct.": ".500"
+    },
+    {
+      "Rank": "-",
+      "Name": "Max Lundgren",
+      "Team": "Merrimack",
+      "Cl": "So.",
+      "Goalie Won": "10",
+      "Goalie Loss": "10",
+      "Goalie Tied": "0",
+      "Pct.": ".500"
+    },
+    {
+      "Rank": "-",
+      "Name": "Kaidan Mbereko",
+      "Team": "Colorado Col.",
+      "Cl": "Sr.",
+      "Goalie Won": "9",
+      "Goalie Loss": "9",
+      "Goalie Tied": "3",
+      "Pct.": ".500"
+    },
+    {
+      "Rank": "-",
+      "Name": "Samuel Urban",
+      "Team": "Arizona St.",
+      "Cl": "Fr.",
+      "Goalie Won": "4",
+      "Goalie Loss": "4",
+      "Goalie Tied": "1",
+      "Pct.": ".500"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "sport": "Men's Ice Hockey",
+  "title": "Blocks",
+  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "page": 2,
+  "pages": 2,
+  "data": [
+    {
+      "Rank": "51",
+      "Team": "Notre Dame",
+      "GM": "20",
+      "Blocks": "220"
+    },
+    {
+      "Rank": "52",
+      "Team": "St. Cloud St.",
+      "GM": "22",
+      "Blocks": "218"
+    },
+    {
+      "Rank": "53",
+      "Team": "Omaha",
+      "GM": "22",
+      "Blocks": "213"
+    },
+    {
+      "Rank": "54",
+      "Team": "Michigan St.",
+      "GM": "20",
+      "Blocks": "212"
+    },
+    {
+      "Rank": "-",
+      "Team": "Wisconsin",
+      "GM": "20",
+      "Blocks": "212"
+    },
+    {
+      "Rank": "56",
+      "Team": "Bowling Green",
+      "GM": "20",
+      "Blocks": "209"
+    },
+    {
+      "Rank": "57",
+      "Team": "Dartmouth",
+      "GM": "17",
+      "Blocks": "208"
+    },
+    {
+      "Rank": "58",
+      "Team": "Princeton",
+      "GM": "16",
+      "Blocks": "205"
+    },
+    {
+      "Rank": "59",
+      "Team": "Yale",
+      "GM": "16",
+      "Blocks": "185"
+    },
+    {
+      "Rank": "60",
+      "Team": "Western Mich.",
+      "GM": "22",
+      "Blocks": "183"
+    },
+    {
+      "Rank": "61",
+      "Team": "Boston College",
+      "GM": "18",
+      "Blocks": "180"
+    },
+    {
+      "Rank": "62",
+      "Team": "Cornell",
+      "GM": "15",
+      "Blocks": "155"
+    },
+    {
+      "Rank": "-",
+      "Team": "Harvard",
+      "GM": "15",
+      "Blocks": "155"
+    }
+  ]
+}

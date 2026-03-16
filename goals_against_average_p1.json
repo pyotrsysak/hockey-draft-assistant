@@ -1,0 +1,459 @@
+{
+  "sport": "Men's Ice Hockey",
+  "title": "Goals Against Average",
+  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "page": 1,
+  "pages": 1,
+  "data": [
+    {
+      "Rank": "1",
+      "Name": "Jan \u0160punar",
+      "Team": "North Dakota",
+      "Cl": "Fr.",
+      "Goalie Mins.": "720",
+      "GA": "20",
+      "GAAvg.": "1.665"
+    },
+    {
+      "Rank": "2",
+      "Name": "Trey Augustine",
+      "Team": "Michigan St.",
+      "Cl": "Jr.",
+      "Goalie Mins.": "1078",
+      "GA": "31",
+      "GAAvg.": "1.725"
+    },
+    {
+      "Rank": "3",
+      "Name": "Emmett Croteau",
+      "Team": "Dartmouth",
+      "Cl": "So.",
+      "Goalie Mins.": "537",
+      "GA": "16",
+      "GAAvg.": "1.785"
+    },
+    {
+      "Rank": "4",
+      "Name": "Lukas Swedin",
+      "Team": "Bentley",
+      "Cl": "Sr.",
+      "Goalie Mins.": "665",
+      "GA": "20",
+      "GAAvg.": "1.804"
+    },
+    {
+      "Rank": "5",
+      "Name": "Alexis Cournoyer",
+      "Team": "Cornell",
+      "Cl": "Fr.",
+      "Goalie Mins.": "651",
+      "GA": "20",
+      "GAAvg.": "1.842"
+    },
+    {
+      "Rank": "6",
+      "Name": "Jakub Krbecek",
+      "Team": "RIT",
+      "Cl": "So.",
+      "Goalie Mins.": "1190",
+      "GA": "37",
+      "GAAvg.": "1.865"
+    },
+    {
+      "Rank": "7",
+      "Name": "Joshua Fleming",
+      "Team": "Penn St.",
+      "Cl": "Fr.",
+      "Goalie Mins.": "534",
+      "GA": "17",
+      "GAAvg.": "1.910"
+    },
+    {
+      "Rank": "8",
+      "Name": "Jack Ivankovic",
+      "Team": "Michigan",
+      "Cl": "Fr.",
+      "Goalie Mins.": "1280",
+      "GA": "41",
+      "GAAvg.": "1.922"
+    },
+    {
+      "Rank": "9",
+      "Name": "Adam Gajan",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Goalie Mins.": "1244",
+      "GA": "41",
+      "GAAvg.": "1.977"
+    },
+    {
+      "Rank": "10",
+      "Name": "Alex Tracy",
+      "Team": "Minnesota St.",
+      "Cl": "Sr.",
+      "Goalie Mins.": "1337",
+      "GA": "45",
+      "GAAvg.": "2.018"
+    },
+    {
+      "Rank": "11",
+      "Name": "Daniel Hauser",
+      "Team": "Wisconsin",
+      "Cl": "Fr.",
+      "Goalie Mins.": "1008",
+      "GA": "34",
+      "GAAvg.": "2.023"
+    },
+    {
+      "Rank": "12",
+      "Name": "Josh Kotai",
+      "Team": "Augustana (SD)",
+      "Cl": "Jr.",
+      "Goalie Mins.": "1266",
+      "GA": "43",
+      "GAAvg.": "2.037"
+    },
+    {
+      "Rank": "13",
+      "Name": "Tyler Muszelik",
+      "Team": "UConn",
+      "Cl": "Sr.",
+      "Goalie Mins.": "1072",
+      "GA": "38",
+      "GAAvg.": "2.126"
+    },
+    {
+      "Rank": "14",
+      "Name": "Lawton Zacher",
+      "Team": "Northeastern",
+      "Cl": "Jr.",
+      "Goalie Mins.": "894",
+      "GA": "32",
+      "GAAvg.": "2.146"
+    },
+    {
+      "Rank": "15",
+      "Name": "Roan Clarke",
+      "Team": "Dartmouth",
+      "Cl": "Jr.",
+      "Goalie Mins.": "474",
+      "GA": "17",
+      "GAAvg.": "2.148"
+    },
+    {
+      "Rank": "16",
+      "Name": "Louka Cloutier",
+      "Team": "Boston College",
+      "Cl": "Fr.",
+      "Goalie Mins.": "893",
+      "GA": "32",
+      "GAAvg.": "2.149"
+    },
+    {
+      "Rank": "17",
+      "Name": "Quentin Miller",
+      "Team": "Denver",
+      "Cl": "Fr.",
+      "Goalie Mins.": "1241",
+      "GA": "47",
+      "GAAvg.": "2.272"
+    },
+    {
+      "Rank": "18",
+      "Name": "Teagan Kendrick",
+      "Team": "Sacred Heart",
+      "Cl": "Fr.",
+      "Goalie Mins.": "501",
+      "GA": "19",
+      "GAAvg.": "2.273"
+    },
+    {
+      "Rank": "19",
+      "Name": "Philip Svedeb\u00e4ck",
+      "Team": "Providence",
+      "Cl": "Sr.",
+      "Goalie Mins.": "956",
+      "GA": "37",
+      "GAAvg.": "2.321"
+    },
+    {
+      "Rank": "20",
+      "Name": "Cameron Korpi",
+      "Team": "Union (NY)",
+      "Cl": "So.",
+      "Goalie Mins.": "898",
+      "GA": "35",
+      "GAAvg.": "2.337"
+    },
+    {
+      "Rank": "21",
+      "Name": "Owen Bartoszkiewicz",
+      "Team": "Michigan Tech",
+      "Cl": "Jr.",
+      "Goalie Mins.": "1328",
+      "GA": "52",
+      "GAAvg.": "2.349"
+    },
+    {
+      "Rank": "22",
+      "Name": "Hampton Slukynsky",
+      "Team": "Western Mich.",
+      "Cl": "So.",
+      "Goalie Mins.": "1314",
+      "GA": "52",
+      "GAAvg.": "2.373"
+    },
+    {
+      "Rank": "23",
+      "Name": "Ajeet Gundarah",
+      "Team": "Sacred Heart",
+      "Cl": "So.",
+      "Goalie Mins.": "703",
+      "GA": "28",
+      "GAAvg.": "2.389"
+    },
+    {
+      "Rank": "24",
+      "Name": "Danick Leroux",
+      "Team": "Holy Cross",
+      "Cl": "Fr.",
+      "Goalie Mins.": "424",
+      "GA": "17",
+      "GAAvg.": "2.403"
+    },
+    {
+      "Rank": "25",
+      "Name": "JJ Cataldo",
+      "Team": "Army West Point",
+      "Cl": "So.",
+      "Goalie Mins.": "1189",
+      "GA": "48",
+      "GAAvg.": "2.420"
+    },
+    {
+      "Rank": "26",
+      "Name": "Kyle Chauvette",
+      "Team": "New Hampshire",
+      "Cl": "Sr.",
+      "Goalie Mins.": "1040",
+      "GA": "42",
+      "GAAvg.": "2.423"
+    },
+    {
+      "Rank": "27",
+      "Name": "Gibson Homer",
+      "Team": "North Dakota",
+      "Cl": "Sr.",
+      "Goalie Mins.": "593",
+      "GA": "24",
+      "GAAvg.": "2.426"
+    },
+    {
+      "Rank": "28",
+      "Name": "Oliver Auyeung-Ashton",
+      "Team": "Northern Mich.",
+      "Cl": "Fr.",
+      "Goalie Mins.": "640",
+      "GA": "26",
+      "GAAvg.": "2.434"
+    },
+    {
+      "Rank": "29",
+      "Name": "Raythan Robbins",
+      "Team": "Bemidji St.",
+      "Cl": "Jr.",
+      "Goalie Mins.": "665",
+      "GA": "27",
+      "GAAvg.": "2.436"
+    },
+    {
+      "Rank": "30",
+      "Name": "Matej Marinov",
+      "Team": "Quinnipiac",
+      "Cl": "Jr.",
+      "Goalie Mins.": "962",
+      "GA": "40",
+      "GAAvg.": "2.493"
+    },
+    {
+      "Rank": "31",
+      "Name": "Samuel Richard",
+      "Team": "UMass Lowell",
+      "Cl": "Sr.",
+      "Goalie Mins.": "428",
+      "GA": "18",
+      "GAAvg.": "2.523"
+    },
+    {
+      "Rank": "32",
+      "Name": "Jacob Steinman",
+      "Team": "Bowling Green",
+      "Cl": "Fr.",
+      "Goalie Mins.": "589",
+      "GA": "25",
+      "GAAvg.": "2.546"
+    },
+    {
+      "Rank": "33",
+      "Name": "Kaidan Mbereko",
+      "Team": "Colorado Col.",
+      "Cl": "Sr.",
+      "Goalie Mins.": "1260",
+      "GA": "54",
+      "GAAvg.": "2.571"
+    },
+    {
+      "Rank": "34",
+      "Name": "Albin Boija",
+      "Team": "Maine",
+      "Cl": "Jr.",
+      "Goalie Mins.": "907",
+      "GA": "39",
+      "GAAvg.": "2.578"
+    },
+    {
+      "Rank": "35",
+      "Name": "Connor Hasley",
+      "Team": "Arizona St.",
+      "Cl": "Sr.",
+      "Goalie Mins.": "951",
+      "GA": "41",
+      "GAAvg.": "2.586"
+    },
+    {
+      "Rank": "36",
+      "Name": "Conor Callaghan",
+      "Team": "Princeton",
+      "Cl": "Jr.",
+      "Goalie Mins.": "462",
+      "GA": "20",
+      "GAAvg.": "2.593"
+    },
+    {
+      "Rank": "37",
+      "Name": "Patriks Berzins",
+      "Team": "St. Cloud St.",
+      "Cl": "So.",
+      "Goalie Mins.": "691",
+      "GA": "30",
+      "GAAvg.": "2.603"
+    },
+    {
+      "Rank": "38",
+      "Name": "Dominik Wasik",
+      "Team": "Air Force",
+      "Cl": "Jr.",
+      "Goalie Mins.": "1057",
+      "GA": "46",
+      "GAAvg.": "2.611"
+    },
+    {
+      "Rank": "39",
+      "Name": "Michael Hrabal",
+      "Team": "Massachusetts",
+      "Cl": "Jr.",
+      "Goalie Mins.": "758",
+      "GA": "33",
+      "GAAvg.": "2.612"
+    },
+    {
+      "Rank": "40",
+      "Name": "Rorke Applebee",
+      "Team": "Lake Superior St.",
+      "Cl": "So.",
+      "Goalie Mins.": "1030",
+      "GA": "45",
+      "GAAvg.": "2.620"
+    },
+    {
+      "Rank": "41",
+      "Name": "Shane Soderwall",
+      "Team": "Clarkson",
+      "Cl": "So.",
+      "Goalie Mins.": "1143",
+      "GA": "50",
+      "GAAvg.": "2.624"
+    },
+    {
+      "Rank": "42",
+      "Name": "Max Lundgren",
+      "Team": "Merrimack",
+      "Cl": "So.",
+      "Goalie Mins.": "1187",
+      "GA": "52",
+      "GAAvg.": "2.627"
+    },
+    {
+      "Rank": "43",
+      "Name": "Arthur Smith",
+      "Team": "Princeton",
+      "Cl": "Jr.",
+      "Goalie Mins.": "410",
+      "GA": "18",
+      "GAAvg.": "2.633"
+    },
+    {
+      "Rank": "44",
+      "Name": "Lassi Lehti",
+      "Team": "Alas. Fairbanks",
+      "Cl": "Sr.",
+      "Goalie Mins.": "703",
+      "GA": "32",
+      "GAAvg.": "2.730"
+    },
+    {
+      "Rank": "45",
+      "Name": "Jackson Irving",
+      "Team": "Massachusetts",
+      "Cl": "Jr.",
+      "Goalie Mins.": "437",
+      "GA": "20",
+      "GAAvg.": "2.745"
+    },
+    {
+      "Rank": "46",
+      "Name": "Austin Elliott",
+      "Team": "UMass Lowell",
+      "Cl": "Fr.",
+      "Goalie Mins.": "817",
+      "GA": "38",
+      "GAAvg.": "2.789"
+    },
+    {
+      "Rank": "47",
+      "Name": "Mathis Rousseau",
+      "Team": "Maine",
+      "Cl": "Fr.",
+      "Goalie Mins.": "471",
+      "GA": "22",
+      "GAAvg.": "2.801"
+    },
+    {
+      "Rank": "48",
+      "Name": "Noah Pak",
+      "Team": "Yale",
+      "Cl": "So.",
+      "Goalie Mins.": "512",
+      "GA": "24",
+      "GAAvg.": "2.807"
+    },
+    {
+      "Rank": "49",
+      "Name": "Mikhail Yegorov",
+      "Team": "Boston U.",
+      "Cl": "So.",
+      "Goalie Mins.": "1200",
+      "GA": "57",
+      "GAAvg.": "2.849"
+    },
+    {
+      "Rank": "50",
+      "Name": "Chase Clark",
+      "Team": "Canisius",
+      "Cl": "Sr.",
+      "Goalie Mins.": "995",
+      "GA": "48",
+      "GAAvg.": "2.892"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "sport": "Men's Ice Hockey",
+  "title": "Assists per Game",
+  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "page": 2,
+  "pages": 2,
+  "data": [
+    {
+      "Rank": "51",
+      "Name": "Clarke Caswell",
+      "Team": "Denver",
+      "Cl": "Fr.",
+      "Ind. Games": "23",
+      "Assists": "15",
+      "Avg.": ".65"
+    },
+    {
+      "Rank": "-",
+      "Name": "Brandon Holt",
+      "Team": "Maine",
+      "Cl": "Sr.",
+      "Ind. Games": "23",
+      "Assists": "15",
+      "Avg.": ".65"
+    },
+    {
+      "Rank": "53",
+      "Name": "Ben Dexheimer",
+      "Team": "Wisconsin",
+      "Cl": "Sr.",
+      "Ind. Games": "20",
+      "Assists": "13",
+      "Avg.": ".65"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jake Karabela",
+      "Team": "Ohio St.",
+      "Cl": "Fr.",
+      "Ind. Games": "20",
+      "Assists": "13",
+      "Avg.": ".65"
+    },
+    {
+      "Rank": "-",
+      "Name": "Giovanni Morneau",
+      "Team": "Lindenwood",
+      "Cl": "So.",
+      "Ind. Games": "20",
+      "Assists": "13",
+      "Avg.": ".65"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jack Musa",
+      "Team": "Massachusetts",
+      "Cl": "Jr.",
+      "Ind. Games": "20",
+      "Assists": "13",
+      "Avg.": ".65"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "sport": "Men's Ice Hockey",
+  "title": "Faceoff win percentage",
+  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "page": 2,
+  "pages": 2,
+  "data": [
+    {
+      "Rank": "51",
+      "Team": "Boston College",
+      "GM": "18",
+      "FO won": "486",
+      "FO lost": "538",
+      "Pct.": ".475"
+    },
+    {
+      "Rank": "52",
+      "Team": "Massachusetts",
+      "GM": "20",
+      "FO won": "586",
+      "FO lost": "650",
+      "Pct.": ".474"
+    },
+    {
+      "Rank": "53",
+      "Team": "Omaha",
+      "GM": "22",
+      "FO won": "633",
+      "FO lost": "718",
+      "Pct.": ".469"
+    },
+    {
+      "Rank": "54",
+      "Team": "Mercyhurst",
+      "GM": "20",
+      "FO won": "552",
+      "FO lost": "637",
+      "Pct.": ".464"
+    },
+    {
+      "Rank": "55",
+      "Team": "Harvard",
+      "GM": "15",
+      "FO won": "442",
+      "FO lost": "515",
+      "Pct.": ".462"
+    },
+    {
+      "Rank": "56",
+      "Team": "Miami (OH)",
+      "GM": "22",
+      "FO won": "622",
+      "FO lost": "726",
+      "Pct.": ".461"
+    },
+    {
+      "Rank": "57",
+      "Team": "Canisius",
+      "GM": "20",
+      "FO won": "558",
+      "FO lost": "660",
+      "Pct.": ".458"
+    },
+    {
+      "Rank": "58",
+      "Team": "Yale",
+      "GM": "16",
+      "FO won": "431",
+      "FO lost": "518",
+      "Pct.": ".454"
+    },
+    {
+      "Rank": "59",
+      "Team": "Sacred Heart",
+      "GM": "20",
+      "FO won": "553",
+      "FO lost": "674",
+      "Pct.": ".451"
+    },
+    {
+      "Rank": "60",
+      "Team": "Alas. Fairbanks",
+      "GM": "19",
+      "FO won": "551",
+      "FO lost": "673",
+      "Pct.": ".450"
+    },
+    {
+      "Rank": "61",
+      "Team": "Minnesota",
+      "GM": "21",
+      "FO won": "567",
+      "FO lost": "699",
+      "Pct.": ".448"
+    },
+    {
+      "Rank": "62",
+      "Team": "Alas. Anchorage",
+      "GM": "18",
+      "FO won": "504",
+      "FO lost": "631",
+      "Pct.": ".444"
+    },
+    {
+      "Rank": "63",
+      "Team": "St. Lawrence",
+      "GM": "22",
+      "FO won": "605",
+      "FO lost": "761",
+      "Pct.": ".443"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "sport": "Men's Ice Hockey",
+  "title": "Scoring Margin",
+  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "page": 2,
+  "pages": 2,
+  "data": [
+    {
+      "Rank": "51",
+      "Team": "Yale",
+      "GM": "16",
+      "Goals": "39",
+      "Opp. Goals": "54",
+      "Margin": "-0.94"
+    },
+    {
+      "Rank": "52",
+      "Team": "Brown",
+      "GM": "17",
+      "Goals": "40",
+      "Opp. Goals": "60",
+      "Margin": "-1.18"
+    },
+    {
+      "Rank": "53",
+      "Team": "Stonehill",
+      "GM": "20",
+      "Goals": "45",
+      "Opp. Goals": "70",
+      "Margin": "-1.25"
+    },
+    {
+      "Rank": "54",
+      "Team": "Vermont",
+      "GM": "19",
+      "Goals": "35",
+      "Opp. Goals": "60",
+      "Margin": "-1.32"
+    },
+    {
+      "Rank": "55",
+      "Team": "Alas. Fairbanks",
+      "GM": "19",
+      "Goals": "41",
+      "Opp. Goals": "69",
+      "Margin": "-1.47"
+    },
+    {
+      "Rank": "56",
+      "Team": "Robert Morris",
+      "GM": "20",
+      "Goals": "45",
+      "Opp. Goals": "75",
+      "Margin": "-1.50"
+    },
+    {
+      "Rank": "57",
+      "Team": "Rensselaer",
+      "GM": "21",
+      "Goals": "41",
+      "Opp. Goals": "74",
+      "Margin": "-1.57"
+    },
+    {
+      "Rank": "58",
+      "Team": "Notre Dame",
+      "GM": "20",
+      "Goals": "51",
+      "Opp. Goals": "85",
+      "Margin": "-1.70"
+    },
+    {
+      "Rank": "59",
+      "Team": "Ferris St.",
+      "GM": "24",
+      "Goals": "55",
+      "Opp. Goals": "97",
+      "Margin": "-1.75"
+    },
+    {
+      "Rank": "60",
+      "Team": "Northern Mich.",
+      "GM": "24",
+      "Goals": "35",
+      "Opp. Goals": "88",
+      "Margin": "-2.21"
+    },
+    {
+      "Rank": "61",
+      "Team": "St. Lawrence",
+      "GM": "22",
+      "Goals": "45",
+      "Opp. Goals": "100",
+      "Margin": "-2.50"
+    },
+    {
+      "Rank": "62",
+      "Team": "Alas. Anchorage",
+      "GM": "18",
+      "Goals": "30",
+      "Opp. Goals": "77",
+      "Margin": "-2.61"
+    },
+    {
+      "Rank": "63",
+      "Team": "Mercyhurst",
+      "GM": "20",
+      "Goals": "26",
+      "Opp. Goals": "87",
+      "Margin": "-3.05"
+    }
+  ]
+}

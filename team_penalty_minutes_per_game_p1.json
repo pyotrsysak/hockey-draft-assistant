@@ -1,0 +1,359 @@
+{
+  "sport": "Men's Ice Hockey",
+  "title": "Team Penalty Minutes Per Game",
+  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "page": 1,
+  "pages": 2,
+  "data": [
+    {
+      "Rank": "1",
+      "Team": "Michigan",
+      "GM": "22",
+      "Tm. Pen. Min.": "433",
+      "Avg.": "19.68"
+    },
+    {
+      "Rank": "2",
+      "Team": "Penn St.",
+      "GM": "20",
+      "Tm. Pen. Min.": "378",
+      "Avg.": "18.90"
+    },
+    {
+      "Rank": "3",
+      "Team": "Notre Dame",
+      "GM": "20",
+      "Tm. Pen. Min.": "369",
+      "Avg.": "18.45"
+    },
+    {
+      "Rank": "4",
+      "Team": "Michigan St.",
+      "GM": "20",
+      "Tm. Pen. Min.": "365",
+      "Avg.": "18.25"
+    },
+    {
+      "Rank": "5",
+      "Team": "Holy Cross",
+      "GM": "20",
+      "Tm. Pen. Min.": "341",
+      "Avg.": "17.05"
+    },
+    {
+      "Rank": "6",
+      "Team": "Omaha",
+      "GM": "22",
+      "Tm. Pen. Min.": "301",
+      "Avg.": "13.68"
+    },
+    {
+      "Rank": "7",
+      "Team": "LIU",
+      "GM": "21",
+      "Tm. Pen. Min.": "278",
+      "Avg.": "13.24"
+    },
+    {
+      "Rank": "8",
+      "Team": "Niagara",
+      "GM": "19",
+      "Tm. Pen. Min.": "248",
+      "Avg.": "13.05"
+    },
+    {
+      "Rank": "9",
+      "Team": "Bowling Green",
+      "GM": "20",
+      "Tm. Pen. Min.": "261",
+      "Avg.": "13.05"
+    },
+    {
+      "Rank": "10",
+      "Team": "Clarkson",
+      "GM": "22",
+      "Tm. Pen. Min.": "280",
+      "Avg.": "12.73"
+    },
+    {
+      "Rank": "11",
+      "Team": "Merrimack",
+      "GM": "20",
+      "Tm. Pen. Min.": "250",
+      "Avg.": "12.50"
+    },
+    {
+      "Rank": "12",
+      "Team": "Wisconsin",
+      "GM": "20",
+      "Tm. Pen. Min.": "248",
+      "Avg.": "12.40"
+    },
+    {
+      "Rank": "13",
+      "Team": "Lindenwood",
+      "GM": "20",
+      "Tm. Pen. Min.": "246",
+      "Avg.": "12.30"
+    },
+    {
+      "Rank": "14",
+      "Team": "Brown",
+      "GM": "17",
+      "Tm. Pen. Min.": "206",
+      "Avg.": "12.12"
+    },
+    {
+      "Rank": "15",
+      "Team": "Ohio St.",
+      "GM": "20",
+      "Tm. Pen. Min.": "242",
+      "Avg.": "12.10"
+    },
+    {
+      "Rank": "16",
+      "Team": "Ferris St.",
+      "GM": "24",
+      "Tm. Pen. Min.": "290",
+      "Avg.": "12.08"
+    },
+    {
+      "Rank": "17",
+      "Team": "Boston College",
+      "GM": "18",
+      "Tm. Pen. Min.": "217",
+      "Avg.": "12.06"
+    },
+    {
+      "Rank": "18",
+      "Team": "Army West Point",
+      "GM": "23",
+      "Tm. Pen. Min.": "276",
+      "Avg.": "12.00"
+    },
+    {
+      "Rank": "19",
+      "Team": "Miami (OH)",
+      "GM": "22",
+      "Tm. Pen. Min.": "263",
+      "Avg.": "11.95"
+    },
+    {
+      "Rank": "20",
+      "Team": "Sacred Heart",
+      "GM": "20",
+      "Tm. Pen. Min.": "233",
+      "Avg.": "11.65"
+    },
+    {
+      "Rank": "21",
+      "Team": "Alas. Fairbanks",
+      "GM": "19",
+      "Tm. Pen. Min.": "215",
+      "Avg.": "11.32"
+    },
+    {
+      "Rank": "22",
+      "Team": "Providence",
+      "GM": "20",
+      "Tm. Pen. Min.": "226",
+      "Avg.": "11.30"
+    },
+    {
+      "Rank": "23",
+      "Team": "Minnesota St.",
+      "GM": "23",
+      "Tm. Pen. Min.": "258",
+      "Avg.": "11.22"
+    },
+    {
+      "Rank": "24",
+      "Team": "North Dakota",
+      "GM": "22",
+      "Tm. Pen. Min.": "246",
+      "Avg.": "11.18"
+    },
+    {
+      "Rank": "25",
+      "Team": "Maine",
+      "GM": "23",
+      "Tm. Pen. Min.": "254",
+      "Avg.": "11.04"
+    },
+    {
+      "Rank": "26",
+      "Team": "UMass Lowell",
+      "GM": "21",
+      "Tm. Pen. Min.": "229",
+      "Avg.": "10.90"
+    },
+    {
+      "Rank": "27",
+      "Team": "Northeastern",
+      "GM": "19",
+      "Tm. Pen. Min.": "194",
+      "Avg.": "10.21"
+    },
+    {
+      "Rank": "28",
+      "Team": "Canisius",
+      "GM": "20",
+      "Tm. Pen. Min.": "203",
+      "Avg.": "10.15"
+    },
+    {
+      "Rank": "29",
+      "Team": "Boston U.",
+      "GM": "21",
+      "Tm. Pen. Min.": "212",
+      "Avg.": "10.10"
+    },
+    {
+      "Rank": "30",
+      "Team": "Denver",
+      "GM": "23",
+      "Tm. Pen. Min.": "231",
+      "Avg.": "10.04"
+    },
+    {
+      "Rank": "31",
+      "Team": "Colgate",
+      "GM": "20",
+      "Tm. Pen. Min.": "200",
+      "Avg.": "10.00"
+    },
+    {
+      "Rank": "32",
+      "Team": "Union (NY)",
+      "GM": "21",
+      "Tm. Pen. Min.": "208",
+      "Avg.": "9.90"
+    },
+    {
+      "Rank": "33",
+      "Team": "Alas. Anchorage",
+      "GM": "18",
+      "Tm. Pen. Min.": "178",
+      "Avg.": "9.89"
+    },
+    {
+      "Rank": "34",
+      "Team": "Bentley",
+      "GM": "20",
+      "Tm. Pen. Min.": "196",
+      "Avg.": "9.80"
+    },
+    {
+      "Rank": "35",
+      "Team": "Arizona St.",
+      "GM": "24",
+      "Tm. Pen. Min.": "232",
+      "Avg.": "9.67"
+    },
+    {
+      "Rank": "36",
+      "Team": "Northern Mich.",
+      "GM": "24",
+      "Tm. Pen. Min.": "229",
+      "Avg.": "9.54"
+    },
+    {
+      "Rank": "37",
+      "Team": "St. Thomas (MN)",
+      "GM": "22",
+      "Tm. Pen. Min.": "207",
+      "Avg.": "9.41"
+    },
+    {
+      "Rank": "38",
+      "Team": "St. Lawrence",
+      "GM": "22",
+      "Tm. Pen. Min.": "204",
+      "Avg.": "9.27"
+    },
+    {
+      "Rank": "39",
+      "Team": "RIT",
+      "GM": "22",
+      "Tm. Pen. Min.": "197",
+      "Avg.": "8.95"
+    },
+    {
+      "Rank": "40",
+      "Team": "Lake Superior St.",
+      "GM": "22",
+      "Tm. Pen. Min.": "195",
+      "Avg.": "8.86"
+    },
+    {
+      "Rank": "41",
+      "Team": "Minnesota",
+      "GM": "21",
+      "Tm. Pen. Min.": "186",
+      "Avg.": "8.86"
+    },
+    {
+      "Rank": "42",
+      "Team": "Bemidji St.",
+      "GM": "22",
+      "Tm. Pen. Min.": "194",
+      "Avg.": "8.82"
+    },
+    {
+      "Rank": "-",
+      "Team": "Western Mich.",
+      "GM": "22",
+      "Tm. Pen. Min.": "194",
+      "Avg.": "8.82"
+    },
+    {
+      "Rank": "44",
+      "Team": "UConn",
+      "GM": "21",
+      "Tm. Pen. Min.": "184",
+      "Avg.": "8.76"
+    },
+    {
+      "Rank": "45",
+      "Team": "Michigan Tech",
+      "GM": "24",
+      "Tm. Pen. Min.": "209",
+      "Avg.": "8.71"
+    },
+    {
+      "Rank": "46",
+      "Team": "St. Cloud St.",
+      "GM": "22",
+      "Tm. Pen. Min.": "189",
+      "Avg.": "8.59"
+    },
+    {
+      "Rank": "47",
+      "Team": "Stonehill",
+      "GM": "20",
+      "Tm. Pen. Min.": "169",
+      "Avg.": "8.45"
+    },
+    {
+      "Rank": "48",
+      "Team": "Princeton",
+      "GM": "16",
+      "Tm. Pen. Min.": "135",
+      "Avg.": "8.44"
+    },
+    {
+      "Rank": "49",
+      "Team": "Colorado Col.",
+      "GM": "22",
+      "Tm. Pen. Min.": "184",
+      "Avg.": "8.36"
+    },
+    {
+      "Rank": "50",
+      "Team": "Cornell",
+      "GM": "15",
+      "Tm. Pen. Min.": "122",
+      "Avg.": "8.13"
+    }
+  ]
+}

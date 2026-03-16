@@ -1,0 +1,359 @@
+{
+  "sport": "Men's Ice Hockey",
+  "title": "Short-handed Goals",
+  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "page": 1,
+  "pages": 3,
+  "data": [
+    {
+      "Rank": "1",
+      "Name": "Jonathan Castagna",
+      "Team": "Cornell",
+      "Cl": "Jr.",
+      "SHG": "3"
+    },
+    {
+      "Rank": "-",
+      "Name": "Josh Eernisse",
+      "Team": "Michigan",
+      "Cl": "Jr.",
+      "SHG": "3"
+    },
+    {
+      "Rank": "-",
+      "Name": "Alex Gaffney",
+      "Team": "St. Thomas (MN)",
+      "Cl": "Sr.",
+      "SHG": "3"
+    },
+    {
+      "Rank": "4",
+      "Name": "Kamil Bednarik",
+      "Team": "Boston U.",
+      "Cl": "So.",
+      "SHG": "2"
+    },
+    {
+      "Rank": "-",
+      "Name": "Hunter Bischoff",
+      "Team": "Augustana (SD)",
+      "Cl": "Jr.",
+      "SHG": "2"
+    },
+    {
+      "Rank": "-",
+      "Name": "Ethan Bono",
+      "Team": "Rensselaer",
+      "Cl": "Jr.",
+      "SHG": "2"
+    },
+    {
+      "Rank": "-",
+      "Name": "Dane Dowiak",
+      "Team": "Penn St.",
+      "Cl": "Jr.",
+      "SHG": "2"
+    },
+    {
+      "Rank": "-",
+      "Name": "John Herrington",
+      "Team": "Lake Superior St.",
+      "Cl": "Jr.",
+      "SHG": "2"
+    },
+    {
+      "Rank": "-",
+      "Name": "Dylan James",
+      "Team": "North Dakota",
+      "Cl": "Sr.",
+      "SHG": "2"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jonathan Morello",
+      "Team": "Boston U.",
+      "Cl": "Fr.",
+      "SHG": "2"
+    },
+    {
+      "Rank": "-",
+      "Name": "Josh Nadeau",
+      "Team": "Maine",
+      "Cl": "Jr.",
+      "SHG": "2"
+    },
+    {
+      "Rank": "-",
+      "Name": "Nathan Pilling",
+      "Team": "St. Thomas (MN)",
+      "Cl": "Fr.",
+      "SHG": "2"
+    },
+    {
+      "Rank": "-",
+      "Name": "Max Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "SHG": "2"
+    },
+    {
+      "Rank": "-",
+      "Name": "Lucas Van Vliet",
+      "Team": "St. Thomas (MN)",
+      "Cl": "Fr.",
+      "SHG": "2"
+    },
+    {
+      "Rank": "15",
+      "Name": "Michael Abgrall",
+      "Team": "Holy Cross",
+      "Cl": "Sr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Tanner Adams",
+      "Team": "Providence",
+      "Cl": "Jr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Grant Ahcan",
+      "Team": "St. Cloud St.",
+      "Cl": "Sr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jakub Altrichter",
+      "Team": "Northern Mich.",
+      "Cl": "So.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Erik Bargholtz",
+      "Team": "Clarkson",
+      "Cl": "Sr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Carter Batchelder",
+      "Team": "Lake Superior St.",
+      "Cl": "Jr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Owen Baumgartner",
+      "Team": "Augustana (SD)",
+      "Cl": "Jr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Cole Burtch",
+      "Team": "Augustana (SD)",
+      "Cl": "Jr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Lucas Buzziol",
+      "Team": "Union (NY)",
+      "Cl": "So.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Matthew Cataldo",
+      "Team": "Brown",
+      "Cl": "Fr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Nicholas Chin-DeGraves",
+      "Team": "Penn St.",
+      "Cl": "So.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Brock Cummings",
+      "Team": "Dartmouth",
+      "Cl": "Fr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Brendan Dunphy",
+      "Team": "UConn",
+      "Cl": "Fr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Luca Fantilli",
+      "Team": "Michigan",
+      "Cl": "Sr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Quinn Finley",
+      "Team": "Wisconsin",
+      "Cl": "Jr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Owen Fowler",
+      "Team": "Maine",
+      "Cl": "Sr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Richard Gallant",
+      "Team": "Harvard",
+      "Cl": "Fr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Drew Garzone",
+      "Team": "Princeton",
+      "Cl": "So.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Brendan Gorman",
+      "Team": "Princeton",
+      "Cl": "Sr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jaden Grant",
+      "Team": "Bowling Green",
+      "Cl": "Sr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Barrett Hall",
+      "Team": "St. Cloud St.",
+      "Cl": "Jr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jack Harvey",
+      "Team": "Boston U.",
+      "Cl": "Jr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Ethan Hay",
+      "Team": "Miami (OH)",
+      "Cl": "Fr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Chris Hedden",
+      "Team": "Air Force",
+      "Cl": "Sr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jack Horbach",
+      "Team": "Wisconsin",
+      "Cl": "Sr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Garrett Horsager",
+      "Team": "Bentley",
+      "Cl": "Jr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Frank Ireland",
+      "Team": "Stonehill",
+      "Cl": "Sr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Simon Isabelle",
+      "Team": "RIT",
+      "Cl": "Sr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Owain Johnston",
+      "Team": "Holy Cross",
+      "Cl": "Fr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Ollie Josephson",
+      "Team": "North Dakota",
+      "Cl": "Fr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Michael Kadlecik",
+      "Team": "Air Force",
+      "Cl": "So.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Killian Kiecker-Olson",
+      "Team": "Canisius",
+      "Cl": "Sr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Oskar Komarov",
+      "Team": "Maine",
+      "Cl": "So.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Alex Krause",
+      "Team": "Dartmouth",
+      "Cl": "Sr.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Matthew Kursonis",
+      "Team": "Holy Cross",
+      "Cl": "So.",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Name": "Parker Lalonde",
+      "Team": "Merrimack",
+      "Cl": "Fr.",
+      "SHG": "1"
+    }
+  ]
+}

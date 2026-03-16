@@ -1,0 +1,100 @@
+{
+  "sport": "Men's Ice Hockey",
+  "title": "Power-Play Percentage",
+  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "page": 2,
+  "pages": 2,
+  "data": [
+    {
+      "Rank": "-",
+      "Team": "Colorado Col.",
+      "PPG": "11",
+      "PPA": "75",
+      "Pct.": ".147"
+    },
+    {
+      "Rank": "52",
+      "Team": "Miami (OH)",
+      "PPG": "13",
+      "PPA": "92",
+      "Pct.": ".141"
+    },
+    {
+      "Rank": "53",
+      "Team": "Ferris St.",
+      "PPG": "12",
+      "PPA": "87",
+      "Pct.": ".138"
+    },
+    {
+      "Rank": "-",
+      "Team": "Rensselaer",
+      "PPG": "8",
+      "PPA": "58",
+      "Pct.": ".138"
+    },
+    {
+      "Rank": "55",
+      "Team": "Vermont",
+      "PPG": "6",
+      "PPA": "44",
+      "Pct.": ".136"
+    },
+    {
+      "Rank": "56",
+      "Team": "Canisius",
+      "PPG": "8",
+      "PPA": "62",
+      "Pct.": ".129"
+    },
+    {
+      "Rank": "57",
+      "Team": "St. Lawrence",
+      "PPG": "10",
+      "PPA": "78",
+      "Pct.": ".128"
+    },
+    {
+      "Rank": "58",
+      "Team": "Stonehill",
+      "PPG": "8",
+      "PPA": "64",
+      "Pct.": ".125"
+    },
+    {
+      "Rank": "59",
+      "Team": "Holy Cross",
+      "PPG": "10",
+      "PPA": "81",
+      "Pct.": ".123"
+    },
+    {
+      "Rank": "60",
+      "Team": "Northern Mich.",
+      "PPG": "9",
+      "PPA": "76",
+      "Pct.": ".118"
+    },
+    {
+      "Rank": "61",
+      "Team": "RIT",
+      "PPG": "7",
+      "PPA": "75",
+      "Pct.": ".093"
+    },
+    {
+      "Rank": "62",
+      "Team": "Brown",
+      "PPG": "3",
+      "PPA": "45",
+      "Pct.": ".067"
+    },
+    {
+      "Rank": "63",
+      "Team": "Mercyhurst",
+      "PPG": "4",
+      "PPA": "61",
+      "Pct.": ".066"
+    }
+  ]
+}

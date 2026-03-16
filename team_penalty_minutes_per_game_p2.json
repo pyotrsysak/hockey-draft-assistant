@@ -1,0 +1,100 @@
+{
+  "sport": "Men's Ice Hockey",
+  "title": "Team Penalty Minutes Per Game",
+  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "page": 2,
+  "pages": 2,
+  "data": [
+    {
+      "Rank": "51",
+      "Team": "Mercyhurst",
+      "GM": "20",
+      "Tm. Pen. Min.": "161",
+      "Avg.": "8.05"
+    },
+    {
+      "Rank": "52",
+      "Team": "Air Force",
+      "GM": "22",
+      "Tm. Pen. Min.": "175",
+      "Avg.": "7.95"
+    },
+    {
+      "Rank": "53",
+      "Team": "Minn. Duluth",
+      "GM": "22",
+      "Tm. Pen. Min.": "173",
+      "Avg.": "7.86"
+    },
+    {
+      "Rank": "54",
+      "Team": "Robert Morris",
+      "GM": "20",
+      "Tm. Pen. Min.": "157",
+      "Avg.": "7.85"
+    },
+    {
+      "Rank": "55",
+      "Team": "Rensselaer",
+      "GM": "21",
+      "Tm. Pen. Min.": "164",
+      "Avg.": "7.81"
+    },
+    {
+      "Rank": "56",
+      "Team": "Quinnipiac",
+      "GM": "22",
+      "Tm. Pen. Min.": "165",
+      "Avg.": "7.50"
+    },
+    {
+      "Rank": "57",
+      "Team": "New Hampshire",
+      "GM": "19",
+      "Tm. Pen. Min.": "140",
+      "Avg.": "7.37"
+    },
+    {
+      "Rank": "58",
+      "Team": "Yale",
+      "GM": "16",
+      "Tm. Pen. Min.": "116",
+      "Avg.": "7.25"
+    },
+    {
+      "Rank": "59",
+      "Team": "Augustana (SD)",
+      "GM": "23",
+      "Tm. Pen. Min.": "164",
+      "Avg.": "7.13"
+    },
+    {
+      "Rank": "60",
+      "Team": "Vermont",
+      "GM": "19",
+      "Tm. Pen. Min.": "130",
+      "Avg.": "6.84"
+    },
+    {
+      "Rank": "61",
+      "Team": "Massachusetts",
+      "GM": "20",
+      "Tm. Pen. Min.": "136",
+      "Avg.": "6.80"
+    },
+    {
+      "Rank": "62",
+      "Team": "Harvard",
+      "GM": "15",
+      "Tm. Pen. Min.": "101",
+      "Avg.": "6.73"
+    },
+    {
+      "Rank": "63",
+      "Team": "Dartmouth",
+      "GM": "17",
+      "Tm. Pen. Min.": "88",
+      "Avg.": "5.18"
+    }
+  ]
+}

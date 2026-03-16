@@ -1,0 +1,459 @@
+{
+  "sport": "Men's Ice Hockey",
+  "title": "Goals per Game",
+  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "page": 1,
+  "pages": 2,
+  "data": [
+    {
+      "Rank": "1",
+      "Name": "Hayden Stavroff",
+      "Team": "Dartmouth",
+      "Cl": "So.",
+      "Ind. Games": "17",
+      "Goals": "17",
+      "Avg.": "1.00"
+    },
+    {
+      "Rank": "2",
+      "Name": "Felix Trudeau",
+      "Team": "Sacred Heart",
+      "Cl": "Sr.",
+      "Ind. Games": "19",
+      "Goals": "17",
+      "Avg.": ".89"
+    },
+    {
+      "Rank": "3",
+      "Name": "Will Horcoff",
+      "Team": "Michigan",
+      "Cl": "So.",
+      "Ind. Games": "22",
+      "Goals": "19",
+      "Avg.": ".86"
+    },
+    {
+      "Rank": "-",
+      "Name": "Max Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "22",
+      "Goals": "19",
+      "Avg.": ".86"
+    },
+    {
+      "Rank": "5",
+      "Name": "Kai Daniells",
+      "Team": "Princeton",
+      "Cl": "Jr.",
+      "Ind. Games": "16",
+      "Goals": "13",
+      "Avg.": ".81"
+    },
+    {
+      "Rank": "6",
+      "Name": "Porter Martone",
+      "Team": "Michigan St.",
+      "Cl": "Fr.",
+      "Ind. Games": "18",
+      "Goals": "14",
+      "Avg.": ".78"
+    },
+    {
+      "Rank": "7",
+      "Name": "Justin Poirier",
+      "Team": "Maine",
+      "Cl": "Fr.",
+      "Ind. Games": "23",
+      "Goals": "17",
+      "Avg.": ".74"
+    },
+    {
+      "Rank": "8",
+      "Name": "Brandon Buhr",
+      "Team": "Union (NY)",
+      "Cl": "Sr.",
+      "Ind. Games": "21",
+      "Goals": "15",
+      "Avg.": ".71"
+    },
+    {
+      "Rank": "9",
+      "Name": "Lucas Wahlin",
+      "Team": "St. Thomas (MN)",
+      "Cl": "Sr.",
+      "Ind. Games": "20",
+      "Goals": "14",
+      "Avg.": ".70"
+    },
+    {
+      "Rank": "10",
+      "Name": "Markus Vidicek",
+      "Team": "Quinnipiac",
+      "Cl": "Fr.",
+      "Ind. Games": "22",
+      "Goals": "14",
+      "Avg.": ".64"
+    },
+    {
+      "Rank": "-",
+      "Name": "William Whitelaw",
+      "Team": "Western Mich.",
+      "Cl": "Jr.",
+      "Ind. Games": "22",
+      "Goals": "14",
+      "Avg.": ".64"
+    },
+    {
+      "Rank": "12",
+      "Name": "James Hagens",
+      "Team": "Boston College",
+      "Cl": "So.",
+      "Ind. Games": "16",
+      "Goals": "10",
+      "Avg.": ".62"
+    },
+    {
+      "Rank": "13",
+      "Name": "Brodie Ziemer",
+      "Team": "Minnesota",
+      "Cl": "So.",
+      "Ind. Games": "21",
+      "Goals": "13",
+      "Avg.": ".62"
+    },
+    {
+      "Rank": "14",
+      "Name": "Dean Letourneau",
+      "Team": "Boston College",
+      "Cl": "So.",
+      "Ind. Games": "18",
+      "Goals": "11",
+      "Avg.": ".61"
+    },
+    {
+      "Rank": "15",
+      "Name": "Jonathan Castagna",
+      "Team": "Cornell",
+      "Cl": "Jr.",
+      "Ind. Games": "15",
+      "Goals": "9",
+      "Avg.": ".60"
+    },
+    {
+      "Rank": "-",
+      "Name": "Charlie Stramel",
+      "Team": "Michigan St.",
+      "Cl": "Sr.",
+      "Ind. Games": "20",
+      "Goals": "12",
+      "Avg.": ".60"
+    },
+    {
+      "Rank": "17",
+      "Name": "Austin Burnevik",
+      "Team": "St. Cloud St.",
+      "Cl": "So.",
+      "Ind. Games": "22",
+      "Goals": "13",
+      "Avg.": ".59"
+    },
+    {
+      "Rank": "-",
+      "Name": "Alex Gaffney",
+      "Team": "St. Thomas (MN)",
+      "Cl": "Sr.",
+      "Ind. Games": "22",
+      "Goals": "13",
+      "Avg.": ".59"
+    },
+    {
+      "Rank": "-",
+      "Name": "Oliver Peer",
+      "Team": "Bemidji St.",
+      "Cl": "Jr.",
+      "Ind. Games": "22",
+      "Goals": "13",
+      "Avg.": ".59"
+    },
+    {
+      "Rank": "-",
+      "Name": "Ben Strinden",
+      "Team": "North Dakota",
+      "Cl": "Sr.",
+      "Ind. Games": "22",
+      "Goals": "13",
+      "Avg.": ".59"
+    },
+    {
+      "Rank": "21",
+      "Name": "Dylan Hryckowian",
+      "Team": "Northeastern",
+      "Cl": "Jr.",
+      "Ind. Games": "19",
+      "Goals": "11",
+      "Avg.": ".58"
+    },
+    {
+      "Rank": "22",
+      "Name": "Eric Pohlkamp",
+      "Team": "Denver",
+      "Cl": "Jr.",
+      "Ind. Games": "23",
+      "Goals": "13",
+      "Avg.": ".57"
+    },
+    {
+      "Rank": "23",
+      "Name": "Brendan Gorman",
+      "Team": "Princeton",
+      "Cl": "Sr.",
+      "Ind. Games": "16",
+      "Goals": "9",
+      "Avg.": ".56"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jake Manfre",
+      "Team": "Princeton",
+      "Cl": "So.",
+      "Ind. Games": "16",
+      "Goals": "9",
+      "Avg.": ".56"
+    },
+    {
+      "Rank": "25",
+      "Name": "Quinn Finley",
+      "Team": "Wisconsin",
+      "Cl": "Jr.",
+      "Ind. Games": "18",
+      "Goals": "10",
+      "Avg.": ".56"
+    },
+    {
+      "Rank": "26",
+      "Name": "V\u00e1clav Nestra\u0161il",
+      "Team": "Massachusetts",
+      "Cl": "Fr.",
+      "Ind. Games": "20",
+      "Goals": "11",
+      "Avg.": ".55"
+    },
+    {
+      "Rank": "-",
+      "Name": "JJ Wiebusch",
+      "Team": "Penn St.",
+      "Cl": "So.",
+      "Ind. Games": "20",
+      "Goals": "11",
+      "Avg.": ".55"
+    },
+    {
+      "Rank": "28",
+      "Name": "Dylan James",
+      "Team": "North Dakota",
+      "Cl": "Sr.",
+      "Ind. Games": "22",
+      "Goals": "12",
+      "Avg.": ".55"
+    },
+    {
+      "Rank": "-",
+      "Name": "Chris Pelosi",
+      "Team": "Quinnipiac",
+      "Cl": "So.",
+      "Ind. Games": "22",
+      "Goals": "12",
+      "Avg.": ".55"
+    },
+    {
+      "Rank": "-",
+      "Name": "Ethan Wyttenbach",
+      "Team": "Quinnipiac",
+      "Cl": "Fr.",
+      "Ind. Games": "22",
+      "Goals": "12",
+      "Avg.": ".55"
+    },
+    {
+      "Rank": "31",
+      "Name": "Joey Muldowney",
+      "Team": "UConn",
+      "Cl": "Jr.",
+      "Ind. Games": "17",
+      "Goals": "9",
+      "Avg.": ".53"
+    },
+    {
+      "Rank": "-",
+      "Name": "Morgan Winters",
+      "Team": "New Hampshire",
+      "Cl": "Sr.",
+      "Ind. Games": "17",
+      "Goals": "9",
+      "Avg.": ".53"
+    },
+    {
+      "Rank": "33",
+      "Name": "Dillan Bentley",
+      "Team": "UMass Lowell",
+      "Cl": "Sr.",
+      "Ind. Games": "19",
+      "Goals": "10",
+      "Avg.": ".53"
+    },
+    {
+      "Rank": "34",
+      "Name": "Caiden Gault",
+      "Team": "Northern Mich.",
+      "Cl": "Sr.",
+      "Ind. Games": "23",
+      "Goals": "12",
+      "Avg.": ".52"
+    },
+    {
+      "Rank": "35",
+      "Name": "Matt DiMarsico",
+      "Team": "Penn St.",
+      "Cl": "Jr.",
+      "Ind. Games": "20",
+      "Goals": "10",
+      "Avg.": ".50"
+    },
+    {
+      "Rank": "-",
+      "Name": "Christian Fitzgerald",
+      "Team": "Wisconsin",
+      "Cl": "Sr.",
+      "Ind. Games": "20",
+      "Goals": "10",
+      "Avg.": ".50"
+    },
+    {
+      "Rank": "-",
+      "Name": "Tyson Gross",
+      "Team": "St. Cloud St.",
+      "Cl": "Jr.",
+      "Ind. Games": "22",
+      "Goals": "11",
+      "Avg.": ".50"
+    },
+    {
+      "Rank": "-",
+      "Name": "Michael Hage",
+      "Team": "Michigan",
+      "Cl": "So.",
+      "Ind. Games": "22",
+      "Goals": "11",
+      "Avg.": ".50"
+    },
+    {
+      "Rank": "-",
+      "Name": "Cruz Lucius",
+      "Team": "Arizona St.",
+      "Cl": "Sr.",
+      "Ind. Games": "24",
+      "Goals": "12",
+      "Avg.": ".50"
+    },
+    {
+      "Rank": "-",
+      "Name": "Ronan O'Donnell",
+      "Team": "Yale",
+      "Cl": "So.",
+      "Ind. Games": "16",
+      "Goals": "8",
+      "Avg.": ".50"
+    },
+    {
+      "Rank": "-",
+      "Name": "Nick Pierre",
+      "Team": "Merrimack",
+      "Cl": "So.",
+      "Ind. Games": "20",
+      "Goals": "10",
+      "Avg.": ".50"
+    },
+    {
+      "Rank": "-",
+      "Name": "Cullen Potter",
+      "Team": "Arizona St.",
+      "Cl": "So.",
+      "Ind. Games": "24",
+      "Goals": "12",
+      "Avg.": ".50"
+    },
+    {
+      "Rank": "-",
+      "Name": "Liam Valente",
+      "Team": "Western Mich.",
+      "Cl": "Sr.",
+      "Ind. Games": "22",
+      "Goals": "11",
+      "Avg.": ".50"
+    },
+    {
+      "Rank": "44",
+      "Name": "Josh Nadeau",
+      "Team": "Maine",
+      "Cl": "Jr.",
+      "Ind. Games": "21",
+      "Goals": "10",
+      "Avg.": ".48"
+    },
+    {
+      "Rank": "-",
+      "Name": "Will Zellers",
+      "Team": "North Dakota",
+      "Cl": "Fr.",
+      "Ind. Games": "21",
+      "Goals": "10",
+      "Avg.": ".48"
+    },
+    {
+      "Rank": "46",
+      "Name": "Hank Cleaves",
+      "Team": "Dartmouth",
+      "Cl": "So.",
+      "Ind. Games": "17",
+      "Goals": "8",
+      "Avg.": ".47"
+    },
+    {
+      "Rank": "-",
+      "Name": "Cole Eiserman",
+      "Team": "Boston U.",
+      "Cl": "So.",
+      "Ind. Games": "17",
+      "Goals": "8",
+      "Avg.": ".47"
+    },
+    {
+      "Rank": "-",
+      "Name": "Maxim Muranov",
+      "Team": "Niagara",
+      "Cl": "Fr.",
+      "Ind. Games": "17",
+      "Goals": "8",
+      "Avg.": ".47"
+    },
+    {
+      "Rank": "49",
+      "Name": "Casey Severo",
+      "Team": "Harvard",
+      "Cl": "Sr.",
+      "Ind. Games": "15",
+      "Goals": "7",
+      "Avg.": ".47"
+    },
+    {
+      "Rank": "-",
+      "Name": "Philip Tresca",
+      "Team": "Harvard",
+      "Cl": "Sr.",
+      "Ind. Games": "15",
+      "Goals": "7",
+      "Avg.": ".47"
+    }
+  ]
+}

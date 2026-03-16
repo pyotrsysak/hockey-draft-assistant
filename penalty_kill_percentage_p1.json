@@ -1,0 +1,359 @@
+{
+  "sport": "Men's Ice Hockey",
+  "title": "Penalty Killing Percentage",
+  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "page": 1,
+  "pages": 2,
+  "data": [
+    {
+      "Rank": "1",
+      "Team": "Harvard",
+      "Opp PPG": "3",
+      "Opp PP Att.": "37",
+      "Pct.": ".919"
+    },
+    {
+      "Rank": "2",
+      "Team": "Union (NY)",
+      "Opp PPG": "7",
+      "Opp PP Att.": "73",
+      "Pct.": ".904"
+    },
+    {
+      "Rank": "3",
+      "Team": "Dartmouth",
+      "Opp PPG": "4",
+      "Opp PP Att.": "38",
+      "Pct.": ".895"
+    },
+    {
+      "Rank": "4",
+      "Team": "Penn St.",
+      "Opp PPG": "9",
+      "Opp PP Att.": "80",
+      "Pct.": ".888"
+    },
+    {
+      "Rank": "5",
+      "Team": "Augustana (SD)",
+      "Opp PPG": "8",
+      "Opp PP Att.": "70",
+      "Pct.": ".886"
+    },
+    {
+      "Rank": "6",
+      "Team": "RIT",
+      "Opp PPG": "8",
+      "Opp PP Att.": "68",
+      "Pct.": ".882"
+    },
+    {
+      "Rank": "7",
+      "Team": "Minn. Duluth",
+      "Opp PPG": "8",
+      "Opp PP Att.": "67",
+      "Pct.": ".881"
+    },
+    {
+      "Rank": "8",
+      "Team": "Northeastern",
+      "Opp PPG": "8",
+      "Opp PP Att.": "59",
+      "Pct.": ".864"
+    },
+    {
+      "Rank": "9",
+      "Team": "Bentley",
+      "Opp PPG": "10",
+      "Opp PP Att.": "70",
+      "Pct.": ".857"
+    },
+    {
+      "Rank": "10",
+      "Team": "Clarkson",
+      "Opp PPG": "12",
+      "Opp PP Att.": "81",
+      "Pct.": ".852"
+    },
+    {
+      "Rank": "-",
+      "Team": "Michigan Tech",
+      "Opp PPG": "12",
+      "Opp PP Att.": "81",
+      "Pct.": ".852"
+    },
+    {
+      "Rank": "12",
+      "Team": "Boston U.",
+      "Opp PPG": "11",
+      "Opp PP Att.": "73",
+      "Pct.": ".849"
+    },
+    {
+      "Rank": "-",
+      "Team": "Canisius",
+      "Opp PPG": "11",
+      "Opp PP Att.": "73",
+      "Pct.": ".849"
+    },
+    {
+      "Rank": "14",
+      "Team": "New Hampshire",
+      "Opp PPG": "9",
+      "Opp PP Att.": "59",
+      "Pct.": ".847"
+    },
+    {
+      "Rank": "15",
+      "Team": "Sacred Heart",
+      "Opp PPG": "11",
+      "Opp PP Att.": "72",
+      "Pct.": ".847"
+    },
+    {
+      "Rank": "16",
+      "Team": "Quinnipiac",
+      "Opp PPG": "11",
+      "Opp PP Att.": "69",
+      "Pct.": ".841"
+    },
+    {
+      "Rank": "17",
+      "Team": "Boston College",
+      "Opp PPG": "10",
+      "Opp PP Att.": "61",
+      "Pct.": ".836"
+    },
+    {
+      "Rank": "18",
+      "Team": "Arizona St.",
+      "Opp PPG": "13",
+      "Opp PP Att.": "79",
+      "Pct.": ".835"
+    },
+    {
+      "Rank": "19",
+      "Team": "Bowling Green",
+      "Opp PPG": "13",
+      "Opp PP Att.": "78",
+      "Pct.": ".833"
+    },
+    {
+      "Rank": "20",
+      "Team": "Merrimack",
+      "Opp PPG": "13",
+      "Opp PP Att.": "76",
+      "Pct.": ".829"
+    },
+    {
+      "Rank": "21",
+      "Team": "North Dakota",
+      "Opp PPG": "12",
+      "Opp PP Att.": "70",
+      "Pct.": ".829"
+    },
+    {
+      "Rank": "22",
+      "Team": "Notre Dame",
+      "Opp PPG": "11",
+      "Opp PP Att.": "64",
+      "Pct.": ".828"
+    },
+    {
+      "Rank": "23",
+      "Team": "Michigan St.",
+      "Opp PPG": "14",
+      "Opp PP Att.": "81",
+      "Pct.": ".827"
+    },
+    {
+      "Rank": "24",
+      "Team": "Providence",
+      "Opp PPG": "14",
+      "Opp PP Att.": "80",
+      "Pct.": ".825"
+    },
+    {
+      "Rank": "25",
+      "Team": "Air Force",
+      "Opp PPG": "13",
+      "Opp PP Att.": "74",
+      "Pct.": ".824"
+    },
+    {
+      "Rank": "26",
+      "Team": "Minnesota St.",
+      "Opp PPG": "12",
+      "Opp PP Att.": "68",
+      "Pct.": ".824"
+    },
+    {
+      "Rank": "27",
+      "Team": "Denver",
+      "Opp PPG": "11",
+      "Opp PP Att.": "62",
+      "Pct.": ".823"
+    },
+    {
+      "Rank": "28",
+      "Team": "Michigan",
+      "Opp PPG": "13",
+      "Opp PP Att.": "73",
+      "Pct.": ".822"
+    },
+    {
+      "Rank": "29",
+      "Team": "Western Mich.",
+      "Opp PPG": "14",
+      "Opp PP Att.": "78",
+      "Pct.": ".821"
+    },
+    {
+      "Rank": "30",
+      "Team": "UMass Lowell",
+      "Opp PPG": "15",
+      "Opp PP Att.": "82",
+      "Pct.": ".817"
+    },
+    {
+      "Rank": "31",
+      "Team": "Cornell",
+      "Opp PPG": "10",
+      "Opp PP Att.": "51",
+      "Pct.": ".804"
+    },
+    {
+      "Rank": "32",
+      "Team": "Robert Morris",
+      "Opp PPG": "12",
+      "Opp PP Att.": "61",
+      "Pct.": ".803"
+    },
+    {
+      "Rank": "33",
+      "Team": "UConn",
+      "Opp PPG": "14",
+      "Opp PP Att.": "70",
+      "Pct.": ".800"
+    },
+    {
+      "Rank": "34",
+      "Team": "Miami (OH)",
+      "Opp PPG": "18",
+      "Opp PP Att.": "88",
+      "Pct.": ".795"
+    },
+    {
+      "Rank": "35",
+      "Team": "Princeton",
+      "Opp PPG": "11",
+      "Opp PP Att.": "53",
+      "Pct.": ".792"
+    },
+    {
+      "Rank": "-",
+      "Team": "Wisconsin",
+      "Opp PPG": "11",
+      "Opp PP Att.": "53",
+      "Pct.": ".792"
+    },
+    {
+      "Rank": "37",
+      "Team": "Ohio St.",
+      "Opp PPG": "16",
+      "Opp PP Att.": "77",
+      "Pct.": ".792"
+    },
+    {
+      "Rank": "38",
+      "Team": "Yale",
+      "Opp PPG": "10",
+      "Opp PP Att.": "48",
+      "Pct.": ".792"
+    },
+    {
+      "Rank": "39",
+      "Team": "Holy Cross",
+      "Opp PPG": "17",
+      "Opp PP Att.": "81",
+      "Pct.": ".790"
+    },
+    {
+      "Rank": "40",
+      "Team": "Army West Point",
+      "Opp PPG": "19",
+      "Opp PP Att.": "88",
+      "Pct.": ".784"
+    },
+    {
+      "Rank": "41",
+      "Team": "Bemidji St.",
+      "Opp PPG": "18",
+      "Opp PP Att.": "83",
+      "Pct.": ".783"
+    },
+    {
+      "Rank": "42",
+      "Team": "Stonehill",
+      "Opp PPG": "15",
+      "Opp PP Att.": "69",
+      "Pct.": ".783"
+    },
+    {
+      "Rank": "43",
+      "Team": "Alas. Fairbanks",
+      "Opp PPG": "19",
+      "Opp PP Att.": "85",
+      "Pct.": ".776"
+    },
+    {
+      "Rank": "-",
+      "Team": "Niagara",
+      "Opp PPG": "19",
+      "Opp PP Att.": "85",
+      "Pct.": ".776"
+    },
+    {
+      "Rank": "45",
+      "Team": "Colgate",
+      "Opp PPG": "15",
+      "Opp PP Att.": "67",
+      "Pct.": ".776"
+    },
+    {
+      "Rank": "46",
+      "Team": "LIU",
+      "Opp PPG": "21",
+      "Opp PP Att.": "93",
+      "Pct.": ".774"
+    },
+    {
+      "Rank": "47",
+      "Team": "St. Thomas (MN)",
+      "Opp PPG": "17",
+      "Opp PP Att.": "75",
+      "Pct.": ".773"
+    },
+    {
+      "Rank": "48",
+      "Team": "Massachusetts",
+      "Opp PPG": "12",
+      "Opp PP Att.": "52",
+      "Pct.": ".769"
+    },
+    {
+      "Rank": "49",
+      "Team": "Maine",
+      "Opp PPG": "22",
+      "Opp PP Att.": "92",
+      "Pct.": ".761"
+    },
+    {
+      "Rank": "50",
+      "Team": "Colorado Col.",
+      "Opp PPG": "18",
+      "Opp PP Att.": "75",
+      "Pct.": ".760"
+    }
+  ]
+}
