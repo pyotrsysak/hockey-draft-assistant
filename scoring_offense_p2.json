@@ -1,100 +1,100 @@
 {
   "sport": "Men's Ice Hockey",
   "title": "Scoring Offense",
-  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "updated": "Saturday, March 14, 2026 6:03 am - Through games Friday, March 13, 2026",
   "page": 2,
   "pages": 2,
   "data": [
     {
       "Rank": "51",
-      "Team": "Yale",
-      "GM": "16",
-      "Goals": "39",
-      "Avg.": "2.44"
+      "Team": "Lake Superior St.",
+      "GM": "36",
+      "Goals": "92",
+      "Avg.": "2.56"
     },
     {
       "Rank": "52",
-      "Team": "Brown",
-      "GM": "17",
-      "Goals": "40",
-      "Avg.": "2.35"
+      "Team": "Yale",
+      "GM": "31",
+      "Goals": "79",
+      "Avg.": "2.55"
     },
     {
       "Rank": "53",
-      "Team": "Ferris St.",
-      "GM": "24",
-      "Goals": "55",
-      "Avg.": "2.29"
+      "Team": "Stonehill",
+      "GM": "35",
+      "Goals": "88",
+      "Avg.": "2.51"
     },
     {
       "Rank": "54",
-      "Team": "Robert Morris",
-      "GM": "20",
-      "Goals": "45",
-      "Avg.": "2.25"
+      "Team": "Niagara",
+      "GM": "37",
+      "Goals": "93",
+      "Avg.": "2.51"
     },
     {
-      "Rank": "-",
-      "Team": "Stonehill",
-      "GM": "20",
-      "Goals": "45",
-      "Avg.": "2.25"
+      "Rank": "55",
+      "Team": "Ferris St.",
+      "GM": "37",
+      "Goals": "91",
+      "Avg.": "2.46"
     },
     {
       "Rank": "56",
-      "Team": "New Hampshire",
-      "GM": "19",
-      "Goals": "42",
-      "Avg.": "2.21"
+      "Team": "St. Lawrence",
+      "GM": "35",
+      "Goals": "85",
+      "Avg.": "2.43"
     },
     {
       "Rank": "57",
-      "Team": "Alas. Fairbanks",
-      "GM": "19",
-      "Goals": "41",
-      "Avg.": "2.16"
+      "Team": "Rensselaer",
+      "GM": "35",
+      "Goals": "80",
+      "Avg.": "2.29"
     },
     {
       "Rank": "58",
-      "Team": "St. Lawrence",
-      "GM": "22",
-      "Goals": "45",
-      "Avg.": "2.05"
+      "Team": "Vermont",
+      "GM": "35",
+      "Goals": "73",
+      "Avg.": "2.09"
     },
     {
       "Rank": "59",
-      "Team": "Rensselaer",
-      "GM": "21",
-      "Goals": "41",
-      "Avg.": "1.95"
+      "Team": "Brown",
+      "GM": "31",
+      "Goals": "63",
+      "Avg.": "2.03"
     },
     {
       "Rank": "60",
-      "Team": "Vermont",
-      "GM": "19",
-      "Goals": "35",
-      "Avg.": "1.84"
+      "Team": "New Hampshire",
+      "GM": "35",
+      "Goals": "68",
+      "Avg.": "1.94"
     },
     {
       "Rank": "61",
-      "Team": "Alas. Anchorage",
-      "GM": "18",
-      "Goals": "30",
-      "Avg.": "1.67"
+      "Team": "Mercyhurst",
+      "GM": "37",
+      "Goals": "65",
+      "Avg.": "1.76"
     },
     {
       "Rank": "62",
-      "Team": "Northern Mich.",
-      "GM": "24",
-      "Goals": "35",
-      "Avg.": "1.46"
+      "Team": "Alas. Anchorage",
+      "GM": "33",
+      "Goals": "57",
+      "Avg.": "1.73"
     },
     {
       "Rank": "63",
-      "Team": "Mercyhurst",
-      "GM": "20",
-      "Goals": "26",
-      "Avg.": "1.30"
+      "Team": "Northern Mich.",
+      "GM": "34",
+      "Goals": "56",
+      "Avg.": "1.65"
     }
   ]
 }

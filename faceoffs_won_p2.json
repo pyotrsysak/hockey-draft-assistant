@@ -1,261 +1,243 @@
 {
   "sport": "Men's Ice Hockey",
   "title": "Faceoffs won",
-  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "updated": "Saturday, March 14, 2026 6:03 am - Through games Friday, March 13, 2026",
   "page": 2,
   "pages": 2,
   "data": [
     {
       "Rank": "51",
-      "Name": "Tabor Heaslip",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "FO won": "173",
-      "FO lost": "162"
-    },
-    {
-      "Rank": "-",
-      "Name": "Joel Lehtinen",
-      "Team": "Stonehill",
-      "Cl": "So.",
-      "Ind. Games": "20",
-      "FO won": "173",
-      "FO lost": "154"
-    },
-    {
-      "Rank": "-",
-      "Name": "Riley Wallack",
-      "Team": "Ferris St.",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "FO won": "173",
-      "FO lost": "204"
-    },
-    {
-      "Rank": "54",
       "Name": "Jimmy Clark",
       "Team": "Minnesota",
       "Cl": "Jr.",
-      "Ind. Games": "21",
-      "FO won": "171",
-      "FO lost": "212"
+      "Ind. Games": "36",
+      "FO won": "305",
+      "FO lost": "336"
     },
     {
-      "Rank": "55",
-      "Name": "Ben Doran",
-      "Team": "Bowling Green",
-      "Cl": "Jr.",
-      "Ind. Games": "20",
-      "FO won": "169",
-      "FO lost": "151"
+      "Rank": "52",
+      "Name": "Jakub Altrichter",
+      "Team": "Northern Mich.",
+      "Cl": "So.",
+      "Ind. Games": "27",
+      "FO won": "304",
+      "FO lost": "273"
     },
     {
-      "Rank": "-",
+      "Rank": "53",
       "Name": "Arlo Merritt",
       "Team": "Bentley",
       "Cl": "Sr.",
-      "Ind. Games": "20",
-      "FO won": "169",
-      "FO lost": "160"
+      "Ind. Games": "37",
+      "FO won": "303",
+      "FO lost": "277"
     },
     {
-      "Rank": "57",
-      "Name": "Tiernan Shoudy",
-      "Team": "Michigan St.",
-      "Cl": "Sr.",
-      "Ind. Games": "20",
-      "FO won": "168",
-      "FO lost": "128"
+      "Rank": "54",
+      "Name": "Ryan Walsh",
+      "Team": "Cornell",
+      "Cl": "Jr.",
+      "Ind. Games": "29",
+      "FO won": "301",
+      "FO lost": "251"
+    },
+    {
+      "Rank": "55",
+      "Name": "Brendan Lamb",
+      "Team": "Mercyhurst",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "FO won": "300",
+      "FO lost": "340"
+    },
+    {
+      "Rank": "56",
+      "Name": "Joel Lehtinen",
+      "Team": "Stonehill",
+      "Cl": "So.",
+      "Ind. Games": "34",
+      "FO won": "298",
+      "FO lost": "271"
     },
     {
       "Rank": "-",
-      "Name": "Riley Thompson",
-      "Team": "Ohio St.",
+      "Name": "Trent Wilson",
+      "Team": "Robert Morris",
       "Cl": "So.",
-      "Ind. Games": "20",
-      "FO won": "168",
-      "FO lost": "151"
+      "Ind. Games": "37",
+      "FO won": "298",
+      "FO lost": "236"
+    },
+    {
+      "Rank": "58",
+      "Name": "Cy LeClerc",
+      "Team": "New Hampshire",
+      "Cl": "Sr.",
+      "Ind. Games": "34",
+      "FO won": "296",
+      "FO lost": "253"
     },
     {
       "Rank": "59",
-      "Name": "Giovanni Morneau",
-      "Team": "Lindenwood",
-      "Cl": "So.",
-      "Ind. Games": "20",
-      "FO won": "167",
-      "FO lost": "156"
-    },
-    {
-      "Rank": "60",
-      "Name": "Noah Morneau",
-      "Team": "Bowling Green",
-      "Cl": "Fr.",
-      "Ind. Games": "19",
-      "FO won": "166",
-      "FO lost": "112"
+      "Name": "Kieran Cebrian",
+      "Team": "Denver",
+      "Cl": "Jr.",
+      "Ind. Games": "37",
+      "FO won": "294",
+      "FO lost": "270"
     },
     {
       "Rank": "-",
-      "Name": "Nolan Roed",
-      "Team": "St. Cloud St.",
-      "Cl": "Fr.",
-      "Ind. Games": "22",
-      "FO won": "166",
-      "FO lost": "138"
-    },
-    {
-      "Rank": "62",
-      "Name": "Brayden Schuurman",
-      "Team": "Colorado Col.",
-      "Cl": "Fr.",
-      "Ind. Games": "22",
-      "FO won": "165",
-      "FO lost": "133"
-    },
-    {
-      "Rank": "-",
-      "Name": "Easton Wainwright",
-      "Team": "Colgate",
-      "Cl": "Fr.",
-      "Ind. Games": "20",
-      "FO won": "165",
-      "FO lost": "159"
-    },
-    {
-      "Rank": "64",
-      "Name": "Cullen Potter",
-      "Team": "Arizona St.",
-      "Cl": "So.",
-      "Ind. Games": "24",
-      "FO won": "164",
-      "FO lost": "183"
-    },
-    {
-      "Rank": "65",
       "Name": "Jacob Mathieu",
       "Team": "Northeastern",
       "Cl": "Fr.",
-      "Ind. Games": "19",
-      "FO won": "163",
-      "FO lost": "142"
+      "Ind. Games": "31",
+      "FO won": "294",
+      "FO lost": "273"
+    },
+    {
+      "Rank": "61",
+      "Name": "Mason McCormick",
+      "Team": "Air Force",
+      "Cl": "Sr.",
+      "Ind. Games": "28",
+      "FO won": "293",
+      "FO lost": "269"
+    },
+    {
+      "Rank": "62",
+      "Name": "Ethan Hay",
+      "Team": "Miami (OH)",
+      "Cl": "Fr.",
+      "Ind. Games": "35",
+      "FO won": "288",
+      "FO lost": "269"
+    },
+    {
+      "Rank": "63",
+      "Name": "Cole McKinney",
+      "Team": "Michigan",
+      "Cl": "Fr.",
+      "Ind. Games": "35",
+      "FO won": "286",
+      "FO lost": "214"
+    },
+    {
+      "Rank": "64",
+      "Name": "Kamil Bednarik",
+      "Team": "Boston U.",
+      "Cl": "So.",
+      "Ind. Games": "34",
+      "FO won": "285",
+      "FO lost": "239"
     },
     {
       "Rank": "-",
-      "Name": "Sutter Muzzatti",
-      "Team": "Notre Dame",
-      "Cl": "Sr.",
-      "Ind. Games": "20",
-      "FO won": "163",
-      "FO lost": "157"
+      "Name": "Jacob Jastrzebski",
+      "Team": "Augustana (SD)",
+      "Cl": "Fr.",
+      "Ind. Games": "36",
+      "FO won": "285",
+      "FO lost": "321"
+    },
+    {
+      "Rank": "66",
+      "Name": "Max Montes",
+      "Team": "Ohio St.",
+      "Cl": "Jr.",
+      "Ind. Games": "35",
+      "FO won": "284",
+      "FO lost": "248"
     },
     {
       "Rank": "67",
-      "Name": "Joey DelGreco",
-      "Team": "Augustana (SD)",
-      "Cl": "So.",
-      "Ind. Games": "23",
-      "FO won": "162",
-      "FO lost": "145"
+      "Name": "Dillan Bentley",
+      "Team": "UMass Lowell",
+      "Cl": "Sr.",
+      "Ind. Games": "33",
+      "FO won": "283",
+      "FO lost": "245"
+    },
+    {
+      "Rank": "68",
+      "Name": "Tiernan Shoudy",
+      "Team": "Michigan St.",
+      "Cl": "Sr.",
+      "Ind. Games": "34",
+      "FO won": "280",
+      "FO lost": "223"
     },
     {
       "Rank": "-",
       "Name": "Filip Sitar",
       "Team": "Rensselaer",
       "Cl": "So.",
-      "Ind. Games": "21",
-      "FO won": "162",
-      "FO lost": "140"
+      "Ind. Games": "35",
+      "FO won": "280",
+      "FO lost": "226"
+    },
+    {
+      "Rank": "70",
+      "Name": "Parker Lalonde",
+      "Team": "Merrimack",
+      "Cl": "Fr.",
+      "Ind. Games": "34",
+      "FO won": "278",
+      "FO lost": "289"
+    },
+    {
+      "Rank": "71",
+      "Name": "Panayioti Fimis",
+      "Team": "Notre Dame",
+      "Cl": "Fr.",
+      "Ind. Games": "37",
+      "FO won": "273",
+      "FO lost": "177"
+    },
+    {
+      "Rank": "72",
+      "Name": "Connor Milburn",
+      "Team": "Lake Superior St.",
+      "Cl": "Sr.",
+      "Ind. Games": "34",
+      "FO won": "271",
+      "FO lost": "268"
+    },
+    {
+      "Rank": "73",
+      "Name": "Noah Morneau",
+      "Team": "Bowling Green",
+      "Cl": "Fr.",
+      "Ind. Games": "30",
+      "FO won": "270",
+      "FO lost": "187"
+    },
+    {
+      "Rank": "74",
+      "Name": "Cole Reschny",
+      "Team": "North Dakota",
+      "Cl": "Fr.",
+      "Ind. Games": "32",
+      "FO won": "265",
+      "FO lost": "223"
+    },
+    {
+      "Rank": "75",
+      "Name": "Simon Isabelle",
+      "Team": "RIT",
+      "Cl": "Sr.",
+      "Ind. Games": "33",
+      "FO won": "264",
+      "FO lost": "265"
     },
     {
       "Rank": "-",
       "Name": "Jack Smith",
       "Team": "Minnesota St.",
       "Cl": "Sr.",
-      "Ind. Games": "23",
-      "FO won": "162",
-      "FO lost": "151"
-    },
-    {
-      "Rank": "70",
-      "Name": "Tom Leppa",
-      "Team": "Michigan Tech",
-      "Cl": "So.",
-      "Ind. Games": "24",
-      "FO won": "161",
-      "FO lost": "131"
-    },
-    {
-      "Rank": "-",
-      "Name": "Casey Severo",
-      "Team": "Harvard",
-      "Cl": "Sr.",
-      "Ind. Games": "15",
-      "FO won": "161",
-      "FO lost": "157"
-    },
-    {
-      "Rank": "72",
-      "Name": "Brendan Lamb",
-      "Team": "Mercyhurst",
-      "Cl": "So.",
-      "Ind. Games": "19",
-      "FO won": "159",
-      "FO lost": "158"
-    },
-    {
-      "Rank": "73",
-      "Name": "Luigi Benincasa",
-      "Team": "Minnesota St.",
-      "Cl": "Jr.",
-      "Ind. Games": "23",
-      "FO won": "158",
-      "FO lost": "145"
-    },
-    {
-      "Rank": "-",
-      "Name": "Ryan Walsh",
-      "Team": "Cornell",
-      "Cl": "Jr.",
-      "Ind. Games": "15",
-      "FO won": "158",
-      "FO lost": "131"
-    },
-    {
-      "Rank": "75",
-      "Name": "Jaden Dyke",
-      "Team": "LIU",
-      "Cl": "Fr.",
-      "Ind. Games": "21",
-      "FO won": "157",
-      "FO lost": "121"
-    },
-    {
-      "Rank": "-",
-      "Name": "Ollie Josephson",
-      "Team": "North Dakota",
-      "Cl": "Fr.",
-      "Ind. Games": "22",
-      "FO won": "157",
-      "FO lost": "140"
-    },
-    {
-      "Rank": "-",
-      "Name": "Cole Reschny",
-      "Team": "North Dakota",
-      "Cl": "Fr.",
-      "Ind. Games": "18",
-      "FO won": "157",
-      "FO lost": "129"
-    },
-    {
-      "Rank": "-",
-      "Name": "Thomas Sinclair",
-      "Team": "Vermont",
-      "Cl": "Sr.",
-      "Ind. Games": "18",
-      "FO won": "157",
-      "FO lost": "130"
+      "Ind. Games": "37",
+      "FO won": "264",
+      "FO lost": "216"
     }
   ]
 }

@@ -1,100 +1,100 @@
 {
   "sport": "Men's Ice Hockey",
   "title": "Scoring Defense",
-  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "updated": "Saturday, March 14, 2026 6:03 am - Through games Friday, March 13, 2026",
   "page": 2,
   "pages": 2,
   "data": [
     {
       "Rank": "51",
-      "Team": "Omaha",
-      "GM": "22",
-      "Opp. Goals": "77",
-      "Avg.": "3.50"
+      "Team": "Minnesota",
+      "GM": "36",
+      "Opp. Goals": "125",
+      "Avg.": "3.47"
     },
     {
-      "Rank": "-",
-      "Team": "Stonehill",
-      "GM": "20",
-      "Opp. Goals": "70",
-      "Avg.": "3.50"
+      "Rank": "52",
+      "Team": "Ohio St.",
+      "GM": "35",
+      "Opp. Goals": "125",
+      "Avg.": "3.57"
     },
     {
       "Rank": "53",
-      "Team": "Rensselaer",
-      "GM": "21",
-      "Opp. Goals": "74",
-      "Avg.": "3.52"
+      "Team": "Omaha",
+      "GM": "36",
+      "Opp. Goals": "129",
+      "Avg.": "3.58"
     },
     {
       "Rank": "54",
-      "Team": "Brown",
-      "GM": "17",
-      "Opp. Goals": "60",
-      "Avg.": "3.53"
-    },
-    {
-      "Rank": "55",
-      "Team": "Alas. Fairbanks",
-      "GM": "19",
-      "Opp. Goals": "69",
-      "Avg.": "3.63"
-    },
-    {
-      "Rank": "56",
-      "Team": "Northern Mich.",
-      "GM": "24",
-      "Opp. Goals": "88",
+      "Team": "Arizona St.",
+      "GM": "36",
+      "Opp. Goals": "132",
       "Avg.": "3.67"
     },
     {
+      "Rank": "55",
+      "Team": "Yale",
+      "GM": "31",
+      "Opp. Goals": "115",
+      "Avg.": "3.71"
+    },
+    {
+      "Rank": "56",
+      "Team": "Ferris St.",
+      "GM": "37",
+      "Opp. Goals": "138",
+      "Avg.": "3.73"
+    },
+    {
       "Rank": "57",
-      "Team": "Robert Morris",
-      "GM": "20",
-      "Opp. Goals": "75",
-      "Avg.": "3.75"
+      "Team": "Lindenwood",
+      "GM": "30",
+      "Opp. Goals": "114",
+      "Avg.": "3.80"
     },
     {
       "Rank": "58",
-      "Team": "Ferris St.",
-      "GM": "24",
-      "Opp. Goals": "97",
-      "Avg.": "4.04"
+      "Team": "Brown",
+      "GM": "31",
+      "Opp. Goals": "119",
+      "Avg.": "3.84"
     },
     {
       "Rank": "59",
-      "Team": "Lindenwood",
-      "GM": "20",
-      "Opp. Goals": "81",
-      "Avg.": "4.05"
+      "Team": "Mercyhurst",
+      "GM": "37",
+      "Opp. Goals": "143",
+      "Avg.": "3.86"
     },
     {
       "Rank": "60",
-      "Team": "Notre Dame",
-      "GM": "20",
-      "Opp. Goals": "85",
-      "Avg.": "4.25"
+      "Team": "Northern Mich.",
+      "GM": "34",
+      "Opp. Goals": "132",
+      "Avg.": "3.88"
     },
     {
       "Rank": "61",
       "Team": "Alas. Anchorage",
-      "GM": "18",
-      "Opp. Goals": "77",
-      "Avg.": "4.28"
+      "GM": "33",
+      "Opp. Goals": "134",
+      "Avg.": "4.06"
     },
     {
       "Rank": "62",
-      "Team": "Mercyhurst",
-      "GM": "20",
-      "Opp. Goals": "87",
-      "Avg.": "4.35"
+      "Team": "Notre Dame",
+      "GM": "37",
+      "Opp. Goals": "151",
+      "Avg.": "4.08"
     },
     {
       "Rank": "63",
       "Team": "St. Lawrence",
-      "GM": "22",
-      "Opp. Goals": "100",
-      "Avg.": "4.55"
+      "GM": "35",
+      "Opp. Goals": "151",
+      "Avg.": "4.31"
     }
   ]
 }

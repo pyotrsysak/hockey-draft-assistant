@@ -1,14 +1,80 @@
 {
   "sport": "Men's Ice Hockey",
   "title": "Tm. Short-Handed Goals",
-  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "updated": "Saturday, March 14, 2026 6:03 am - Through games Friday, March 13, 2026",
   "page": 2,
   "pages": 2,
   "data": [
     {
       "Rank": "-",
-      "Team": "Stonehill",
-      "GM": "20",
+      "Team": "Boston College",
+      "GM": "35",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Colorado Col.",
+      "GM": "36",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Mercyhurst",
+      "GM": "37",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Michigan Tech",
+      "GM": "38",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Minnesota St.",
+      "GM": "37",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Niagara",
+      "GM": "37",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Northeastern",
+      "GM": "35",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Ohio St.",
+      "GM": "35",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Omaha",
+      "GM": "36",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Quinnipiac",
+      "GM": "37",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Sacred Heart",
+      "GM": "37",
+      "SHG": "1"
+    },
+    {
+      "Rank": "-",
+      "Team": "Yale",
+      "GM": "31",
       "SHG": "1"
     }
   ]

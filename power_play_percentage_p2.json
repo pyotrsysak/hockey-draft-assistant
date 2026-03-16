@@ -1,100 +1,100 @@
 {
   "sport": "Men's Ice Hockey",
   "title": "Power-Play Percentage",
-  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "updated": "Saturday, March 14, 2026 6:03 am - Through games Friday, March 13, 2026",
   "page": 2,
   "pages": 2,
   "data": [
     {
-      "Rank": "-",
-      "Team": "Colorado Col.",
-      "PPG": "11",
-      "PPA": "75",
-      "Pct.": ".147"
+      "Rank": "51",
+      "Team": "Niagara",
+      "PPG": "23",
+      "PPA": "153",
+      "Pct.": ".150"
     },
     {
       "Rank": "52",
-      "Team": "Miami (OH)",
-      "PPG": "13",
-      "PPA": "92",
-      "Pct.": ".141"
+      "Team": "Vermont",
+      "PPG": "15",
+      "PPA": "100",
+      "Pct.": ".150"
     },
     {
       "Rank": "53",
-      "Team": "Ferris St.",
-      "PPG": "12",
-      "PPA": "87",
-      "Pct.": ".138"
+      "Team": "St. Lawrence",
+      "PPG": "16",
+      "PPA": "115",
+      "Pct.": ".139"
     },
     {
-      "Rank": "-",
-      "Team": "Rensselaer",
-      "PPG": "8",
-      "PPA": "58",
+      "Rank": "54",
+      "Team": "Harvard",
+      "PPG": "13",
+      "PPA": "94",
       "Pct.": ".138"
     },
     {
       "Rank": "55",
-      "Team": "Vermont",
-      "PPG": "6",
-      "PPA": "44",
-      "Pct.": ".136"
+      "Team": "Colorado Col.",
+      "PPG": "16",
+      "PPA": "116",
+      "Pct.": ".138"
     },
     {
       "Rank": "56",
-      "Team": "Canisius",
-      "PPG": "8",
-      "PPA": "62",
-      "Pct.": ".129"
+      "Team": "Northern Mich.",
+      "PPG": "15",
+      "PPA": "112",
+      "Pct.": ".134"
     },
     {
       "Rank": "57",
-      "Team": "St. Lawrence",
-      "PPG": "10",
-      "PPA": "78",
-      "Pct.": ".128"
+      "Team": "Air Force",
+      "PPG": "17",
+      "PPA": "135",
+      "Pct.": ".126"
     },
     {
       "Rank": "58",
-      "Team": "Stonehill",
-      "PPG": "8",
-      "PPA": "64",
-      "Pct.": ".125"
+      "Team": "Miami (OH)",
+      "PPG": "17",
+      "PPA": "140",
+      "Pct.": ".121"
     },
     {
       "Rank": "59",
-      "Team": "Holy Cross",
-      "PPG": "10",
-      "PPA": "81",
-      "Pct.": ".123"
+      "Team": "Yale",
+      "PPG": "12",
+      "PPA": "101",
+      "Pct.": ".119"
     },
     {
       "Rank": "60",
-      "Team": "Northern Mich.",
-      "PPG": "9",
-      "PPA": "76",
-      "Pct.": ".118"
+      "Team": "Robert Morris",
+      "PPG": "13",
+      "PPA": "111",
+      "Pct.": ".117"
     },
     {
       "Rank": "61",
-      "Team": "RIT",
-      "PPG": "7",
-      "PPA": "75",
-      "Pct.": ".093"
+      "Team": "Mercyhurst",
+      "PPG": "12",
+      "PPA": "105",
+      "Pct.": ".114"
     },
     {
       "Rank": "62",
-      "Team": "Brown",
-      "PPG": "3",
-      "PPA": "45",
-      "Pct.": ".067"
+      "Team": "RIT",
+      "PPG": "13",
+      "PPA": "118",
+      "Pct.": ".110"
     },
     {
       "Rank": "63",
-      "Team": "Mercyhurst",
-      "PPG": "4",
-      "PPA": "61",
-      "Pct.": ".066"
+      "Team": "Brown",
+      "PPG": "7",
+      "PPA": "87",
+      "Pct.": ".080"
     }
   ]
 }

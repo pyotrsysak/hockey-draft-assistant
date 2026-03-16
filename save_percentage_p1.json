@@ -1,183 +1,165 @@
 {
   "sport": "Men's Ice Hockey",
   "title": "Save Percentage",
-  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "updated": "Saturday, March 14, 2026 6:03 am - Through games Friday, March 13, 2026",
   "page": 1,
   "pages": 1,
   "data": [
     {
       "Rank": "1",
-      "Name": "Trey Augustine",
-      "Team": "Michigan St.",
+      "Name": "Josh Kotai",
+      "Team": "Augustana (SD)",
       "Cl": "Jr.",
-      "GA": "31",
-      "Saves": "470",
+      "GA": "68",
+      "Saves": "1030",
       "Pct.": ".938"
     },
     {
       "Rank": "2",
-      "Name": "Joshua Fleming",
-      "Team": "Penn St.",
-      "Cl": "Fr.",
-      "GA": "17",
-      "Saves": "256",
-      "Pct.": ".938"
+      "Name": "Michael Hrabal",
+      "Team": "Massachusetts",
+      "Cl": "Jr.",
+      "GA": "54",
+      "Saves": "780",
+      "Pct.": ".935"
     },
     {
       "Rank": "3",
-      "Name": "Oliver Auyeung-Ashton",
-      "Team": "Northern Mich.",
-      "Cl": "Fr.",
-      "GA": "26",
-      "Saves": "368",
-      "Pct.": ".934"
-    },
-    {
-      "Rank": "4",
-      "Name": "Josh Kotai",
-      "Team": "Augustana (SD)",
-      "Cl": "Jr.",
-      "GA": "43",
-      "Saves": "606",
-      "Pct.": ".934"
-    },
-    {
-      "Rank": "5",
-      "Name": "Jackson Irving",
-      "Team": "Massachusetts",
-      "Cl": "Jr.",
-      "GA": "20",
-      "Saves": "281",
-      "Pct.": ".934"
-    },
-    {
-      "Rank": "6",
-      "Name": "Lukas Swedin",
-      "Team": "Bentley",
-      "Cl": "Sr.",
-      "GA": "20",
-      "Saves": "280",
-      "Pct.": ".933"
-    },
-    {
-      "Rank": "7",
-      "Name": "Jakub Krbecek",
-      "Team": "RIT",
-      "Cl": "So.",
-      "GA": "37",
-      "Saves": "510",
-      "Pct.": ".932"
-    },
-    {
-      "Rank": "8",
-      "Name": "Tyler Muszelik",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "GA": "38",
-      "Saves": "509",
-      "Pct.": ".931"
-    },
-    {
-      "Rank": "9",
       "Name": "Lawton Zacher",
       "Team": "Northeastern",
       "Cl": "Jr.",
-      "GA": "32",
-      "Saves": "422",
+      "GA": "67",
+      "Saves": "899",
+      "Pct.": ".931"
+    },
+    {
+      "Rank": "4",
+      "Name": "Oliver Auyeung-Ashton",
+      "Team": "Northern Mich.",
+      "Cl": "Fr.",
+      "GA": "42",
+      "Saves": "555",
       "Pct.": ".930"
     },
     {
-      "Rank": "10",
-      "Name": "Jan \u0160punar",
-      "Team": "North Dakota",
-      "Cl": "Fr.",
-      "GA": "20",
-      "Saves": "262",
+      "Rank": "5",
+      "Name": "Trey Augustine",
+      "Team": "Michigan St.",
+      "Cl": "Jr.",
+      "GA": "64",
+      "Saves": "844",
+      "Pct.": ".930"
+    },
+    {
+      "Rank": "6",
+      "Name": "Tyler Muszelik",
+      "Team": "UConn",
+      "Cl": "Sr.",
+      "GA": "67",
+      "Saves": "873",
       "Pct.": ".929"
     },
     {
-      "Rank": "11",
-      "Name": "Emmett Croteau",
-      "Team": "Dartmouth",
+      "Rank": "7",
+      "Name": "Ajeet Gundarah",
+      "Team": "Sacred Heart",
       "Cl": "So.",
-      "GA": "16",
-      "Saves": "206",
+      "GA": "37",
+      "Saves": "480",
       "Pct.": ".928"
     },
     {
-      "Rank": "12",
-      "Name": "Alexis Cournoyer",
-      "Team": "Cornell",
-      "Cl": "Fr.",
-      "GA": "20",
-      "Saves": "255",
-      "Pct.": ".927"
-    },
-    {
-      "Rank": "13",
-      "Name": "Jack Ivankovic",
-      "Team": "Michigan",
-      "Cl": "Fr.",
-      "GA": "41",
-      "Saves": "522",
-      "Pct.": ".927"
-    },
-    {
-      "Rank": "14",
-      "Name": "Teagan Kendrick",
-      "Team": "Sacred Heart",
-      "Cl": "Fr.",
-      "GA": "19",
-      "Saves": "237",
-      "Pct.": ".926"
-    },
-    {
-      "Rank": "15",
+      "Rank": "8",
       "Name": "Alex Tracy",
       "Team": "Minnesota St.",
       "Cl": "Sr.",
-      "GA": "45",
-      "Saves": "560",
+      "GA": "66",
+      "Saves": "830",
       "Pct.": ".926"
     },
     {
-      "Rank": "16",
-      "Name": "Rorke Applebee",
-      "Team": "Lake Superior St.",
-      "Cl": "So.",
-      "GA": "45",
-      "Saves": "551",
+      "Rank": "9",
+      "Name": "Jack Parsons",
+      "Team": "Providence",
+      "Cl": "Fr.",
+      "GA": "31",
+      "Saves": "378",
       "Pct.": ".924"
     },
     {
-      "Rank": "17",
-      "Name": "Connor Hasley",
-      "Team": "Arizona St.",
-      "Cl": "Sr.",
-      "GA": "41",
-      "Saves": "473",
-      "Pct.": ".920"
-    },
-    {
-      "Rank": "18",
-      "Name": "Quentin Miller",
-      "Team": "Denver",
+      "Rank": "10",
+      "Name": "Joshua Fleming",
+      "Team": "Penn St.",
       "Cl": "Fr.",
-      "GA": "47",
-      "Saves": "535",
-      "Pct.": ".919"
+      "GA": "45",
+      "Saves": "547",
+      "Pct.": ".924"
     },
     {
-      "Rank": "19",
+      "Rank": "11",
+      "Name": "Dylan Silverstein",
+      "Team": "Quinnipiac",
+      "Cl": "So.",
+      "GA": "25",
+      "Saves": "303",
+      "Pct.": ".924"
+    },
+    {
+      "Rank": "12",
+      "Name": "Jack Ivankovic",
+      "Team": "Michigan",
+      "Cl": "Fr.",
+      "GA": "62",
+      "Saves": "746",
+      "Pct.": ".923"
+    },
+    {
+      "Rank": "13",
+      "Name": "Jacob Steinman",
+      "Team": "Bowling Green",
+      "Cl": "Fr.",
+      "GA": "30",
+      "Saves": "352",
+      "Pct.": ".921"
+    },
+    {
+      "Rank": "14",
       "Name": "JJ Cataldo",
       "Team": "Army West Point",
       "Cl": "So.",
-      "GA": "48",
-      "Saves": "539",
-      "Pct.": ".918"
+      "GA": "79",
+      "Saves": "917",
+      "Pct.": ".921"
     },
     {
-      "Rank": "20",
+      "Rank": "15",
+      "Name": "Teagan Kendrick",
+      "Team": "Sacred Heart",
+      "Cl": "Fr.",
+      "GA": "46",
+      "Saves": "531",
+      "Pct.": ".920"
+    },
+    {
+      "Rank": "16",
+      "Name": "Lassi Lehti",
+      "Team": "Alas. Fairbanks",
+      "Cl": "Sr.",
+      "GA": "60",
+      "Saves": "680",
+      "Pct.": ".919"
+    },
+    {
+      "Rank": "17",
+      "Name": "Owen Bartoszkiewicz",
+      "Team": "Michigan Tech",
+      "Cl": "Jr.",
+      "GA": "86",
+      "Saves": "973",
+      "Pct.": ".919"
+    },
+    {
+      "Rank": "18",
       "Name": "Philip Svedeb\u00e4ck",
       "Team": "Providence",
       "Cl": "Sr.",
@@ -186,228 +168,246 @@
       "Pct.": ".918"
     },
     {
-      "Rank": "21",
-      "Name": "Max Lundgren",
-      "Team": "Merrimack",
-      "Cl": "So.",
-      "GA": "52",
-      "Saves": "583",
+      "Rank": "19",
+      "Name": "Lukas Swedin",
+      "Team": "Bentley",
+      "Cl": "Sr.",
+      "GA": "49",
+      "Saves": "547",
       "Pct.": ".918"
+    },
+    {
+      "Rank": "20",
+      "Name": "Alexis Cournoyer",
+      "Team": "Cornell",
+      "Cl": "Fr.",
+      "GA": "47",
+      "Saves": "519",
+      "Pct.": ".917"
+    },
+    {
+      "Rank": "21",
+      "Name": "Jakub Krbecek",
+      "Team": "RIT",
+      "Cl": "So.",
+      "GA": "75",
+      "Saves": "818",
+      "Pct.": ".916"
     },
     {
       "Rank": "22",
-      "Name": "Ajeet Gundarah",
-      "Team": "Sacred Heart",
-      "Cl": "So.",
-      "GA": "28",
-      "Saves": "312",
-      "Pct.": ".918"
+      "Name": "Emmett Croteau",
+      "Team": "Dartmouth",
+      "Cl": "Jr.",
+      "GA": "42",
+      "Saves": "456",
+      "Pct.": ".916"
     },
     {
       "Rank": "23",
-      "Name": "Samuel Urban",
-      "Team": "Arizona St.",
+      "Name": "Quentin Miller",
+      "Team": "Denver",
       "Cl": "Fr.",
-      "GA": "25",
-      "Saves": "278",
-      "Pct.": ".917"
+      "GA": "56",
+      "Saves": "607",
+      "Pct.": ".916"
     },
     {
       "Rank": "24",
-      "Name": "Daniel Hauser",
-      "Team": "Wisconsin",
-      "Cl": "Fr.",
-      "GA": "34",
-      "Saves": "377",
-      "Pct.": ".917"
+      "Name": "Kaidan Mbereko",
+      "Team": "Colorado Col.",
+      "Cl": "Sr.",
+      "GA": "74",
+      "Saves": "799",
+      "Pct.": ".915"
     },
     {
       "Rank": "25",
-      "Name": "Adam Gajan",
-      "Team": "Minn. Duluth",
+      "Name": "Hampton Slukynsky",
+      "Team": "Western Mich.",
       "Cl": "So.",
-      "GA": "41",
-      "Saves": "453",
-      "Pct.": ".917"
+      "GA": "82",
+      "Saves": "885",
+      "Pct.": ".915"
     },
     {
       "Rank": "26",
-      "Name": "Lassi Lehti",
-      "Team": "Alas. Fairbanks",
-      "Cl": "Sr.",
-      "GA": "32",
-      "Saves": "348",
-      "Pct.": ".916"
+      "Name": "Jan \u0160punar",
+      "Team": "North Dakota",
+      "Cl": "Fr.",
+      "GA": "44",
+      "Saves": "472",
+      "Pct.": ".915"
     },
     {
       "Rank": "27",
-      "Name": "Tyler Shea",
-      "Team": "Brown",
-      "Cl": "Sr.",
-      "GA": "33",
-      "Saves": "358",
-      "Pct.": ".916"
-    },
-    {
-      "Rank": "28",
-      "Name": "Owen Bartoszkiewicz",
-      "Team": "Michigan Tech",
-      "Cl": "Jr.",
-      "GA": "52",
-      "Saves": "562",
-      "Pct.": ".915"
-    },
-    {
-      "Rank": "29",
-      "Name": "Patriks Berzins",
-      "Team": "St. Cloud St.",
+      "Name": "Max Lundgren",
+      "Team": "Merrimack",
       "Cl": "So.",
-      "GA": "30",
-      "Saves": "324",
-      "Pct.": ".915"
-    },
-    {
-      "Rank": "30",
-      "Name": "Noah Pak",
-      "Team": "Yale",
-      "Cl": "So.",
-      "GA": "24",
-      "Saves": "255",
+      "GA": "94",
+      "Saves": "1002",
       "Pct.": ".914"
     },
     {
-      "Rank": "31",
-      "Name": "Louka Cloutier",
-      "Team": "Boston College",
-      "Cl": "Fr.",
-      "GA": "32",
-      "Saves": "335",
+      "Rank": "28",
+      "Name": "Rorke Applebee",
+      "Team": "Lake Superior St.",
+      "Cl": "So.",
+      "GA": "87",
+      "Saves": "920",
+      "Pct.": ".914"
+    },
+    {
+      "Rank": "29",
+      "Name": "Cole Moore",
+      "Team": "Bowling Green",
+      "Cl": "Jr.",
+      "GA": "31",
+      "Saves": "324",
       "Pct.": ".913"
     },
     {
+      "Rank": "30",
+      "Name": "Matteo Drobac",
+      "Team": "Miami (OH)",
+      "Cl": "So.",
+      "GA": "94",
+      "Saves": "982",
+      "Pct.": ".913"
+    },
+    {
+      "Rank": "31",
+      "Name": "Charlie Schenkel",
+      "Team": "Robert Morris",
+      "Cl": "Fr.",
+      "GA": "74",
+      "Saves": "766",
+      "Pct.": ".912"
+    },
+    {
       "Rank": "32",
-      "Name": "Luca Di Pasquo",
-      "Team": "Minnesota",
-      "Cl": "Jr.",
-      "GA": "31",
-      "Saves": "321",
+      "Name": "Ben Charette",
+      "Team": "Harvard",
+      "Cl": "So.",
+      "GA": "85",
+      "Saves": "878",
       "Pct.": ".912"
     },
     {
       "Rank": "33",
-      "Name": "Kevin Reidler",
-      "Team": "Penn St.",
-      "Cl": "So.",
-      "GA": "32",
-      "Saves": "326",
+      "Name": "Tyler Shea",
+      "Team": "Brown",
+      "Cl": "Sr.",
+      "GA": "80",
+      "Saves": "822",
       "Pct.": ".911"
     },
     {
       "Rank": "34",
-      "Name": "Samuel Richard",
-      "Team": "UMass Lowell",
-      "Cl": "Sr.",
-      "GA": "18",
-      "Saves": "183",
-      "Pct.": ".910"
+      "Name": "Arthur Smith",
+      "Team": "Princeton",
+      "Cl": "Jr.",
+      "GA": "46",
+      "Saves": "472",
+      "Pct.": ".911"
     },
     {
       "Rank": "35",
-      "Name": "Michael Hrabal",
-      "Team": "Massachusetts",
-      "Cl": "Jr.",
-      "GA": "33",
-      "Saves": "334",
-      "Pct.": ".910"
+      "Name": "Louka Cloutier",
+      "Team": "Boston College",
+      "Cl": "Fr.",
+      "GA": "72",
+      "Saves": "736",
+      "Pct.": ".911"
     },
     {
       "Rank": "36",
-      "Name": "Kaidan Mbereko",
-      "Team": "Colorado Col.",
-      "Cl": "Sr.",
-      "GA": "54",
-      "Saves": "543",
+      "Name": "Luca Di Pasquo",
+      "Team": "Minnesota",
+      "Cl": "Jr.",
+      "GA": "79",
+      "Saves": "799",
       "Pct.": ".910"
     },
     {
       "Rank": "37",
-      "Name": "Hampton Slukynsky",
-      "Team": "Western Mich.",
-      "Cl": "So.",
-      "GA": "52",
-      "Saves": "518",
-      "Pct.": ".909"
+      "Name": "Aaron Trotter",
+      "Team": "St. Thomas (MN)",
+      "Cl": "Sr.",
+      "GA": "32",
+      "Saves": "322",
+      "Pct.": ".910"
     },
     {
       "Rank": "38",
-      "Name": "Danick Leroux",
-      "Team": "Holy Cross",
-      "Cl": "Fr.",
-      "GA": "17",
-      "Saves": "168",
-      "Pct.": ".908"
+      "Name": "Patriks Berzins",
+      "Team": "St. Cloud St.",
+      "Cl": "So.",
+      "GA": "47",
+      "Saves": "472",
+      "Pct.": ".909"
     },
     {
       "Rank": "39",
-      "Name": "Jacob Steinman",
-      "Team": "Bowling Green",
+      "Name": "Nate Krawchuk",
+      "Team": "Rensselaer",
       "Cl": "Fr.",
-      "GA": "25",
-      "Saves": "247",
-      "Pct.": ".908"
+      "GA": "64",
+      "Saves": "640",
+      "Pct.": ".909"
     },
     {
       "Rank": "40",
-      "Name": "Dawson Cowan",
-      "Team": "Omaha",
+      "Name": "Charles-Edward Gravel",
+      "Team": "Mercyhurst",
       "Cl": "Fr.",
-      "GA": "32",
-      "Saves": "313",
+      "GA": "82",
+      "Saves": "802",
       "Pct.": ".907"
     },
     {
       "Rank": "41",
-      "Name": "Daniel Duris",
-      "Team": "LIU",
-      "Cl": "So.",
-      "GA": "59",
-      "Saves": "571",
-      "Pct.": ".906"
+      "Name": "Connor Hasley",
+      "Team": "Arizona St.",
+      "Cl": "Sr.",
+      "GA": "69",
+      "Saves": "673",
+      "Pct.": ".907"
     },
     {
       "Rank": "42",
-      "Name": "Kyle Chauvette",
-      "Team": "New Hampshire",
-      "Cl": "Sr.",
-      "GA": "42",
-      "Saves": "405",
-      "Pct.": ".906"
-    },
-    {
-      "Rank": "43",
-      "Name": "Tyler Krivtsov",
-      "Team": "Alas. Anchorage",
-      "Cl": "So.",
-      "GA": "46",
-      "Saves": "443",
-      "Pct.": ".906"
-    },
-    {
-      "Rank": "44",
       "Name": "Dominik Wasik",
       "Team": "Air Force",
       "Cl": "Jr.",
-      "GA": "46",
-      "Saves": "440",
-      "Pct.": ".905"
+      "GA": "81",
+      "Saves": "790",
+      "Pct.": ".907"
+    },
+    {
+      "Rank": "43",
+      "Name": "Danick Leroux",
+      "Team": "Holy Cross",
+      "Cl": "Fr.",
+      "GA": "54",
+      "Saves": "526",
+      "Pct.": ".907"
+    },
+    {
+      "Rank": "44",
+      "Name": "Adam Gajan",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "GA": "65",
+      "Saves": "630",
+      "Pct.": ".906"
     },
     {
       "Rank": "45",
-      "Name": "Matteo Drobac",
-      "Team": "Miami (OH)",
+      "Name": "Mikhail Yegorov",
+      "Team": "Boston U.",
       "Cl": "So.",
-      "GA": "62",
-      "Saves": "590",
+      "GA": "88",
+      "Saves": "836",
       "Pct.": ".905"
     },
     {
@@ -415,45 +415,45 @@
       "Name": "Deivs Rolovs",
       "Team": "Niagara",
       "Cl": "So.",
-      "GA": "38",
-      "Saves": "361",
-      "Pct.": ".905"
+      "GA": "58",
+      "Saves": "549",
+      "Pct.": ".904"
     },
     {
-      "Rank": "-",
-      "Name": "Arthur Smith",
-      "Team": "Princeton",
-      "Cl": "Jr.",
-      "GA": "18",
-      "Saves": "171",
-      "Pct.": ".905"
-    },
-    {
-      "Rank": "-",
+      "Rank": "47",
       "Name": "Shane Soderwall",
       "Team": "Clarkson",
       "Cl": "So.",
-      "GA": "50",
-      "Saves": "475",
-      "Pct.": ".905"
+      "GA": "78",
+      "Saves": "738",
+      "Pct.": ".904"
+    },
+    {
+      "Rank": "48",
+      "Name": "Samuel Urban",
+      "Team": "Arizona St.",
+      "Cl": "Fr.",
+      "GA": "49",
+      "Saves": "461",
+      "Pct.": ".904"
     },
     {
       "Rank": "49",
-      "Name": "Chase Clark",
-      "Team": "Canisius",
-      "Cl": "Sr.",
-      "GA": "48",
-      "Saves": "452",
-      "Pct.": ".904"
+      "Name": "Liam Beerman",
+      "Team": "Lindenwood",
+      "Cl": "Fr.",
+      "GA": "50",
+      "Saves": "467",
+      "Pct.": ".903"
     },
     {
       "Rank": "50",
-      "Name": "William Gramme",
-      "Team": "Northern Mich.",
-      "Cl": "Jr.",
-      "GA": "50",
-      "Saves": "470",
-      "Pct.": ".904"
+      "Name": "Chase Clark",
+      "Team": "Canisius",
+      "Cl": "Sr.",
+      "GA": "62",
+      "Saves": "578",
+      "Pct.": ".903"
     }
   ]
 }

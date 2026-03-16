@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import json; data = json.load\\(open\\(''RANKED_PLAYERS.json''\\)\\); print\\(f''Total players: {len\\(data\\)}''\\); hc = json.load\\(open\\(''HIGH_CONFIDENCE_PLAYERS.json''\\)\\); print\\(f''High confidence players: {len\\(hc\\)}''\\)\")"
+    ]
+  }
+}

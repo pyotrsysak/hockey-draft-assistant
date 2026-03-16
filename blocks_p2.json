@@ -1,9 +1,9 @@
 {
   "sport": "Men's Ice Hockey",
   "title": "Blocks",
-  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "updated": "Saturday, March 14, 2026 6:03 am - Through games Friday, March 13, 2026",
   "page": 2,
-  "pages": 16,
+  "pages": 5,
   "data": [
     {
       "Rank": "-",
@@ -13,297 +13,297 @@
     },
     {
       "Rank": "-",
-      "Name": "Tate Taylor",
-      "Team": "Clarkson",
+      "Name": "Luke Mittelstadt",
+      "Team": "Minnesota",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Luke Mittelstadt",
+      "Team": "Minnesota",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Luke Mittelstadt",
+      "Team": "Minnesota",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Luke Mittelstadt",
+      "Team": "Minnesota",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Luke Mittelstadt",
+      "Team": "Minnesota",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Luke Mittelstadt",
+      "Team": "Minnesota",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Luke Mittelstadt",
+      "Team": "Minnesota",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Luke Mittelstadt",
+      "Team": "Minnesota",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Luke Mittelstadt",
+      "Team": "Minnesota",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Luke Mittelstadt",
+      "Team": "Minnesota",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Luke Mittelstadt",
+      "Team": "Minnesota",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Luke Mittelstadt",
+      "Team": "Minnesota",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "22",
+      "Name": "Chris Hedden",
+      "Team": "Air Force",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "David Jesus",
+      "Team": "Alas. Anchorage",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "24",
+      "Name": "Hayden Hennen",
+      "Team": "Augustana (SD)",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Frank Djurasevic",
+      "Team": "Maine",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Valtteri Piironen",
+      "Team": "Ferris St.",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Frank Djurasevic",
+      "Team": "Maine",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Valtteri Piironen",
+      "Team": "Ferris St.",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Frank Djurasevic",
+      "Team": "Maine",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Valtteri Piironen",
+      "Team": "Ferris St.",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Frank Djurasevic",
+      "Team": "Maine",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Valtteri Piironen",
+      "Team": "Ferris St.",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Frank Djurasevic",
+      "Team": "Maine",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Valtteri Piironen",
+      "Team": "Ferris St.",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Frank Djurasevic",
+      "Team": "Maine",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Valtteri Piironen",
+      "Team": "Ferris St.",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Frank Djurasevic",
+      "Team": "Maine",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Valtteri Piironen",
+      "Team": "Ferris St.",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Frank Djurasevic",
+      "Team": "Maine",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Valtteri Piironen",
+      "Team": "Ferris St.",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Valtteri Piironen",
+      "Team": "Ferris St.",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Frank Djurasevic",
+      "Team": "Maine",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Frank Djurasevic",
+      "Team": "Maine",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Valtteri Piironen",
+      "Team": "Ferris St.",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Ryder Thompson",
+      "Team": "Miami (OH)",
+      "Cl": "Fr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Valtteri Piironen",
+      "Team": "Ferris St.",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Frank Djurasevic",
+      "Team": "Maine",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Valtteri Piironen",
+      "Team": "Ferris St.",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Valtteri Piironen",
+      "Team": "Ferris St.",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Frank Djurasevic",
+      "Team": "Maine",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Frank Djurasevic",
+      "Team": "Maine",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Valtteri Piironen",
+      "Team": "Ferris St.",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Valtteri Piironen",
+      "Team": "Ferris St.",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Frank Djurasevic",
+      "Team": "Maine",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Frank Djurasevic",
+      "Team": "Maine",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "28",
+      "Name": "Joel Kjellberg",
+      "Team": "Arizona St.",
       "Cl": "So."
     },
     {
       "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
+      "Name": "Aiden Celebrini",
+      "Team": "Boston U.",
+      "Cl": "Jr."
     },
     {
       "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Tate Taylor",
-      "Team": "Clarkson",
-      "Cl": "So."
-    },
-    {
-      "Rank": "-",
-      "Name": "Vinny Borgesi",
-      "Team": "Northeastern",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Tate Taylor",
-      "Team": "Clarkson",
-      "Cl": "So."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Tate Taylor",
-      "Team": "Clarkson",
-      "Cl": "So."
-    },
-    {
-      "Rank": "-",
-      "Name": "Tate Taylor",
-      "Team": "Clarkson",
-      "Cl": "So."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Tate Taylor",
-      "Team": "Clarkson",
-      "Cl": "So."
-    },
-    {
-      "Rank": "-",
-      "Name": "Tate Taylor",
-      "Team": "Clarkson",
-      "Cl": "So."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Tate Taylor",
-      "Team": "Clarkson",
-      "Cl": "So."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Tate Taylor",
-      "Team": "Clarkson",
-      "Cl": "So."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Tate Taylor",
-      "Team": "Clarkson",
-      "Cl": "So."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Tate Taylor",
-      "Team": "Clarkson",
-      "Cl": "So."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Tate Taylor",
-      "Team": "Clarkson",
-      "Cl": "So."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Tate Taylor",
-      "Team": "Clarkson",
-      "Cl": "So."
-    },
-    {
-      "Rank": "-",
-      "Name": "Tate Taylor",
-      "Team": "Clarkson",
-      "Cl": "So."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Tate Taylor",
-      "Team": "Clarkson",
-      "Cl": "So."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Tate Taylor",
-      "Team": "Clarkson",
-      "Cl": "So."
-    },
-    {
-      "Rank": "-",
-      "Name": "Tate Taylor",
-      "Team": "Clarkson",
-      "Cl": "So."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Tate Taylor",
-      "Team": "Clarkson",
-      "Cl": "So."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Tate Taylor",
-      "Team": "Clarkson",
-      "Cl": "So."
-    },
-    {
-      "Rank": "-",
-      "Name": "Tate Taylor",
-      "Team": "Clarkson",
-      "Cl": "So."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Tate Taylor",
-      "Team": "Clarkson",
-      "Cl": "So."
-    },
-    {
-      "Rank": "-",
-      "Name": "Tate Taylor",
-      "Team": "Clarkson",
-      "Cl": "So."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Luke Mittelstadt",
-      "Team": "Minnesota",
-      "Cl": "Sr."
+      "Name": "Aiden Celebrini",
+      "Team": "Boston U.",
+      "Cl": "Jr."
     }
   ]
 }

@@ -1,359 +1,359 @@
 {
   "sport": "Men's Ice Hockey",
   "title": "Scoring Offense",
-  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "updated": "Saturday, March 14, 2026 6:03 am - Through games Friday, March 13, 2026",
   "page": 1,
   "pages": 2,
   "data": [
     {
       "Rank": "1",
       "Team": "Michigan",
-      "GM": "22",
-      "Goals": "108",
-      "Avg.": "4.91"
+      "GM": "35",
+      "Goals": "157",
+      "Avg.": "4.49"
     },
     {
       "Rank": "2",
-      "Team": "Wisconsin",
-      "GM": "20",
-      "Goals": "83",
-      "Avg.": "4.15"
+      "Team": "Quinnipiac",
+      "GM": "37",
+      "Goals": "154",
+      "Avg.": "4.16"
     },
     {
       "Rank": "3",
-      "Team": "Dartmouth",
-      "GM": "17",
-      "Goals": "69",
-      "Avg.": "4.06"
+      "Team": "North Dakota",
+      "GM": "36",
+      "Goals": "141",
+      "Avg.": "3.92"
     },
     {
       "Rank": "4",
-      "Team": "Quinnipiac",
-      "GM": "22",
-      "Goals": "89",
-      "Avg.": "4.05"
+      "Team": "Union (NY)",
+      "GM": "36",
+      "Goals": "138",
+      "Avg.": "3.83"
     },
     {
       "Rank": "5",
-      "Team": "Western Mich.",
-      "GM": "22",
-      "Goals": "85",
-      "Avg.": "3.86"
+      "Team": "Penn St.",
+      "GM": "35",
+      "Goals": "133",
+      "Avg.": "3.80"
     },
     {
       "Rank": "6",
-      "Team": "North Dakota",
-      "GM": "22",
-      "Goals": "83",
-      "Avg.": "3.77"
+      "Team": "Michigan St.",
+      "GM": "34",
+      "Goals": "129",
+      "Avg.": "3.79"
     },
     {
       "Rank": "7",
-      "Team": "Princeton",
-      "GM": "16",
-      "Goals": "60",
-      "Avg.": "3.75"
+      "Team": "Western Mich.",
+      "GM": "36",
+      "Goals": "134",
+      "Avg.": "3.72"
     },
     {
       "Rank": "8",
-      "Team": "St. Thomas (MN)",
-      "GM": "22",
-      "Goals": "82",
-      "Avg.": "3.73"
-    },
-    {
-      "Rank": "9",
-      "Team": "Union (NY)",
-      "GM": "21",
-      "Goals": "78",
+      "Team": "Wisconsin",
+      "GM": "35",
+      "Goals": "130",
       "Avg.": "3.71"
     },
     {
+      "Rank": "9",
+      "Team": "Dartmouth",
+      "GM": "31",
+      "Goals": "114",
+      "Avg.": "3.68"
+    },
+    {
       "Rank": "10",
-      "Team": "Cornell",
-      "GM": "15",
-      "Goals": "55",
-      "Avg.": "3.67"
+      "Team": "St. Thomas (MN)",
+      "GM": "36",
+      "Goals": "128",
+      "Avg.": "3.56"
     },
     {
       "Rank": "11",
-      "Team": "Minn. Duluth",
-      "GM": "22",
-      "Goals": "80",
-      "Avg.": "3.64"
+      "Team": "Denver",
+      "GM": "37",
+      "Goals": "131",
+      "Avg.": "3.54"
     },
     {
       "Rank": "12",
-      "Team": "Denver",
-      "GM": "23",
-      "Goals": "83",
-      "Avg.": "3.61"
-    },
-    {
-      "Rank": "13",
-      "Team": "Maine",
-      "GM": "23",
-      "Goals": "81",
-      "Avg.": "3.52"
-    },
-    {
-      "Rank": "14",
-      "Team": "Michigan St.",
-      "GM": "20",
-      "Goals": "70",
+      "Team": "Lindenwood",
+      "GM": "30",
+      "Goals": "105",
       "Avg.": "3.50"
     },
     {
-      "Rank": "15",
-      "Team": "Bowling Green",
-      "GM": "20",
-      "Goals": "68",
-      "Avg.": "3.40"
+      "Rank": "13",
+      "Team": "Providence",
+      "GM": "34",
+      "Goals": "116",
+      "Avg.": "3.41"
     },
     {
-      "Rank": "-",
-      "Team": "Holy Cross",
-      "GM": "20",
-      "Goals": "68",
-      "Avg.": "3.40"
+      "Rank": "14",
+      "Team": "Maine",
+      "GM": "35",
+      "Goals": "116",
+      "Avg.": "3.31"
+    },
+    {
+      "Rank": "15",
+      "Team": "Cornell",
+      "GM": "30",
+      "Goals": "98",
+      "Avg.": "3.27"
+    },
+    {
+      "Rank": "16",
+      "Team": "Michigan Tech",
+      "GM": "38",
+      "Goals": "124",
+      "Avg.": "3.26"
     },
     {
       "Rank": "17",
-      "Team": "UConn",
-      "GM": "21",
-      "Goals": "71",
-      "Avg.": "3.38"
+      "Team": "Merrimack",
+      "GM": "35",
+      "Goals": "114",
+      "Avg.": "3.26"
     },
     {
       "Rank": "18",
       "Team": "Boston College",
-      "GM": "18",
-      "Goals": "60",
-      "Avg.": "3.33"
+      "GM": "35",
+      "Goals": "113",
+      "Avg.": "3.23"
     },
     {
-      "Rank": "19",
-      "Team": "Penn St.",
-      "GM": "20",
-      "Goals": "66",
-      "Avg.": "3.30"
+      "Rank": "-",
+      "Team": "Ohio St.",
+      "GM": "35",
+      "Goals": "113",
+      "Avg.": "3.23"
     },
     {
       "Rank": "20",
-      "Team": "Lindenwood",
-      "GM": "20",
-      "Goals": "65",
-      "Avg.": "3.25"
+      "Team": "Minn. Duluth",
+      "GM": "36",
+      "Goals": "116",
+      "Avg.": "3.22"
     },
     {
       "Rank": "21",
       "Team": "LIU",
-      "GM": "21",
-      "Goals": "68",
-      "Avg.": "3.24"
+      "GM": "33",
+      "Goals": "105",
+      "Avg.": "3.18"
     },
     {
       "Rank": "22",
-      "Team": "Miami (OH)",
-      "GM": "22",
-      "Goals": "71",
-      "Avg.": "3.23"
+      "Team": "St. Cloud St.",
+      "GM": "36",
+      "Goals": "112",
+      "Avg.": "3.11"
     },
     {
       "Rank": "23",
-      "Team": "Bemidji St.",
-      "GM": "22",
-      "Goals": "70",
-      "Avg.": "3.18"
-    },
-    {
-      "Rank": "-",
-      "Team": "St. Cloud St.",
-      "GM": "22",
-      "Goals": "70",
-      "Avg.": "3.18"
-    },
-    {
-      "Rank": "25",
-      "Team": "Michigan Tech",
-      "GM": "24",
-      "Goals": "76",
-      "Avg.": "3.17"
-    },
-    {
-      "Rank": "26",
-      "Team": "Providence",
-      "GM": "20",
-      "Goals": "63",
-      "Avg.": "3.15"
-    },
-    {
-      "Rank": "27",
-      "Team": "Harvard",
-      "GM": "15",
-      "Goals": "47",
-      "Avg.": "3.13"
-    },
-    {
-      "Rank": "28",
-      "Team": "Air Force",
-      "GM": "22",
-      "Goals": "68",
+      "Team": "UConn",
+      "GM": "34",
+      "Goals": "105",
       "Avg.": "3.09"
     },
     {
-      "Rank": "29",
+      "Rank": "24",
       "Team": "Bentley",
-      "GM": "20",
-      "Goals": "61",
+      "GM": "37",
+      "Goals": "114",
+      "Avg.": "3.08"
+    },
+    {
+      "Rank": "25",
+      "Team": "Canisius",
+      "GM": "35",
+      "Goals": "107",
+      "Avg.": "3.06"
+    },
+    {
+      "Rank": "26",
+      "Team": "Holy Cross",
+      "GM": "37",
+      "Goals": "113",
       "Avg.": "3.05"
     },
     {
-      "Rank": "30",
-      "Team": "Boston U.",
-      "GM": "21",
-      "Goals": "64",
-      "Avg.": "3.05"
+      "Rank": "27",
+      "Team": "Princeton",
+      "GM": "31",
+      "Goals": "94",
+      "Avg.": "3.03"
     },
     {
-      "Rank": "31",
-      "Team": "Arizona St.",
-      "GM": "24",
-      "Goals": "73",
-      "Avg.": "3.04"
-    },
-    {
-      "Rank": "32",
-      "Team": "Merrimack",
-      "GM": "20",
-      "Goals": "60",
+      "Rank": "28",
+      "Team": "Augustana (SD)",
+      "GM": "36",
+      "Goals": "108",
       "Avg.": "3.00"
     },
     {
-      "Rank": "33",
-      "Team": "Ohio St.",
-      "GM": "20",
-      "Goals": "59",
+      "Rank": "29",
+      "Team": "Bowling Green",
+      "GM": "36",
+      "Goals": "107",
+      "Avg.": "2.97"
+    },
+    {
+      "Rank": "-",
+      "Team": "Clarkson",
+      "GM": "36",
+      "Goals": "107",
+      "Avg.": "2.97"
+    },
+    {
+      "Rank": "31",
+      "Team": "Sacred Heart",
+      "GM": "37",
+      "Goals": "109",
       "Avg.": "2.95"
     },
     {
+      "Rank": "32",
+      "Team": "Arizona St.",
+      "GM": "36",
+      "Goals": "106",
+      "Avg.": "2.94"
+    },
+    {
+      "Rank": "33",
+      "Team": "Air Force",
+      "GM": "37",
+      "Goals": "108",
+      "Avg.": "2.92"
+    },
+    {
       "Rank": "34",
-      "Team": "Clarkson",
-      "GM": "22",
-      "Goals": "64",
+      "Team": "Boston U.",
+      "GM": "35",
+      "Goals": "102",
       "Avg.": "2.91"
     },
     {
       "Rank": "35",
-      "Team": "Sacred Heart",
-      "GM": "20",
-      "Goals": "58",
-      "Avg.": "2.90"
+      "Team": "Alas. Fairbanks",
+      "GM": "33",
+      "Goals": "96",
+      "Avg.": "2.91"
     },
     {
       "Rank": "36",
-      "Team": "Augustana (SD)",
-      "GM": "23",
-      "Goals": "66",
-      "Avg.": "2.87"
+      "Team": "Miami (OH)",
+      "GM": "36",
+      "Goals": "104",
+      "Avg.": "2.89"
     },
     {
       "Rank": "37",
-      "Team": "Minnesota",
-      "GM": "21",
-      "Goals": "60",
-      "Avg.": "2.86"
+      "Team": "Massachusetts",
+      "GM": "34",
+      "Goals": "97",
+      "Avg.": "2.85"
     },
     {
       "Rank": "38",
-      "Team": "Omaha",
-      "GM": "22",
-      "Goals": "62",
-      "Avg.": "2.82"
+      "Team": "Harvard",
+      "GM": "32",
+      "Goals": "90",
+      "Avg.": "2.81"
     },
     {
       "Rank": "39",
-      "Team": "Northeastern",
-      "GM": "19",
-      "Goals": "53",
-      "Avg.": "2.79"
+      "Team": "Notre Dame",
+      "GM": "37",
+      "Goals": "103",
+      "Avg.": "2.78"
     },
     {
       "Rank": "40",
-      "Team": "Minnesota St.",
-      "GM": "23",
-      "Goals": "63",
-      "Avg.": "2.74"
+      "Team": "Northeastern",
+      "GM": "35",
+      "Goals": "97",
+      "Avg.": "2.77"
     },
     {
       "Rank": "41",
-      "Team": "Colorado Col.",
-      "GM": "22",
-      "Goals": "60",
-      "Avg.": "2.73"
-    },
-    {
-      "Rank": "42",
-      "Team": "RIT",
-      "GM": "22",
-      "Goals": "59",
-      "Avg.": "2.68"
-    },
-    {
-      "Rank": "43",
-      "Team": "Army West Point",
-      "GM": "23",
-      "Goals": "61",
-      "Avg.": "2.65"
-    },
-    {
-      "Rank": "44",
-      "Team": "Canisius",
-      "GM": "20",
-      "Goals": "53",
-      "Avg.": "2.65"
+      "Team": "Bemidji St.",
+      "GM": "36",
+      "Goals": "98",
+      "Avg.": "2.72"
     },
     {
       "Rank": "-",
       "Team": "Colgate",
-      "GM": "20",
-      "Goals": "53",
-      "Avg.": "2.65"
+      "GM": "36",
+      "Goals": "98",
+      "Avg.": "2.72"
     },
     {
-      "Rank": "46",
-      "Team": "Niagara",
-      "GM": "19",
-      "Goals": "50",
-      "Avg.": "2.63"
+      "Rank": "43",
+      "Team": "Minnesota",
+      "GM": "36",
+      "Goals": "97",
+      "Avg.": "2.69"
+    },
+    {
+      "Rank": "44",
+      "Team": "Minnesota St.",
+      "GM": "37",
+      "Goals": "99",
+      "Avg.": "2.68"
+    },
+    {
+      "Rank": "45",
+      "Team": "Colorado Col.",
+      "GM": "36",
+      "Goals": "95",
+      "Avg.": "2.64"
+    },
+    {
+      "Rank": "-",
+      "Team": "Omaha",
+      "GM": "36",
+      "Goals": "95",
+      "Avg.": "2.64"
     },
     {
       "Rank": "47",
-      "Team": "Massachusetts",
-      "GM": "20",
-      "Goals": "52",
+      "Team": "Army West Point",
+      "GM": "35",
+      "Goals": "91",
       "Avg.": "2.60"
     },
     {
-      "Rank": "48",
-      "Team": "Lake Superior St.",
-      "GM": "22",
-      "Goals": "57",
-      "Avg.": "2.59"
+      "Rank": "-",
+      "Team": "UMass Lowell",
+      "GM": "35",
+      "Goals": "91",
+      "Avg.": "2.60"
     },
     {
       "Rank": "49",
-      "Team": "Notre Dame",
-      "GM": "20",
-      "Goals": "51",
-      "Avg.": "2.55"
+      "Team": "RIT",
+      "GM": "36",
+      "Goals": "93",
+      "Avg.": "2.58"
     },
     {
       "Rank": "50",
-      "Team": "UMass Lowell",
-      "GM": "21",
-      "Goals": "52",
-      "Avg.": "2.48"
+      "Team": "Robert Morris",
+      "GM": "38",
+      "Goals": "98",
+      "Avg.": "2.58"
     }
   ]
 }

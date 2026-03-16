@@ -1,32 +1,264 @@
 {
   "sport": "Men's Ice Hockey",
   "title": "Game Winning Goals",
-  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "updated": "Saturday, March 14, 2026 6:03 am - Through games Friday, March 13, 2026",
   "page": 1,
-  "pages": 1,
+  "pages": 2,
   "data": [
     {
       "Rank": "1",
+      "Name": "Charlie Stramel",
+      "Team": "Michigan St.",
+      "Cl": "Sr.",
+      "Ind. Games": "34",
+      "GWG": "7"
+    },
+    {
+      "Rank": "-",
       "Name": "Will Horcoff",
       "Team": "Michigan",
       "Cl": "So.",
-      "Ind. Games": "22",
-      "GWG": "6"
-    },
-    {
-      "Rank": "2",
-      "Name": "Max Plante",
-      "Team": "Minn. Duluth",
-      "Cl": "So.",
-      "Ind. Games": "22",
-      "GWG": "5"
+      "Ind. Games": "35",
+      "GWG": "7"
     },
     {
       "Rank": "3",
-      "Name": "Louis-Philippe Fontaine",
-      "Team": "Lindenwood",
+      "Name": "James Hagens",
+      "Team": "Boston College",
+      "Cl": "So.",
+      "Ind. Games": "33",
+      "GWG": "6"
+    },
+    {
+      "Rank": "-",
+      "Name": "Brandon Buhr",
+      "Team": "Union (NY)",
+      "Cl": "Sr.",
+      "Ind. Games": "34",
+      "GWG": "6"
+    },
+    {
+      "Rank": "-",
+      "Name": "Will Zellers",
+      "Team": "North Dakota",
       "Cl": "Fr.",
-      "Ind. Games": "20",
+      "Ind. Games": "34",
+      "GWG": "6"
+    },
+    {
+      "Rank": "6",
+      "Name": "Hayden Stavroff",
+      "Team": "Dartmouth",
+      "Cl": "So.",
+      "Ind. Games": "31",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "Porter Martone",
+      "Team": "Michigan St.",
+      "Cl": "Fr.",
+      "Ind. Games": "32",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "Chase Dafoe",
+      "Team": "Alas. Fairbanks",
+      "Cl": "Sr.",
+      "Ind. Games": "33",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "Oliver Peer",
+      "Team": "Bemidji St.",
+      "Cl": "Jr.",
+      "Ind. Games": "34",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "Logan Sawyer",
+      "Team": "Providence",
+      "Cl": "So.",
+      "Ind. Games": "34",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "Max Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "Max Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "Max Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "Max Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "Max Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "Max Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "Max Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "Max Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "Max Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "Max Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "Max Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "Max Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "Zam Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "Max Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "Max Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "Max Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "Max Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "Felix Trudeau",
+      "Team": "Sacred Heart",
+      "Cl": "Sr.",
+      "Ind. Games": "36",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "William Whitelaw",
+      "Team": "Western Mich.",
+      "Cl": "Jr.",
+      "Ind. Games": "36",
+      "GWG": "5"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jake Black",
+      "Team": "Bentley",
+      "Cl": "Sr.",
+      "Ind. Games": "37",
+      "GWG": "5"
+    },
+    {
+      "Rank": "16",
+      "Name": "Michael Mesic",
+      "Team": "Bentley",
+      "Cl": "So.",
+      "Ind. Games": "25",
+      "GWG": "4"
+    },
+    {
+      "Rank": "-",
+      "Name": "Charlie Major",
+      "Team": "Cornell",
+      "Cl": "So.",
+      "Ind. Games": "28",
       "GWG": "4"
     },
     {
@@ -34,7 +266,111 @@
       "Name": "Matteo Giampa",
       "Team": "Miami (OH)",
       "Cl": "Jr.",
-      "Ind. Games": "20",
+      "Ind. Games": "29",
+      "GWG": "4"
+    },
+    {
+      "Rank": "-",
+      "Name": "Louis-Philippe Fontaine",
+      "Team": "Lindenwood",
+      "Cl": "Fr.",
+      "Ind. Games": "30",
+      "GWG": "4"
+    },
+    {
+      "Rank": "-",
+      "Name": "Kai Daniells",
+      "Team": "Princeton",
+      "Cl": "Jr.",
+      "Ind. Games": "31",
+      "GWG": "4"
+    },
+    {
+      "Rank": "-",
+      "Name": "Matt DeBoer",
+      "Team": "Holy Cross",
+      "Cl": "Sr.",
+      "Ind. Games": "31",
+      "GWG": "4"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jaxson Ezman",
+      "Team": "Princeton",
+      "Cl": "Sr.",
+      "Ind. Games": "31",
+      "GWG": "4"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jake Manfre",
+      "Team": "Princeton",
+      "Cl": "So.",
+      "Ind. Games": "31",
+      "GWG": "4"
+    },
+    {
+      "Rank": "-",
+      "Name": "Cole Hutson",
+      "Team": "Boston U.",
+      "Cl": "So.",
+      "Ind. Games": "34",
+      "GWG": "4"
+    },
+    {
+      "Rank": "-",
+      "Name": "Hudson Malinoski",
+      "Team": "Providence",
+      "Cl": "Jr.",
+      "Ind. Games": "34",
+      "GWG": "4"
+    },
+    {
+      "Rank": "-",
+      "Name": "Teydon Trembecky",
+      "Team": "Michigan Tech",
+      "Cl": "Fr.",
+      "Ind. Games": "34",
+      "GWG": "4"
+    },
+    {
+      "Rank": "-",
+      "Name": "Joe Connor",
+      "Team": "Northeastern",
+      "Cl": "So.",
+      "Ind. Games": "35",
+      "GWG": "4"
+    },
+    {
+      "Rank": "-",
+      "Name": "Matt DiMarsico",
+      "Team": "Penn St.",
+      "Cl": "Jr.",
+      "Ind. Games": "35",
+      "GWG": "4"
+    },
+    {
+      "Rank": "-",
+      "Name": "Owen Goodbrand",
+      "Team": "Bentley",
+      "Cl": "Fr.",
+      "Ind. Games": "35",
+      "GWG": "4"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jake Karabela",
+      "Team": "Ohio St.",
+      "Cl": "Fr.",
+      "Ind. Games": "35",
+      "GWG": "4"
+    },
+    {
+      "Rank": "-",
+      "Name": "Brett Meerman",
+      "Team": "Augustana (SD)",
+      "Cl": "Jr.",
+      "Ind. Games": "35",
       "GWG": "4"
     },
     {
@@ -42,296 +378,32 @@
       "Name": "Nick Pierre",
       "Team": "Merrimack",
       "Cl": "So.",
-      "Ind. Games": "20",
+      "Ind. Games": "35",
       "GWG": "4"
     },
     {
       "Rank": "-",
-      "Name": "Charlie Stramel",
-      "Team": "Michigan St.",
-      "Cl": "Sr.",
-      "Ind. Games": "20",
+      "Name": "Lucas Van Vliet",
+      "Team": "St. Thomas (MN)",
+      "Cl": "Fr.",
+      "Ind. Games": "35",
       "GWG": "4"
     },
     {
       "Rank": "-",
-      "Name": "Brandon Buhr",
+      "Name": "Lucas Buzziol",
       "Team": "Union (NY)",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
+      "Cl": "So.",
+      "Ind. Games": "36",
       "GWG": "4"
     },
     {
       "Rank": "-",
-      "Name": "Will Zellers",
-      "Team": "North Dakota",
-      "Cl": "Fr.",
-      "Ind. Games": "21",
+      "Name": "Simon Labelle",
+      "Team": "Colgate",
+      "Cl": "Sr.",
+      "Ind. Games": "36",
       "GWG": "4"
-    },
-    {
-      "Rank": "9",
-      "Name": "Charlie Major",
-      "Team": "Cornell",
-      "Cl": "So.",
-      "Ind. Games": "13",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Kai Daniells",
-      "Team": "Princeton",
-      "Cl": "Jr.",
-      "Ind. Games": "16",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Jaxson Ezman",
-      "Team": "Princeton",
-      "Cl": "Sr.",
-      "Ind. Games": "16",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "James Hagens",
-      "Team": "Boston College",
-      "Cl": "So.",
-      "Ind. Games": "16",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Jake Manfre",
-      "Team": "Princeton",
-      "Cl": "So.",
-      "Ind. Games": "16",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Nathan Morin",
-      "Team": "Dartmouth",
-      "Cl": "Fr.",
-      "Ind. Games": "17",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Porter Martone",
-      "Team": "Michigan St.",
-      "Cl": "Fr.",
-      "Ind. Games": "18",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Joe Connor",
-      "Team": "Northeastern",
-      "Cl": "So.",
-      "Ind. Games": "19",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Owen Goodbrand",
-      "Team": "Bentley",
-      "Cl": "Fr.",
-      "Ind. Games": "19",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Jaden Grant",
-      "Team": "Bowling Green",
-      "Cl": "Sr.",
-      "Ind. Games": "19",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Felix Trudeau",
-      "Team": "Sacred Heart",
-      "Cl": "Sr.",
-      "Ind. Games": "19",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Mikey DeAngelo",
-      "Team": "Massachusetts",
-      "Cl": "So.",
-      "Ind. Games": "20",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Matt DeBoer",
-      "Team": "Holy Cross",
-      "Cl": "Sr.",
-      "Ind. Games": "20",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Francesco Dell'Elce",
-      "Team": "Massachusetts",
-      "Cl": "So.",
-      "Ind. Games": "20",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Ben Dexheimer",
-      "Team": "Wisconsin",
-      "Cl": "Sr.",
-      "Ind. Games": "20",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Cole Hutson",
-      "Team": "Boston U.",
-      "Cl": "So.",
-      "Ind. Games": "20",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Michael Mesic",
-      "Team": "Bentley",
-      "Cl": "So.",
-      "Ind. Games": "20",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "JJ Wiebusch",
-      "Team": "Penn St.",
-      "Cl": "So.",
-      "Ind. Games": "20",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Alexandre Blais",
-      "Team": "UConn",
-      "Cl": "Fr.",
-      "Ind. Games": "21",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Evan Konyen",
-      "Team": "RIT",
-      "Cl": "Fr.",
-      "Ind. Games": "21",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Jaden Lipinski",
-      "Team": "Maine",
-      "Cl": "Fr.",
-      "Ind. Games": "21",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Austin Burnevik",
-      "Team": "St. Cloud St.",
-      "Cl": "So.",
-      "Ind. Games": "22",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Calem Mangone",
-      "Team": "Lake Superior St.",
-      "Cl": "Fr.",
-      "Ind. Games": "22",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Brett Meerman",
-      "Team": "Augustana (SD)",
-      "Cl": "Jr.",
-      "Ind. Games": "22",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Zach Nehring",
-      "Team": "Western Mich.",
-      "Cl": "So.",
-      "Ind. Games": "22",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Oliver Peer",
-      "Team": "Bemidji St.",
-      "Cl": "Jr.",
-      "Ind. Games": "22",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Chris Pelosi",
-      "Team": "Quinnipiac",
-      "Cl": "So.",
-      "Ind. Games": "22",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Noah Urness",
-      "Team": "St. Cloud St.",
-      "Cl": "Fr.",
-      "Ind. Games": "22",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "William Whitelaw",
-      "Team": "Western Mich.",
-      "Cl": "Jr.",
-      "Ind. Games": "22",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Hunter Bischoff",
-      "Team": "Augustana (SD)",
-      "Cl": "Jr.",
-      "Ind. Games": "23",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Max Koskipirtti",
-      "Team": "Michigan Tech",
-      "Cl": "Jr.",
-      "Ind. Games": "24",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Cruz Lucius",
-      "Team": "Arizona St.",
-      "Cl": "Sr.",
-      "Ind. Games": "24",
-      "GWG": "3"
-    },
-    {
-      "Rank": "-",
-      "Name": "Cullen Potter",
-      "Team": "Arizona St.",
-      "Cl": "So.",
-      "Ind. Games": "24",
-      "GWG": "3"
     }
   ]
 }

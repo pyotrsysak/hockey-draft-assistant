@@ -1,65 +1,25 @@
 {
   "sport": "Men's Ice Hockey",
   "title": "Power Play Goals",
-  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "updated": "Saturday, March 14, 2026 6:03 am - Through games Friday, March 13, 2026",
   "page": 2,
   "pages": 2,
   "data": [
     {
       "Rank": "-",
-      "Name": "Chris Pelosi",
-      "Team": "Quinnipiac",
-      "Cl": "So.",
-      "Ind. Games": "22",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tyler Rollwagen",
-      "Team": "Omaha",
-      "Cl": "Sr.",
-      "Ind. Games": "22",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Adam Valentini",
-      "Team": "Michigan",
-      "Cl": "Fr.",
-      "Ind. Games": "22",
-      "PPG": "4"
+      "Name": "Evan Werner",
+      "Team": "Notre Dame",
+      "Cl": "Jr.",
+      "Ind. Games": "37",
+      "PPG": "6"
     },
     {
       "Rank": "-",
       "Name": "Ethan Wyttenbach",
       "Team": "Quinnipiac",
       "Cl": "Fr.",
-      "Ind. Games": "22",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Boston Buckberger",
-      "Team": "Denver",
-      "Cl": "Jr.",
-      "Ind. Games": "23",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tristan Lemyre",
-      "Team": "Minnesota St.",
-      "Cl": "Sr.",
-      "Ind. Games": "23",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Cullen Potter",
-      "Team": "Arizona St.",
-      "Cl": "So.",
-      "Ind. Games": "24",
-      "PPG": "4"
+      "Ind. Games": "37",
+      "PPG": "6"
     }
   ]
 }

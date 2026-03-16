@@ -1,87 +1,87 @@
 {
   "sport": "Men's Ice Hockey",
   "title": "Blocks",
-  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "updated": "Saturday, March 14, 2026 6:03 am - Through games Friday, March 13, 2026",
   "page": 2,
   "pages": 2,
   "data": [
     {
       "Rank": "51",
-      "Team": "Notre Dame",
-      "GM": "20",
-      "Blocks": "220"
+      "Team": "Bowling Green",
+      "GM": "36",
+      "Blocks": "383"
     },
     {
-      "Rank": "52",
+      "Rank": "-",
       "Team": "St. Cloud St.",
-      "GM": "22",
-      "Blocks": "218"
+      "GM": "36",
+      "Blocks": "383"
     },
     {
       "Rank": "53",
-      "Team": "Omaha",
-      "GM": "22",
-      "Blocks": "213"
+      "Team": "Lindenwood",
+      "GM": "30",
+      "Blocks": "382"
     },
     {
       "Rank": "54",
-      "Team": "Michigan St.",
-      "GM": "20",
-      "Blocks": "212"
+      "Team": "Harvard",
+      "GM": "32",
+      "Blocks": "379"
     },
     {
-      "Rank": "-",
-      "Team": "Wisconsin",
-      "GM": "20",
-      "Blocks": "212"
+      "Rank": "55",
+      "Team": "Minn. Duluth",
+      "GM": "36",
+      "Blocks": "373"
     },
     {
       "Rank": "56",
-      "Team": "Bowling Green",
-      "GM": "20",
-      "Blocks": "209"
+      "Team": "Colorado Col.",
+      "GM": "36",
+      "Blocks": "372"
     },
     {
       "Rank": "57",
-      "Team": "Dartmouth",
-      "GM": "17",
-      "Blocks": "208"
+      "Team": "Princeton",
+      "GM": "31",
+      "Blocks": "369"
     },
     {
       "Rank": "58",
-      "Team": "Princeton",
-      "GM": "16",
-      "Blocks": "205"
-    },
-    {
-      "Rank": "59",
-      "Team": "Yale",
-      "GM": "16",
-      "Blocks": "185"
-    },
-    {
-      "Rank": "60",
-      "Team": "Western Mich.",
-      "GM": "22",
-      "Blocks": "183"
-    },
-    {
-      "Rank": "61",
       "Team": "Boston College",
-      "GM": "18",
-      "Blocks": "180"
-    },
-    {
-      "Rank": "62",
-      "Team": "Cornell",
-      "GM": "15",
-      "Blocks": "155"
+      "GM": "35",
+      "Blocks": "365"
     },
     {
       "Rank": "-",
-      "Team": "Harvard",
-      "GM": "15",
-      "Blocks": "155"
+      "Team": "Michigan St.",
+      "GM": "34",
+      "Blocks": "365"
+    },
+    {
+      "Rank": "60",
+      "Team": "Cornell",
+      "GM": "30",
+      "Blocks": "344"
+    },
+    {
+      "Rank": "61",
+      "Team": "Yale",
+      "GM": "31",
+      "Blocks": "339"
+    },
+    {
+      "Rank": "62",
+      "Team": "Omaha",
+      "GM": "36",
+      "Blocks": "333"
+    },
+    {
+      "Rank": "63",
+      "Team": "Western Mich.",
+      "GM": "36",
+      "Blocks": "324"
     }
   ]
 }

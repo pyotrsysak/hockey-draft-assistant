@@ -1,458 +1,458 @@
 {
   "sport": "Men's Ice Hockey",
   "title": "Assists per Game",
-  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "updated": "Saturday, March 14, 2026 6:03 am - Through games Friday, March 13, 2026",
   "page": 1,
   "pages": 2,
   "data": [
     {
       "Rank": "1",
-      "Name": "T.J. Hughes",
+      "Name": "Gavin McKenna",
+      "Team": "Penn St.",
+      "Cl": "Fr.",
+      "Ind. Games": "33",
+      "Assists": "36",
+      "Avg.": "1.09"
+    },
+    {
+      "Rank": "2",
+      "Name": "Michael Hage",
       "Team": "Michigan",
-      "Cl": "Sr.",
-      "Ind. Games": "22",
-      "Assists": "22",
+      "Cl": "So.",
+      "Ind. Games": "35",
+      "Assists": "37",
+      "Avg.": "1.06"
+    },
+    {
+      "Rank": "3",
+      "Name": "Aiden Fink",
+      "Team": "Penn St.",
+      "Cl": "Jr.",
+      "Ind. Games": "28",
+      "Assists": "28",
       "Avg.": "1.00"
+    },
+    {
+      "Rank": "4",
+      "Name": "Ethan Wyttenbach",
+      "Team": "Quinnipiac",
+      "Cl": "Fr.",
+      "Ind. Games": "37",
+      "Assists": "33",
+      "Avg.": ".89"
+    },
+    {
+      "Rank": "5",
+      "Name": "Stiven Sardarian",
+      "Team": "Michigan Tech",
+      "Cl": "Sr.",
+      "Ind. Games": "36",
+      "Assists": "32",
+      "Avg.": ".89"
+    },
+    {
+      "Rank": "6",
+      "Name": "Cole Reschny",
+      "Team": "North Dakota",
+      "Cl": "Fr.",
+      "Ind. Games": "32",
+      "Assists": "28",
+      "Avg.": ".88"
+    },
+    {
+      "Rank": "7",
+      "Name": "Cruz Lucius",
+      "Team": "Arizona St.",
+      "Cl": "Sr.",
+      "Ind. Games": "36",
+      "Assists": "31",
+      "Avg.": ".86"
     },
     {
       "Rank": "-",
       "Name": "Jayson Shaugabay",
       "Team": "Minn. Duluth",
       "Cl": "So.",
-      "Ind. Games": "22",
-      "Assists": "22",
-      "Avg.": "1.00"
-    },
-    {
-      "Rank": "3",
-      "Name": "Charlie Cerrato",
-      "Team": "Penn St.",
-      "Cl": "So.",
-      "Ind. Games": "19",
-      "Assists": "18",
-      "Avg.": ".95"
-    },
-    {
-      "Rank": "4",
-      "Name": "Cole Reschny",
-      "Team": "North Dakota",
-      "Cl": "Fr.",
-      "Ind. Games": "18",
-      "Assists": "17",
-      "Avg.": ".94"
-    },
-    {
-      "Rank": "5",
-      "Name": "Charles Savoie",
-      "Team": "Lindenwood",
-      "Cl": "So.",
-      "Ind. Games": "16",
-      "Assists": "15",
-      "Avg.": ".94"
-    },
-    {
-      "Rank": "6",
-      "Name": "Stiven Sardarian",
-      "Team": "Michigan Tech",
-      "Cl": "Sr.",
-      "Ind. Games": "24",
-      "Assists": "22",
-      "Avg.": ".92"
-    },
-    {
-      "Rank": "7",
-      "Name": "Bennett Schimek",
-      "Team": "Arizona St.",
-      "Cl": "Jr.",
-      "Ind. Games": "23",
-      "Assists": "21",
-      "Avg.": ".91"
-    },
-    {
-      "Rank": "8",
-      "Name": "Ryan Bottrill",
-      "Team": "Clarkson",
-      "Cl": "Sr.",
-      "Ind. Games": "22",
-      "Assists": "20",
-      "Avg.": ".91"
+      "Ind. Games": "36",
+      "Assists": "31",
+      "Avg.": ".86"
     },
     {
       "Rank": "9",
-      "Name": "Adam Flammang",
-      "Team": "Bemidji St.",
+      "Name": "T.J. Hughes",
+      "Team": "Michigan",
       "Cl": "Sr.",
-      "Ind. Games": "20",
-      "Assists": "18",
-      "Avg.": ".90"
+      "Ind. Games": "35",
+      "Assists": "30",
+      "Avg.": ".86"
     },
     {
       "Rank": "-",
-      "Name": "Gavin Morrissey",
-      "Team": "Wisconsin",
-      "Cl": "So.",
-      "Ind. Games": "20",
-      "Assists": "18",
-      "Avg.": ".90"
+      "Name": "Bennett Schimek",
+      "Team": "Arizona St.",
+      "Cl": "Jr.",
+      "Ind. Games": "35",
+      "Assists": "30",
+      "Avg.": ".86"
     },
     {
       "Rank": "11",
-      "Name": "David Jacobs",
-      "Team": "Princeton",
+      "Name": "Ellis Rickwood",
+      "Team": "North Dakota",
       "Cl": "Sr.",
-      "Ind. Games": "16",
-      "Assists": "14",
-      "Avg.": ".88"
+      "Ind. Games": "31",
+      "Assists": "26",
+      "Avg.": ".84"
     },
     {
       "Rank": "12",
-      "Name": "Michael Hage",
-      "Team": "Michigan",
+      "Name": "Grant Slukynsky",
+      "Team": "Western Mich.",
+      "Cl": "Jr.",
+      "Ind. Games": "36",
+      "Assists": "30",
+      "Avg.": ".83"
+    },
+    {
+      "Rank": "13",
+      "Name": "Daniel Russell",
+      "Team": "Michigan St.",
+      "Cl": "Sr.",
+      "Ind. Games": "34",
+      "Assists": "27",
+      "Avg.": ".79"
+    },
+    {
+      "Rank": "14",
+      "Name": "Charles Savoie",
+      "Team": "Lindenwood",
       "Cl": "So.",
-      "Ind. Games": "22",
-      "Assists": "19",
-      "Avg.": ".86"
+      "Ind. Games": "23",
+      "Assists": "18",
+      "Avg.": ".78"
+    },
+    {
+      "Rank": "15",
+      "Name": "Gavin Morrissey",
+      "Team": "Wisconsin",
+      "Cl": "So.",
+      "Ind. Games": "32",
+      "Assists": "25",
+      "Avg.": ".78"
+    },
+    {
+      "Rank": "16",
+      "Name": "Dylan Hryckowian",
+      "Team": "Northeastern",
+      "Cl": "Jr.",
+      "Ind. Games": "29",
+      "Assists": "22",
+      "Avg.": ".76"
+    },
+    {
+      "Rank": "17",
+      "Name": "Ryan Bottrill",
+      "Team": "Clarkson",
+      "Cl": "Sr.",
+      "Ind. Games": "36",
+      "Assists": "27",
+      "Avg.": ".75"
+    },
+    {
+      "Rank": "18",
+      "Name": "Brandon Holt",
+      "Team": "Maine",
+      "Cl": "Sr.",
+      "Ind. Games": "35",
+      "Assists": "26",
+      "Avg.": ".74"
+    },
+    {
+      "Rank": "19",
+      "Name": "Charlie Stramel",
+      "Team": "Michigan St.",
+      "Cl": "Sr.",
+      "Ind. Games": "34",
+      "Assists": "25",
+      "Avg.": ".74"
+    },
+    {
+      "Rank": "20",
+      "Name": "Porter Martone",
+      "Team": "Michigan St.",
+      "Cl": "Fr.",
+      "Ind. Games": "32",
+      "Assists": "23",
+      "Avg.": ".72"
+    },
+    {
+      "Rank": "21",
+      "Name": "David Jacobs",
+      "Team": "Princeton",
+      "Cl": "Sr.",
+      "Ind. Games": "31",
+      "Assists": "22",
+      "Avg.": ".71"
+    },
+    {
+      "Rank": "22",
+      "Name": "Mikey Adamson",
+      "Team": "Sacred Heart",
+      "Cl": "Sr.",
+      "Ind. Games": "37",
+      "Assists": "26",
+      "Avg.": ".70"
+    },
+    {
+      "Rank": "23",
+      "Name": "Trevor Hoskin",
+      "Team": "Merrimack",
+      "Cl": "So.",
+      "Ind. Games": "30",
+      "Assists": "21",
+      "Avg.": ".70"
+    },
+    {
+      "Rank": "-",
+      "Name": "Giovanni Morneau",
+      "Team": "Lindenwood",
+      "Cl": "So.",
+      "Ind. Games": "30",
+      "Assists": "21",
+      "Avg.": ".70"
     },
     {
       "Rank": "-",
       "Name": "Zam Plante",
       "Team": "Minn. Duluth",
       "Cl": "So.",
-      "Ind. Games": "22",
-      "Assists": "19",
-      "Avg.": ".86"
+      "Ind. Games": "36",
+      "Assists": "25",
+      "Avg.": ".69"
     },
     {
       "Rank": "-",
-      "Name": "Nick Sajevic",
-      "Team": "Air Force",
-      "Cl": "So.",
-      "Ind. Games": "22",
-      "Assists": "19",
-      "Avg.": ".86"
-    },
-    {
-      "Rank": "-",
-      "Name": "Grant Slukynsky",
-      "Team": "Western Mich.",
-      "Cl": "Jr.",
-      "Ind. Games": "22",
-      "Assists": "19",
-      "Avg.": ".86"
-    },
-    {
-      "Rank": "-",
-      "Name": "Ethan Wyttenbach",
-      "Team": "Quinnipiac",
-      "Cl": "Fr.",
-      "Ind. Games": "22",
-      "Assists": "19",
-      "Avg.": ".86"
-    },
-    {
-      "Rank": "17",
-      "Name": "Quinn Emerson",
-      "Team": "Bowling Green",
-      "Cl": "Sr.",
-      "Ind. Games": "20",
-      "Assists": "17",
-      "Avg.": ".85"
-    },
-    {
-      "Rank": "18",
-      "Name": "Cruz Lucius",
-      "Team": "Arizona St.",
-      "Cl": "Sr.",
-      "Ind. Games": "24",
-      "Assists": "20",
-      "Avg.": ".83"
-    },
-    {
-      "Rank": "-",
-      "Name": "Gavin McKenna",
-      "Team": "Penn St.",
-      "Cl": "Fr.",
-      "Ind. Games": "18",
-      "Assists": "15",
-      "Avg.": ".83"
-    },
-    {
-      "Rank": "20",
-      "Name": "Ty Hanson",
+      "Name": "Zam Plante",
       "Team": "Minn. Duluth",
       "Cl": "So.",
-      "Ind. Games": "22",
-      "Assists": "18",
-      "Avg.": ".82"
-    },
-    {
-      "Rank": "21",
-      "Name": "Parker Lindauer",
-      "Team": "Union (NY)",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Assists": "17",
-      "Avg.": ".81"
-    },
-    {
-      "Rank": "22",
-      "Name": "Breck McKinley",
-      "Team": "Bowling Green",
-      "Cl": "Jr.",
-      "Ind. Games": "20",
-      "Assists": "16",
-      "Avg.": ".80"
+      "Ind. Games": "36",
+      "Assists": "25",
+      "Avg.": ".69"
     },
     {
       "Rank": "-",
-      "Name": "Daniel Russell",
-      "Team": "Michigan St.",
-      "Cl": "Sr.",
-      "Ind. Games": "20",
-      "Assists": "16",
-      "Avg.": ".80"
-    },
-    {
-      "Rank": "-",
-      "Name": "Mick Thompson",
-      "Team": "Harvard",
+      "Name": "Zam Plante",
+      "Team": "Minn. Duluth",
       "Cl": "So.",
-      "Ind. Games": "15",
-      "Assists": "12",
-      "Avg.": ".80"
+      "Ind. Games": "36",
+      "Assists": "25",
+      "Avg.": ".69"
     },
     {
       "Rank": "-",
-      "Name": "Ryan Walsh",
-      "Team": "Cornell",
-      "Cl": "Jr.",
-      "Ind. Games": "15",
-      "Assists": "12",
-      "Avg.": ".80"
-    },
-    {
-      "Rank": "26",
-      "Name": "Trevor Hoskin",
-      "Team": "Merrimack",
+      "Name": "Zam Plante",
+      "Team": "Minn. Duluth",
       "Cl": "So.",
-      "Ind. Games": "19",
-      "Assists": "15",
-      "Avg.": ".79"
-    },
-    {
-      "Rank": "27",
-      "Name": "Chase Cheslock",
-      "Team": "St. Thomas (MN)",
-      "Cl": "Jr.",
-      "Ind. Games": "22",
-      "Assists": "17",
-      "Avg.": ".77"
+      "Ind. Games": "36",
+      "Assists": "25",
+      "Avg.": ".69"
     },
     {
       "Rank": "-",
-      "Name": "Tyson Gross",
-      "Team": "St. Cloud St.",
-      "Cl": "Jr.",
-      "Ind. Games": "22",
-      "Assists": "17",
-      "Avg.": ".77"
+      "Name": "Zam Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "Assists": "25",
+      "Avg.": ".69"
     },
     {
       "Rank": "-",
-      "Name": "Jake Livanavage",
-      "Team": "North Dakota",
-      "Cl": "Jr.",
-      "Ind. Games": "22",
-      "Assists": "17",
-      "Avg.": ".77"
+      "Name": "Zam Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "Assists": "25",
+      "Avg.": ".69"
     },
     {
       "Rank": "-",
+      "Name": "Zam Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "Assists": "25",
+      "Avg.": ".69"
+    },
+    {
+      "Rank": "-",
+      "Name": "Zam Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "Assists": "25",
+      "Avg.": ".69"
+    },
+    {
+      "Rank": "-",
+      "Name": "Zam Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "Assists": "25",
+      "Avg.": ".69"
+    },
+    {
+      "Rank": "-",
+      "Name": "Zam Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "Assists": "25",
+      "Avg.": ".69"
+    },
+    {
+      "Rank": "-",
+      "Name": "Zam Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "Assists": "25",
+      "Avg.": ".69"
+    },
+    {
+      "Rank": "-",
+      "Name": "Zam Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "Assists": "25",
+      "Avg.": ".69"
+    },
+    {
+      "Rank": "-",
+      "Name": "Zam Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "Assists": "25",
+      "Avg.": ".69"
+    },
+    {
+      "Rank": "-",
+      "Name": "Zam Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "Assists": "25",
+      "Avg.": ".69"
+    },
+    {
+      "Rank": "25",
       "Name": "Max Plante",
       "Team": "Minn. Duluth",
       "Cl": "So.",
-      "Ind. Games": "22",
-      "Assists": "17",
-      "Avg.": ".77"
+      "Ind. Games": "36",
+      "Assists": "25",
+      "Avg.": ".69"
     },
     {
-      "Rank": "31",
+      "Rank": "-",
+      "Name": "Zam Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "Assists": "25",
+      "Avg.": ".69"
+    },
+    {
+      "Rank": "27",
+      "Name": "Adam Flammang",
+      "Team": "Bemidji St.",
+      "Cl": "Sr.",
+      "Ind. Games": "29",
+      "Assists": "20",
+      "Avg.": ".69"
+    },
+    {
+      "Rank": "28",
+      "Name": "Matt DiMarsico",
+      "Team": "Penn St.",
+      "Cl": "Jr.",
+      "Ind. Games": "35",
+      "Assists": "24",
+      "Avg.": ".69"
+    },
+    {
+      "Rank": "-",
+      "Name": "Mason Marcellus",
+      "Team": "Quinnipiac",
+      "Cl": "Jr.",
+      "Ind. Games": "35",
+      "Assists": "24",
+      "Avg.": ".69"
+    },
+    {
+      "Rank": "30",
       "Name": "Hank Cleaves",
       "Team": "Dartmouth",
       "Cl": "So.",
-      "Ind. Games": "17",
-      "Assists": "13",
-      "Avg.": ".76"
+      "Ind. Games": "31",
+      "Assists": "21",
+      "Avg.": ".68"
+    },
+    {
+      "Rank": "31",
+      "Name": "William Gilson",
+      "Team": "Quinnipiac",
+      "Cl": "Sr.",
+      "Ind. Games": "34",
+      "Assists": "23",
+      "Avg.": ".68"
     },
     {
       "Rank": "-",
-      "Name": "Ellis Rickwood",
-      "Team": "North Dakota",
-      "Cl": "Sr.",
-      "Ind. Games": "17",
-      "Assists": "13",
-      "Avg.": ".76"
+      "Name": "LJ Mooney",
+      "Team": "Minnesota",
+      "Cl": "Fr.",
+      "Ind. Games": "34",
+      "Assists": "23",
+      "Avg.": ".68"
     },
     {
       "Rank": "33",
-      "Name": "Kai Daniells",
-      "Team": "Princeton",
-      "Cl": "Jr.",
-      "Ind. Games": "16",
-      "Assists": "12",
-      "Avg.": ".75"
-    },
-    {
-      "Rank": "-",
-      "Name": "Marcus Joughin",
-      "Team": "Sacred Heart",
-      "Cl": "Sr.",
-      "Ind. Games": "20",
-      "Assists": "15",
-      "Avg.": ".75"
-    },
-    {
-      "Rank": "35",
-      "Name": "Jacob Mathieu",
-      "Team": "Northeastern",
-      "Cl": "Fr.",
-      "Ind. Games": "19",
-      "Assists": "14",
-      "Avg.": ".74"
-    },
-    {
-      "Rank": "36",
-      "Name": "Colin Kessler",
-      "Team": "Vermont",
-      "Cl": "So.",
-      "Ind. Games": "18",
-      "Assists": "13",
-      "Avg.": ".72"
-    },
-    {
-      "Rank": "-",
-      "Name": "Jake Sondreal",
-      "Team": "Boston College",
-      "Cl": "So.",
-      "Ind. Games": "18",
-      "Assists": "13",
-      "Avg.": ".72"
-    },
-    {
-      "Rank": "38",
-      "Name": "Lucas Van Vliet",
-      "Team": "St. Thomas (MN)",
-      "Cl": "Fr.",
-      "Ind. Games": "21",
-      "Assists": "15",
-      "Avg.": ".71"
-    },
-    {
-      "Rank": "39",
       "Name": "Ben Doran",
       "Team": "Bowling Green",
       "Cl": "Jr.",
-      "Ind. Games": "20",
-      "Assists": "14",
-      "Avg.": ".70"
-    },
-    {
-      "Rank": "-",
-      "Name": "Cole Hutson",
-      "Team": "Boston U.",
-      "Cl": "So.",
-      "Ind. Games": "20",
-      "Assists": "14",
-      "Avg.": ".70"
-    },
-    {
-      "Rank": "-",
-      "Name": "Michael Mesic",
-      "Team": "Bentley",
-      "Cl": "So.",
-      "Ind. Games": "20",
-      "Assists": "14",
-      "Avg.": ".70"
-    },
-    {
-      "Rank": "-",
-      "Name": "Aaron Schwartz",
-      "Team": "Quinnipiac",
-      "Cl": "So.",
-      "Ind. Games": "20",
-      "Assists": "14",
-      "Avg.": ".70"
-    },
-    {
-      "Rank": "-",
-      "Name": "Charlie Stramel",
-      "Team": "Michigan St.",
-      "Cl": "Sr.",
-      "Ind. Games": "20",
-      "Assists": "14",
-      "Avg.": ".70"
-    },
-    {
-      "Rank": "44",
-      "Name": "Dylan Hryckowian",
-      "Team": "Northeastern",
-      "Cl": "Jr.",
-      "Ind. Games": "19",
-      "Assists": "13",
-      "Avg.": ".68"
-    },
-    {
-      "Rank": "45",
-      "Name": "Alex Gaffney",
-      "Team": "St. Thomas (MN)",
-      "Cl": "Sr.",
-      "Ind. Games": "22",
-      "Assists": "15",
-      "Avg.": ".68"
-    },
-    {
-      "Rank": "-",
-      "Name": "Vladislav Lukashevich",
-      "Team": "Miami (OH)",
-      "Cl": "So.",
-      "Ind. Games": "22",
-      "Assists": "15",
-      "Avg.": ".68"
-    },
-    {
-      "Rank": "-",
-      "Name": "Jayden Perron",
-      "Team": "Michigan",
-      "Cl": "Jr.",
-      "Ind. Games": "22",
-      "Assists": "15",
-      "Avg.": ".68"
-    },
-    {
-      "Rank": "-",
-      "Name": "Ben Robertson",
-      "Team": "Michigan",
-      "Cl": "Jr.",
-      "Ind. Games": "22",
-      "Assists": "15",
-      "Avg.": ".68"
-    },
-    {
-      "Rank": "49",
-      "Name": "Tyler Dunbar",
-      "Team": "Union (NY)",
-      "Cl": "Jr.",
-      "Ind. Games": "21",
-      "Assists": "14",
+      "Ind. Games": "36",
+      "Assists": "24",
       "Avg.": ".67"
     },
     {
       "Rank": "-",
-      "Name": "Caton Ryan",
-      "Team": "Cornell",
-      "Cl": "Fr.",
-      "Ind. Games": "15",
-      "Assists": "10",
+      "Name": "James Hagens",
+      "Team": "Boston College",
+      "Cl": "So.",
+      "Ind. Games": "33",
+      "Assists": "22",
+      "Avg.": ".67"
+    },
+    {
+      "Rank": "-",
+      "Name": "Ty Hanson",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "Assists": "24",
+      "Avg.": ".67"
+    },
+    {
+      "Rank": "-",
+      "Name": "Parker Lindauer",
+      "Team": "Union (NY)",
+      "Cl": "Sr.",
+      "Ind. Games": "36",
+      "Assists": "24",
       "Avg.": ".67"
     }
   ]

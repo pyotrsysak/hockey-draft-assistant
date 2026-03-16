@@ -1,24 +1,72 @@
 {
   "sport": "Men's Ice Hockey",
   "title": "Power Play Goals",
-  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "updated": "Saturday, March 14, 2026 6:03 am - Through games Friday, March 13, 2026",
   "page": 1,
   "pages": 2,
   "data": [
     {
       "Rank": "1",
+      "Name": "Will Horcoff",
+      "Team": "Michigan",
+      "Cl": "So.",
+      "Ind. Games": "35",
+      "PPG": "11"
+    },
+    {
+      "Rank": "-",
       "Name": "Felix Trudeau",
       "Team": "Sacred Heart",
       "Cl": "Sr.",
-      "Ind. Games": "19",
+      "Ind. Games": "36",
+      "PPG": "11"
+    },
+    {
+      "Rank": "-",
+      "Name": "Brodie Ziemer",
+      "Team": "Minnesota",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "PPG": "11"
+    },
+    {
+      "Rank": "4",
+      "Name": "Zam Plante",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "PPG": "10"
+    },
+    {
+      "Rank": "-",
+      "Name": "Liam Valente",
+      "Team": "Western Mich.",
+      "Cl": "Sr.",
+      "Ind. Games": "36",
+      "PPG": "10"
+    },
+    {
+      "Rank": "6",
+      "Name": "Christian Fitzgerald",
+      "Team": "Wisconsin",
+      "Cl": "Sr.",
+      "Ind. Games": "35",
+      "PPG": "9"
+    },
+    {
+      "Rank": "7",
+      "Name": "Dean Letourneau",
+      "Team": "Boston College",
+      "Cl": "So.",
+      "Ind. Games": "35",
       "PPG": "8"
     },
     {
       "Rank": "-",
-      "Name": "Will Horcoff",
-      "Team": "Michigan",
+      "Name": "Riley Thompson",
+      "Team": "Ohio St.",
       "Cl": "So.",
-      "Ind. Games": "22",
+      "Ind. Games": "35",
       "PPG": "8"
     },
     {
@@ -26,15 +74,55 @@
       "Name": "Max Plante",
       "Team": "Minn. Duluth",
       "Cl": "So.",
-      "Ind. Games": "22",
+      "Ind. Games": "36",
       "PPG": "8"
     },
     {
-      "Rank": "4",
-      "Name": "Christian Fitzgerald",
-      "Team": "Wisconsin",
+      "Rank": "-",
+      "Name": "Josh Zary",
+      "Team": "Ferris St.",
       "Cl": "Sr.",
-      "Ind. Games": "20",
+      "Ind. Games": "36",
+      "PPG": "8"
+    },
+    {
+      "Rank": "11",
+      "Name": "Justin Poirier",
+      "Team": "Maine",
+      "Cl": "Fr.",
+      "Ind. Games": "27",
+      "PPG": "7"
+    },
+    {
+      "Rank": "-",
+      "Name": "Justin Gill",
+      "Team": "Merrimack",
+      "Cl": "Fr.",
+      "Ind. Games": "32",
+      "PPG": "7"
+    },
+    {
+      "Rank": "-",
+      "Name": "Porter Martone",
+      "Team": "Michigan St.",
+      "Cl": "Fr.",
+      "Ind. Games": "32",
+      "PPG": "7"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jackson Smith",
+      "Team": "Penn St.",
+      "Cl": "Fr.",
+      "Ind. Games": "33",
+      "PPG": "7"
+    },
+    {
+      "Rank": "-",
+      "Name": "Aiden Westin",
+      "Team": "Alas. Anchorage",
+      "Cl": "Jr.",
+      "Ind. Games": "33",
       "PPG": "7"
     },
     {
@@ -42,15 +130,79 @@
       "Name": "Brandon Buhr",
       "Team": "Union (NY)",
       "Cl": "Sr.",
-      "Ind. Games": "21",
+      "Ind. Games": "34",
       "PPG": "7"
     },
     {
       "Rank": "-",
-      "Name": "Brodie Ziemer",
-      "Team": "Minnesota",
+      "Name": "Rasmus Svartstrom",
+      "Team": "St. Lawrence",
+      "Cl": "Fr.",
+      "Ind. Games": "34",
+      "PPG": "7"
+    },
+    {
+      "Rank": "-",
+      "Name": "Will Zellers",
+      "Team": "North Dakota",
+      "Cl": "Fr.",
+      "Ind. Games": "34",
+      "PPG": "7"
+    },
+    {
+      "Rank": "-",
+      "Name": "Felix Caron",
+      "Team": "Ohio St.",
       "Cl": "So.",
-      "Ind. Games": "21",
+      "Ind. Games": "35",
+      "PPG": "7"
+    },
+    {
+      "Rank": "-",
+      "Name": "Matt DiMarsico",
+      "Team": "Penn St.",
+      "Cl": "Jr.",
+      "Ind. Games": "35",
+      "PPG": "7"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jack Ivey",
+      "Team": "Army West Point",
+      "Cl": "So.",
+      "Ind. Games": "35",
+      "PPG": "7"
+    },
+    {
+      "Rank": "-",
+      "Name": "Giacomo Martino",
+      "Team": "Northeastern",
+      "Cl": "Fr.",
+      "Ind. Games": "35",
+      "PPG": "7"
+    },
+    {
+      "Rank": "-",
+      "Name": "Brett Meerman",
+      "Team": "Augustana (SD)",
+      "Cl": "Jr.",
+      "Ind. Games": "35",
+      "PPG": "7"
+    },
+    {
+      "Rank": "-",
+      "Name": "Nick Pierre",
+      "Team": "Merrimack",
+      "Cl": "So.",
+      "Ind. Games": "35",
+      "PPG": "7"
+    },
+    {
+      "Rank": "-",
+      "Name": "JJ Wiebusch",
+      "Team": "Penn St.",
+      "Cl": "So.",
+      "Ind. Games": "35",
       "PPG": "7"
     },
     {
@@ -58,39 +210,143 @@
       "Name": "Austin Burnevik",
       "Team": "St. Cloud St.",
       "Cl": "So.",
-      "Ind. Games": "22",
+      "Ind. Games": "36",
       "PPG": "7"
-    },
-    {
-      "Rank": "-",
-      "Name": "Justin Poirier",
-      "Team": "Maine",
-      "Cl": "Fr.",
-      "Ind. Games": "23",
-      "PPG": "7"
-    },
-    {
-      "Rank": "9",
-      "Name": "JJ Wiebusch",
-      "Team": "Penn St.",
-      "Cl": "So.",
-      "Ind. Games": "20",
-      "PPG": "6"
-    },
-    {
-      "Rank": "-",
-      "Name": "Will Zellers",
-      "Team": "North Dakota",
-      "Cl": "Fr.",
-      "Ind. Games": "21",
-      "PPG": "6"
     },
     {
       "Rank": "-",
       "Name": "Tyson Gross",
       "Team": "St. Cloud St.",
       "Cl": "Jr.",
-      "Ind. Games": "22",
+      "Ind. Games": "36",
+      "PPG": "7"
+    },
+    {
+      "Rank": "-",
+      "Name": "Danny Nelson",
+      "Team": "Notre Dame",
+      "Cl": "Jr.",
+      "Ind. Games": "36",
+      "PPG": "7"
+    },
+    {
+      "Rank": "-",
+      "Name": "Tyler Rollwagen",
+      "Team": "Omaha",
+      "Cl": "Sr.",
+      "Ind. Games": "36",
+      "PPG": "7"
+    },
+    {
+      "Rank": "30",
+      "Name": "Giovanni Morneau",
+      "Team": "Lindenwood",
+      "Cl": "So.",
+      "Ind. Games": "30",
+      "PPG": "6"
+    },
+    {
+      "Rank": "-",
+      "Name": "Matt DeBoer",
+      "Team": "Holy Cross",
+      "Cl": "Sr.",
+      "Ind. Games": "31",
+      "PPG": "6"
+    },
+    {
+      "Rank": "-",
+      "Name": "Cole Eiserman",
+      "Team": "Boston U.",
+      "Cl": "So.",
+      "Ind. Games": "31",
+      "PPG": "6"
+    },
+    {
+      "Rank": "-",
+      "Name": "Brendan Gorman",
+      "Team": "Princeton",
+      "Cl": "Sr.",
+      "Ind. Games": "31",
+      "PPG": "6"
+    },
+    {
+      "Rank": "-",
+      "Name": "V\u00e1clav Nestra\u0161il",
+      "Team": "Massachusetts",
+      "Cl": "Fr.",
+      "Ind. Games": "32",
+      "PPG": "6"
+    },
+    {
+      "Rank": "-",
+      "Name": "Chris Pelosi",
+      "Team": "Quinnipiac",
+      "Cl": "So.",
+      "Ind. Games": "32",
+      "PPG": "6"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jack Brandt",
+      "Team": "Colgate",
+      "Cl": "So.",
+      "Ind. Games": "33",
+      "PPG": "6"
+    },
+    {
+      "Rank": "-",
+      "Name": "Michael Citara",
+      "Team": "Alas. Fairbanks",
+      "Cl": "Sr.",
+      "Ind. Games": "33",
+      "PPG": "6"
+    },
+    {
+      "Rank": "-",
+      "Name": "James Hagens",
+      "Team": "Boston College",
+      "Cl": "So.",
+      "Ind. Games": "33",
+      "PPG": "6"
+    },
+    {
+      "Rank": "-",
+      "Name": "Noah Serdachny",
+      "Team": "LIU",
+      "Cl": "Sr.",
+      "Ind. Games": "33",
+      "PPG": "6"
+    },
+    {
+      "Rank": "-",
+      "Name": "Oliver Peer",
+      "Team": "Bemidji St.",
+      "Cl": "Jr.",
+      "Ind. Games": "34",
+      "PPG": "6"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jackson Reineke",
+      "Team": "Robert Morris",
+      "Cl": "Jr.",
+      "Ind. Games": "34",
+      "PPG": "6"
+    },
+    {
+      "Rank": "-",
+      "Name": "Leonid Bulgakov",
+      "Team": "Augustana (SD)",
+      "Cl": "Fr.",
+      "Ind. Games": "35",
+      "PPG": "6"
+    },
+    {
+      "Rank": "-",
+      "Name": "Callum Arnott",
+      "Team": "Minn. Duluth",
+      "Cl": "So.",
+      "Ind. Games": "36",
       "PPG": "6"
     },
     {
@@ -98,7 +354,7 @@
       "Name": "Barrett Hall",
       "Team": "St. Cloud St.",
       "Cl": "Jr.",
-      "Ind. Games": "22",
+      "Ind. Games": "36",
       "PPG": "6"
     },
     {
@@ -106,304 +362,48 @@
       "Name": "Dylan James",
       "Team": "North Dakota",
       "Cl": "Sr.",
-      "Ind. Games": "22",
+      "Ind. Games": "36",
       "PPG": "6"
-    },
-    {
-      "Rank": "-",
-      "Name": "Brett Meerman",
-      "Team": "Augustana (SD)",
-      "Cl": "Jr.",
-      "Ind. Games": "22",
-      "PPG": "6"
-    },
-    {
-      "Rank": "-",
-      "Name": "Zam Plante",
-      "Team": "Minn. Duluth",
-      "Cl": "So.",
-      "Ind. Games": "22",
-      "PPG": "6"
-    },
-    {
-      "Rank": "16",
-      "Name": "Jack Brandt",
-      "Team": "Colgate",
-      "Cl": "So.",
-      "Ind. Games": "17",
-      "PPG": "5"
-    },
-    {
-      "Rank": "-",
-      "Name": "Danny Nelson",
-      "Team": "Notre Dame",
-      "Cl": "Jr.",
-      "Ind. Games": "19",
-      "PPG": "5"
-    },
-    {
-      "Rank": "-",
-      "Name": "Jonathan Fauchon",
-      "Team": "Providence",
-      "Cl": "Fr.",
-      "Ind. Games": "20",
-      "PPG": "5"
-    },
-    {
-      "Rank": "-",
-      "Name": "V\u00e1clav Nestra\u0161il",
-      "Team": "Massachusetts",
-      "Cl": "Fr.",
-      "Ind. Games": "20",
-      "PPG": "5"
-    },
-    {
-      "Rank": "-",
-      "Name": "Nick Pierre",
-      "Team": "Merrimack",
-      "Cl": "So.",
-      "Ind. Games": "20",
-      "PPG": "5"
-    },
-    {
-      "Rank": "-",
-      "Name": "Callum Arnott",
-      "Team": "Minn. Duluth",
-      "Cl": "So.",
-      "Ind. Games": "22",
-      "PPG": "5"
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Gaffney",
-      "Team": "St. Thomas (MN)",
-      "Cl": "Sr.",
-      "Ind. Games": "22",
-      "PPG": "5"
-    },
-    {
-      "Rank": "-",
-      "Name": "Michael Hage",
-      "Team": "Michigan",
-      "Cl": "So.",
-      "Ind. Games": "22",
-      "PPG": "5"
-    },
-    {
-      "Rank": "-",
-      "Name": "Liam Valente",
-      "Team": "Western Mich.",
-      "Cl": "Sr.",
-      "Ind. Games": "22",
-      "PPG": "5"
-    },
-    {
-      "Rank": "-",
-      "Name": "Markus Vidicek",
-      "Team": "Quinnipiac",
-      "Cl": "Fr.",
-      "Ind. Games": "22",
-      "PPG": "5"
-    },
-    {
-      "Rank": "-",
-      "Name": "Cruz Lucius",
-      "Team": "Arizona St.",
-      "Cl": "Sr.",
-      "Ind. Games": "24",
-      "PPG": "5"
-    },
-    {
-      "Rank": "-",
-      "Name": "Josh Zary",
-      "Team": "Ferris St.",
-      "Cl": "Sr.",
-      "Ind. Games": "24",
-      "PPG": "5"
-    },
-    {
-      "Rank": "28",
-      "Name": "Xavier Veilleux",
-      "Team": "Cornell",
-      "Cl": "Fr.",
-      "Ind. Games": "15",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Brendan Gorman",
-      "Team": "Princeton",
-      "Cl": "Sr.",
-      "Ind. Games": "16",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Hayden Stavroff",
-      "Team": "Dartmouth",
-      "Cl": "So.",
-      "Ind. Games": "17",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Nick Bernardo",
-      "Team": "LIU",
-      "Cl": "So.",
-      "Ind. Games": "18",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Quinn Finley",
-      "Team": "Wisconsin",
-      "Cl": "Jr.",
-      "Ind. Games": "18",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Justin Gill",
-      "Team": "Merrimack",
-      "Cl": "Fr.",
-      "Ind. Games": "18",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Dean Letourneau",
-      "Team": "Boston College",
-      "Cl": "So.",
-      "Ind. Games": "18",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Porter Martone",
-      "Team": "Michigan St.",
-      "Cl": "Fr.",
-      "Ind. Games": "18",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Jackson Smith",
-      "Team": "Penn St.",
-      "Cl": "Fr.",
-      "Ind. Games": "18",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Dillan Bentley",
-      "Team": "UMass Lowell",
-      "Cl": "Sr.",
-      "Ind. Games": "19",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tyler Hotson",
-      "Team": "Bowling Green",
-      "Cl": "Jr.",
-      "Ind. Games": "19",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Giacomo Martino",
-      "Team": "Northeastern",
-      "Cl": "Fr.",
-      "Ind. Games": "19",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Declan McDonnell",
-      "Team": "Niagara",
-      "Cl": "Jr.",
-      "Ind. Games": "19",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Felix Caron",
-      "Team": "Ohio St.",
-      "Cl": "So.",
-      "Ind. Games": "20",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Giovanni Morneau",
-      "Team": "Lindenwood",
-      "Cl": "So.",
-      "Ind. Games": "20",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Riley Thompson",
-      "Team": "Ohio St.",
-      "Cl": "So.",
-      "Ind. Games": "20",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Teydon Trembecky",
-      "Team": "Michigan Tech",
-      "Cl": "Fr.",
-      "Ind. Games": "20",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tyler Cristall",
-      "Team": "St. Lawrence",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Ben Ivey",
-      "Team": "Army West Point",
-      "Cl": "So.",
-      "Ind. Games": "21",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tate Taylor",
-      "Team": "Clarkson",
-      "Cl": "So.",
-      "Ind. Games": "21",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "William Ahlrik",
-      "Team": "Lake Superior St.",
-      "Cl": "So.",
-      "Ind. Games": "22",
-      "PPG": "4"
-    },
-    {
-      "Rank": "-",
-      "Name": "Leonid Bulgakov",
-      "Team": "Augustana (SD)",
-      "Cl": "Fr.",
-      "Ind. Games": "22",
-      "PPG": "4"
     },
     {
       "Rank": "-",
       "Name": "Kasper Magnussen",
       "Team": "Bemidji St.",
       "Cl": "Jr.",
-      "Ind. Games": "22",
-      "PPG": "4"
+      "Ind. Games": "36",
+      "PPG": "6"
+    },
+    {
+      "Rank": "-",
+      "Name": "Nathan Pilling",
+      "Team": "St. Thomas (MN)",
+      "Cl": "Fr.",
+      "Ind. Games": "36",
+      "PPG": "6"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jake Black",
+      "Team": "Bentley",
+      "Cl": "Sr.",
+      "Ind. Games": "37",
+      "PPG": "6"
+    },
+    {
+      "Rank": "-",
+      "Name": "Declan McDonnell",
+      "Team": "Niagara",
+      "Cl": "Jr.",
+      "Ind. Games": "37",
+      "PPG": "6"
+    },
+    {
+      "Rank": "-",
+      "Name": "Reid Pabich",
+      "Team": "Sacred Heart",
+      "Cl": "Sr.",
+      "Ind. Games": "37",
+      "PPG": "6"
     }
   ]
 }

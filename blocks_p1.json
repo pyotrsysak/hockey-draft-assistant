@@ -1,409 +1,409 @@
 {
   "sport": "Men's Ice Hockey",
   "title": "Blocks",
-  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "updated": "Saturday, March 14, 2026 6:03 am - Through games Friday, March 13, 2026",
   "page": 1,
-  "pages": 20,
+  "pages": 5,
   "data": [
     {
       "Rank": "1",
-      "Name": "Andrew Brown",
-      "Team": "St. Lawrence",
+      "Name": "John Babcock",
+      "Team": "Robert Morris",
       "Cl": "Fr.",
-      "Ind. Games": "21",
-      "Blocks": "52"
+      "Ind. Games": "38",
+      "Blocks": "119"
     },
     {
       "Rank": "2",
-      "Name": "Mason Wheeler",
-      "Team": "Minnesota St.",
-      "Cl": "Sr.",
-      "Ind. Games": "23",
-      "Blocks": "51"
+      "Name": "Dominic Elliott",
+      "Team": "Robert Morris",
+      "Cl": "So.",
+      "Ind. Games": "38",
+      "Blocks": "84"
     },
     {
-      "Rank": "-",
-      "Name": "Tynan Ewart",
-      "Team": "Northern Mich.",
-      "Cl": "Jr.",
-      "Ind. Games": "24",
-      "Blocks": "51"
+      "Rank": "3",
+      "Name": "John Whipple",
+      "Team": "Minnesota",
+      "Cl": "So.",
+      "Ind. Games": "36",
+      "Blocks": "81"
     },
     {
       "Rank": "4",
-      "Name": "Sam Groebner",
-      "Team": "Army West Point",
-      "Cl": "So.",
-      "Ind. Games": "23",
-      "Blocks": "48"
+      "Name": "Ryan Philbrick",
+      "Team": "New Hampshire",
+      "Cl": "Fr.",
+      "Ind. Games": "35",
+      "Blocks": "77"
     },
     {
       "Rank": "5",
-      "Name": "Jack Pascucci",
-      "Team": "Canisius",
-      "Cl": "Sr.",
-      "Ind. Games": "20",
-      "Blocks": "47"
+      "Name": "Brasen Boser",
+      "Team": "Arizona St.",
+      "Cl": "So.",
+      "Ind. Games": "30",
+      "Blocks": "76"
     },
     {
       "Rank": "-",
       "Name": "Cal Thomas",
       "Team": "Minnesota",
       "Cl": "Sr.",
-      "Ind. Games": "16",
-      "Blocks": "47"
-    },
-    {
-      "Rank": "7",
-      "Name": "John Babcock",
-      "Team": "Robert Morris",
-      "Cl": "Fr.",
-      "Ind. Games": "20",
-      "Blocks": "46"
+      "Ind. Games": "31",
+      "Blocks": "76"
     },
     {
       "Rank": "-",
-      "Name": "Aiden VanRooyan",
-      "Team": "Sacred Heart",
-      "Cl": "So.",
-      "Ind. Games": "19",
-      "Blocks": "46"
+      "Name": "Andrew Brown",
+      "Team": "St. Lawrence",
+      "Cl": "Fr.",
+      "Ind. Games": "34",
+      "Blocks": "76"
+    },
+    {
+      "Rank": "-",
+      "Name": "Andrew Brown",
+      "Team": "St. Lawrence",
+      "Cl": "Fr.",
+      "Ind. Games": "34",
+      "Blocks": "76"
+    },
+    {
+      "Rank": "-",
+      "Name": "Andrew Brown",
+      "Team": "St. Lawrence",
+      "Cl": "Fr.",
+      "Ind. Games": "34",
+      "Blocks": "76"
+    },
+    {
+      "Rank": "-",
+      "Name": "Andrew Brown",
+      "Team": "St. Lawrence",
+      "Cl": "Fr.",
+      "Ind. Games": "34",
+      "Blocks": "76"
+    },
+    {
+      "Rank": "-",
+      "Name": "Andrew Brown",
+      "Team": "St. Lawrence",
+      "Cl": "Fr.",
+      "Ind. Games": "34",
+      "Blocks": "76"
+    },
+    {
+      "Rank": "-",
+      "Name": "Andrew Brown",
+      "Team": "St. Lawrence",
+      "Cl": "Fr.",
+      "Ind. Games": "34",
+      "Blocks": "76"
+    },
+    {
+      "Rank": "-",
+      "Name": "Andrew Brown",
+      "Team": "St. Lawrence",
+      "Cl": "Fr.",
+      "Ind. Games": "34",
+      "Blocks": "76"
+    },
+    {
+      "Rank": "-",
+      "Name": "Andrew Brown",
+      "Team": "St. Lawrence",
+      "Cl": "Fr.",
+      "Ind. Games": "34",
+      "Blocks": "76"
+    },
+    {
+      "Rank": "-",
+      "Name": "Andrew Brown",
+      "Team": "St. Lawrence",
+      "Cl": "Fr.",
+      "Ind. Games": "34",
+      "Blocks": "76"
+    },
+    {
+      "Rank": "-",
+      "Name": "Andrew Brown",
+      "Team": "St. Lawrence",
+      "Cl": "Fr.",
+      "Ind. Games": "34",
+      "Blocks": "76"
+    },
+    {
+      "Rank": "-",
+      "Name": "Andrew Brown",
+      "Team": "St. Lawrence",
+      "Cl": "Fr.",
+      "Ind. Games": "34",
+      "Blocks": "76"
+    },
+    {
+      "Rank": "-",
+      "Name": "Andrew Brown",
+      "Team": "St. Lawrence",
+      "Cl": "Fr.",
+      "Ind. Games": "34",
+      "Blocks": "76"
+    },
+    {
+      "Rank": "-",
+      "Name": "Andrew Brown",
+      "Team": "St. Lawrence",
+      "Cl": "Fr.",
+      "Ind. Games": "34",
+      "Blocks": "76"
+    },
+    {
+      "Rank": "-",
+      "Name": "Andrew Brown",
+      "Team": "St. Lawrence",
+      "Cl": "Fr.",
+      "Ind. Games": "34",
+      "Blocks": "76"
+    },
+    {
+      "Rank": "-",
+      "Name": "Andrew Brown",
+      "Team": "St. Lawrence",
+      "Cl": "Fr.",
+      "Ind. Games": "34",
+      "Blocks": "76"
+    },
+    {
+      "Rank": "8",
+      "Name": "Mason Wheeler",
+      "Team": "Minnesota St.",
+      "Cl": "Sr.",
+      "Ind. Games": "37",
+      "Blocks": "74"
     },
     {
       "Rank": "9",
-      "Name": "Frank Djurasevic",
-      "Team": "Maine",
+      "Name": "Vinny Borgesi",
+      "Team": "Northeastern",
+      "Cl": "Sr.",
+      "Ind. Games": "35",
+      "Blocks": "72"
+    },
+    {
+      "Rank": "-",
+      "Name": "Tynan Ewart",
+      "Team": "Northern Mich.",
       "Cl": "Jr.",
-      "Ind. Games": "22",
-      "Blocks": "44"
+      "Ind. Games": "34",
+      "Blocks": "72"
     },
     {
-      "Rank": "-",
+      "Rank": "11",
       "Name": "Tom Messineo",
       "Team": "UConn",
       "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
+      "Ind. Games": "34",
+      "Blocks": "71"
     },
     {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Tom Messineo",
-      "Team": "UConn",
-      "Cl": "Sr.",
-      "Ind. Games": "21",
-      "Blocks": "44"
-    },
-    {
-      "Rank": "-",
-      "Name": "Nick Williams",
-      "Team": "St. Thomas (MN)",
+      "Rank": "12",
+      "Name": "Evan Bushy",
+      "Team": "Lake Superior St.",
       "Cl": "Jr.",
-      "Ind. Games": "22",
-      "Blocks": "44"
+      "Ind. Games": "36",
+      "Blocks": "70"
+    },
+    {
+      "Rank": "13",
+      "Name": "Sam Groebner",
+      "Team": "Army West Point",
+      "Cl": "So.",
+      "Ind. Games": "35",
+      "Blocks": "69"
+    },
+    {
+      "Rank": "14",
+      "Name": "John Driscoll",
+      "Team": "Sacred Heart",
+      "Cl": "Jr.",
+      "Ind. Games": "37",
+      "Blocks": "68"
+    },
+    {
+      "Rank": "15",
+      "Name": "Eric Pohlkamp",
+      "Team": "Denver",
+      "Cl": "Jr.",
+      "Ind. Games": "37",
+      "Blocks": "67"
+    },
+    {
+      "Rank": "16",
+      "Name": "Mitch Wolfe",
+      "Team": "Bemidji St.",
+      "Cl": "Sr.",
+      "Ind. Games": "36",
+      "Blocks": "65"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jack Anderson",
+      "Team": "Michigan Tech",
+      "Cl": "Sr.",
+      "Ind. Games": "38",
+      "Blocks": "65"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jack Anderson",
+      "Team": "Michigan Tech",
+      "Cl": "Sr.",
+      "Ind. Games": "38",
+      "Blocks": "65"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jack Anderson",
+      "Team": "Michigan Tech",
+      "Cl": "Sr.",
+      "Ind. Games": "38",
+      "Blocks": "65"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jack Anderson",
+      "Team": "Michigan Tech",
+      "Cl": "Sr.",
+      "Ind. Games": "38",
+      "Blocks": "65"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jack Anderson",
+      "Team": "Michigan Tech",
+      "Cl": "Sr.",
+      "Ind. Games": "38",
+      "Blocks": "65"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jack Anderson",
+      "Team": "Michigan Tech",
+      "Cl": "Sr.",
+      "Ind. Games": "38",
+      "Blocks": "65"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jack Anderson",
+      "Team": "Michigan Tech",
+      "Cl": "Sr.",
+      "Ind. Games": "38",
+      "Blocks": "65"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jack Anderson",
+      "Team": "Michigan Tech",
+      "Cl": "Sr.",
+      "Ind. Games": "38",
+      "Blocks": "65"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jack Anderson",
+      "Team": "Michigan Tech",
+      "Cl": "Sr.",
+      "Ind. Games": "38",
+      "Blocks": "65"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jack Anderson",
+      "Team": "Michigan Tech",
+      "Cl": "Sr.",
+      "Ind. Games": "38",
+      "Blocks": "65"
+    },
+    {
+      "Rank": "-",
+      "Name": "Joe Palodichuk",
+      "Team": "Wisconsin",
+      "Cl": "Jr.",
+      "Ind. Games": "32",
+      "Blocks": "65"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jack Anderson",
+      "Team": "Michigan Tech",
+      "Cl": "Sr.",
+      "Ind. Games": "38",
+      "Blocks": "65"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jack Anderson",
+      "Team": "Michigan Tech",
+      "Cl": "Sr.",
+      "Ind. Games": "38",
+      "Blocks": "65"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jack Anderson",
+      "Team": "Michigan Tech",
+      "Cl": "Sr.",
+      "Ind. Games": "38",
+      "Blocks": "65"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jack Anderson",
+      "Team": "Michigan Tech",
+      "Cl": "Sr.",
+      "Ind. Games": "38",
+      "Blocks": "65"
+    },
+    {
+      "Rank": "-",
+      "Name": "Jack Anderson",
+      "Team": "Michigan Tech",
+      "Cl": "Sr.",
+      "Ind. Games": "38",
+      "Blocks": "65"
+    },
+    {
+      "Rank": "19",
+      "Name": "Jack Pascucci",
+      "Team": "Canisius",
+      "Cl": "Sr.",
+      "Ind. Games": "35",
+      "Blocks": "64"
+    },
+    {
+      "Rank": "-",
+      "Name": "Luke Mittelstadt",
+      "Team": "Minnesota",
+      "Cl": "Sr.",
+      "Ind. Games": "36",
+      "Blocks": "64"
+    },
+    {
+      "Rank": "-",
+      "Name": "Luke Mittelstadt",
+      "Team": "Minnesota",
+      "Cl": "Sr.",
+      "Ind. Games": "36",
+      "Blocks": "64"
+    },
+    {
+      "Rank": "-",
+      "Name": "Luke Mittelstadt",
+      "Team": "Minnesota",
+      "Cl": "Sr.",
+      "Ind. Games": "36",
+      "Blocks": "64"
     }
   ]
 }

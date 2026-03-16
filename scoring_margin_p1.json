@@ -1,409 +1,409 @@
 {
   "sport": "Men's Ice Hockey",
   "title": "Scoring Margin",
-  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "updated": "Saturday, March 14, 2026 6:03 am - Through games Friday, March 13, 2026",
   "page": 1,
   "pages": 2,
   "data": [
     {
       "Rank": "1",
       "Team": "Michigan",
-      "GM": "22",
-      "Goals": "108",
-      "Opp. Goals": "47",
-      "Margin": "2.77"
+      "GM": "35",
+      "Goals": "157",
+      "Opp. Goals": "83",
+      "Margin": "2.11"
     },
     {
       "Rank": "2",
-      "Team": "Dartmouth",
-      "GM": "17",
-      "Goals": "69",
-      "Opp. Goals": "36",
-      "Margin": "1.94"
+      "Team": "Quinnipiac",
+      "GM": "37",
+      "Goals": "154",
+      "Opp. Goals": "84",
+      "Margin": "1.89"
     },
     {
       "Rank": "3",
-      "Team": "Cornell",
-      "GM": "15",
-      "Goals": "55",
-      "Opp. Goals": "28",
-      "Margin": "1.80"
+      "Team": "Michigan St.",
+      "GM": "34",
+      "Goals": "129",
+      "Opp. Goals": "71",
+      "Margin": "1.71"
     },
     {
       "Rank": "4",
-      "Team": "Michigan St.",
-      "GM": "20",
-      "Goals": "70",
-      "Opp. Goals": "35",
-      "Margin": "1.75"
+      "Team": "North Dakota",
+      "GM": "36",
+      "Goals": "141",
+      "Opp. Goals": "83",
+      "Margin": "1.61"
     },
     {
-      "Rank": "-",
-      "Team": "Wisconsin",
-      "GM": "20",
-      "Goals": "83",
-      "Opp. Goals": "48",
-      "Margin": "1.75"
+      "Rank": "5",
+      "Team": "Dartmouth",
+      "GM": "31",
+      "Goals": "114",
+      "Opp. Goals": "68",
+      "Margin": "1.48"
     },
     {
       "Rank": "6",
-      "Team": "Quinnipiac",
-      "GM": "22",
-      "Goals": "89",
-      "Opp. Goals": "52",
-      "Margin": "1.68"
+      "Team": "Denver",
+      "GM": "37",
+      "Goals": "131",
+      "Opp. Goals": "80",
+      "Margin": "1.38"
     },
     {
       "Rank": "7",
-      "Team": "North Dakota",
-      "GM": "22",
-      "Goals": "83",
-      "Opp. Goals": "47",
-      "Margin": "1.64"
+      "Team": "Western Mich.",
+      "GM": "36",
+      "Goals": "134",
+      "Opp. Goals": "86",
+      "Margin": "1.33"
     },
     {
       "Rank": "8",
-      "Team": "Minn. Duluth",
-      "GM": "22",
-      "Goals": "80",
-      "Opp. Goals": "48",
-      "Margin": "1.45"
+      "Team": "Cornell",
+      "GM": "30",
+      "Goals": "98",
+      "Opp. Goals": "59",
+      "Margin": "1.30"
     },
     {
       "Rank": "9",
       "Team": "Union (NY)",
-      "GM": "21",
-      "Goals": "78",
-      "Opp. Goals": "48",
-      "Margin": "1.43"
+      "GM": "36",
+      "Goals": "138",
+      "Opp. Goals": "93",
+      "Margin": "1.25"
     },
     {
       "Rank": "10",
-      "Team": "Western Mich.",
-      "GM": "22",
-      "Goals": "85",
-      "Opp. Goals": "54",
-      "Margin": "1.41"
+      "Team": "Providence",
+      "GM": "34",
+      "Goals": "116",
+      "Opp. Goals": "74",
+      "Margin": "1.24"
     },
     {
       "Rank": "11",
-      "Team": "Denver",
-      "GM": "23",
-      "Goals": "83",
-      "Opp. Goals": "55",
-      "Margin": "1.22"
+      "Team": "Augustana (SD)",
+      "GM": "36",
+      "Goals": "108",
+      "Opp. Goals": "72",
+      "Margin": "1.00"
     },
     {
       "Rank": "12",
-      "Team": "Princeton",
-      "GM": "16",
-      "Goals": "60",
-      "Opp. Goals": "43",
-      "Margin": "1.06"
+      "Team": "Minn. Duluth",
+      "GM": "36",
+      "Goals": "116",
+      "Opp. Goals": "89",
+      "Margin": ".75"
     },
     {
       "Rank": "13",
       "Team": "UConn",
-      "GM": "21",
-      "Goals": "71",
-      "Opp. Goals": "49",
-      "Margin": "1.05"
+      "GM": "34",
+      "Goals": "105",
+      "Opp. Goals": "80",
+      "Margin": ".74"
     },
     {
       "Rank": "14",
-      "Team": "Boston College",
-      "GM": "18",
-      "Goals": "60",
-      "Opp. Goals": "45",
-      "Margin": ".83"
+      "Team": "Bentley",
+      "GM": "37",
+      "Goals": "114",
+      "Opp. Goals": "87",
+      "Margin": ".73"
     },
     {
       "Rank": "15",
-      "Team": "Augustana (SD)",
-      "GM": "23",
-      "Goals": "66",
-      "Opp. Goals": "47",
-      "Margin": ".83"
+      "Team": "Boston College",
+      "GM": "35",
+      "Goals": "113",
+      "Opp. Goals": "88",
+      "Margin": ".71"
     },
     {
       "Rank": "16",
-      "Team": "Providence",
-      "GM": "20",
-      "Goals": "63",
-      "Opp. Goals": "47",
-      "Margin": ".80"
+      "Team": "Penn St.",
+      "GM": "35",
+      "Goals": "133",
+      "Opp. Goals": "109",
+      "Margin": ".69"
     },
     {
       "Rank": "17",
-      "Team": "Maine",
-      "GM": "23",
-      "Goals": "81",
-      "Opp. Goals": "63",
-      "Margin": ".78"
+      "Team": "St. Thomas (MN)",
+      "GM": "36",
+      "Goals": "128",
+      "Opp. Goals": "104",
+      "Margin": ".67"
     },
     {
       "Rank": "18",
-      "Team": "Bentley",
-      "GM": "20",
-      "Goals": "61",
-      "Opp. Goals": "47",
-      "Margin": ".70"
+      "Team": "Michigan Tech",
+      "GM": "38",
+      "Goals": "124",
+      "Opp. Goals": "99",
+      "Margin": ".66"
     },
     {
-      "Rank": "-",
-      "Team": "Bowling Green",
-      "GM": "20",
-      "Goals": "68",
-      "Opp. Goals": "54",
-      "Margin": ".70"
+      "Rank": "19",
+      "Team": "Minnesota St.",
+      "GM": "37",
+      "Goals": "99",
+      "Opp. Goals": "75",
+      "Margin": ".65"
     },
     {
-      "Rank": "-",
-      "Team": "Penn St.",
-      "GM": "20",
-      "Goals": "66",
-      "Opp. Goals": "52",
-      "Margin": ".70"
+      "Rank": "20",
+      "Team": "Wisconsin",
+      "GM": "35",
+      "Goals": "130",
+      "Opp. Goals": "108",
+      "Margin": ".63"
     },
     {
       "Rank": "21",
-      "Team": "St. Thomas (MN)",
-      "GM": "22",
-      "Goals": "82",
-      "Opp. Goals": "69",
-      "Margin": ".59"
+      "Team": "Maine",
+      "GM": "35",
+      "Goals": "116",
+      "Opp. Goals": "96",
+      "Margin": ".57"
     },
     {
       "Rank": "22",
-      "Team": "Michigan Tech",
-      "GM": "24",
-      "Goals": "76",
-      "Opp. Goals": "64",
-      "Margin": ".50"
+      "Team": "Sacred Heart",
+      "GM": "37",
+      "Goals": "109",
+      "Opp. Goals": "88",
+      "Margin": ".57"
     },
     {
       "Rank": "23",
-      "Team": "Minnesota St.",
-      "GM": "23",
-      "Goals": "63",
-      "Opp. Goals": "52",
-      "Margin": ".48"
+      "Team": "Bowling Green",
+      "GM": "36",
+      "Goals": "107",
+      "Opp. Goals": "88",
+      "Margin": ".53"
     },
     {
       "Rank": "24",
-      "Team": "Sacred Heart",
-      "GM": "20",
-      "Goals": "58",
-      "Opp. Goals": "49",
-      "Margin": ".45"
+      "Team": "Massachusetts",
+      "GM": "34",
+      "Goals": "97",
+      "Opp. Goals": "80",
+      "Margin": ".50"
     },
     {
       "Rank": "25",
-      "Team": "RIT",
-      "GM": "22",
-      "Goals": "59",
-      "Opp. Goals": "51",
-      "Margin": ".36"
-    },
-    {
-      "Rank": "26",
-      "Team": "Northeastern",
-      "GM": "19",
-      "Goals": "53",
-      "Opp. Goals": "47",
+      "Team": "Princeton",
+      "GM": "31",
+      "Goals": "94",
+      "Opp. Goals": "84",
       "Margin": ".32"
     },
     {
-      "Rank": "27",
-      "Team": "Holy Cross",
-      "GM": "20",
-      "Goals": "68",
-      "Opp. Goals": "62",
-      "Margin": ".30"
+      "Rank": "26",
+      "Team": "Merrimack",
+      "GM": "35",
+      "Goals": "114",
+      "Opp. Goals": "104",
+      "Margin": ".29"
+    },
+    {
+      "Rank": "-",
+      "Team": "Northeastern",
+      "GM": "35",
+      "Goals": "97",
+      "Opp. Goals": "87",
+      "Margin": ".29"
     },
     {
       "Rank": "28",
-      "Team": "Bemidji St.",
-      "GM": "22",
-      "Goals": "70",
-      "Opp. Goals": "64",
-      "Margin": ".27"
+      "Team": "Clarkson",
+      "GM": "36",
+      "Goals": "107",
+      "Opp. Goals": "104",
+      "Margin": ".08"
     },
     {
       "Rank": "29",
-      "Team": "St. Cloud St.",
-      "GM": "22",
-      "Goals": "70",
-      "Opp. Goals": "65",
-      "Margin": ".23"
+      "Team": "Canisius",
+      "GM": "35",
+      "Goals": "107",
+      "Opp. Goals": "105",
+      "Margin": ".06"
     },
     {
       "Rank": "30",
-      "Team": "Merrimack",
-      "GM": "20",
-      "Goals": "60",
-      "Opp. Goals": "58",
-      "Margin": ".10"
+      "Team": "Holy Cross",
+      "GM": "37",
+      "Goals": "113",
+      "Opp. Goals": "112",
+      "Margin": ".03"
     },
     {
       "Rank": "31",
-      "Team": "Miami (OH)",
-      "GM": "22",
-      "Goals": "71",
-      "Opp. Goals": "69",
-      "Margin": ".09"
+      "Team": "St. Cloud St.",
+      "GM": "36",
+      "Goals": "112",
+      "Opp. Goals": "112",
+      "Margin": ".00"
     },
     {
       "Rank": "32",
-      "Team": "Arizona St.",
-      "GM": "24",
-      "Goals": "73",
-      "Opp. Goals": "74",
-      "Margin": "-0.04"
+      "Team": "Harvard",
+      "GM": "32",
+      "Goals": "90",
+      "Opp. Goals": "91",
+      "Margin": "-0.03"
     },
     {
       "Rank": "33",
-      "Team": "Army West Point",
-      "GM": "23",
-      "Goals": "61",
-      "Opp. Goals": "62",
-      "Margin": "-0.04"
-    },
-    {
-      "Rank": "34",
-      "Team": "Clarkson",
-      "GM": "22",
-      "Goals": "64",
-      "Opp. Goals": "65",
-      "Margin": "-0.05"
+      "Team": "Colorado Col.",
+      "GM": "36",
+      "Goals": "95",
+      "Opp. Goals": "98",
+      "Margin": "-0.08"
     },
     {
       "Rank": "-",
-      "Team": "Colorado Col.",
-      "GM": "22",
-      "Goals": "60",
-      "Opp. Goals": "61",
-      "Margin": "-0.05"
+      "Team": "RIT",
+      "GM": "36",
+      "Goals": "93",
+      "Opp. Goals": "96",
+      "Margin": "-0.08"
+    },
+    {
+      "Rank": "35",
+      "Team": "Boston U.",
+      "GM": "35",
+      "Goals": "102",
+      "Opp. Goals": "105",
+      "Margin": "-0.09"
     },
     {
       "Rank": "36",
-      "Team": "Boston U.",
-      "GM": "21",
-      "Goals": "64",
-      "Opp. Goals": "65",
-      "Margin": "-0.05"
+      "Team": "Alas. Fairbanks",
+      "GM": "33",
+      "Goals": "96",
+      "Opp. Goals": "99",
+      "Margin": "-0.09"
     },
     {
       "Rank": "37",
-      "Team": "LIU",
-      "GM": "21",
-      "Goals": "68",
-      "Opp. Goals": "72",
-      "Margin": "-0.19"
+      "Team": "Air Force",
+      "GM": "37",
+      "Goals": "108",
+      "Opp. Goals": "112",
+      "Margin": "-0.11"
     },
     {
       "Rank": "38",
-      "Team": "Harvard",
-      "GM": "15",
-      "Goals": "47",
-      "Opp. Goals": "51",
-      "Margin": "-0.27"
+      "Team": "Miami (OH)",
+      "GM": "36",
+      "Goals": "104",
+      "Opp. Goals": "108",
+      "Margin": "-0.11"
     },
     {
       "Rank": "39",
-      "Team": "Massachusetts",
-      "GM": "20",
-      "Goals": "52",
-      "Opp. Goals": "58",
-      "Margin": "-0.30"
+      "Team": "Bemidji St.",
+      "GM": "36",
+      "Goals": "98",
+      "Opp. Goals": "103",
+      "Margin": "-0.14"
     },
     {
       "Rank": "40",
-      "Team": "Air Force",
-      "GM": "22",
-      "Goals": "68",
-      "Opp. Goals": "76",
-      "Margin": "-0.36"
+      "Team": "Army West Point",
+      "GM": "35",
+      "Goals": "91",
+      "Opp. Goals": "96",
+      "Margin": "-0.14"
     },
     {
       "Rank": "41",
-      "Team": "New Hampshire",
-      "GM": "19",
-      "Goals": "42",
-      "Opp. Goals": "49",
-      "Margin": "-0.37"
+      "Team": "LIU",
+      "GM": "33",
+      "Goals": "105",
+      "Opp. Goals": "112",
+      "Margin": "-0.21"
     },
     {
       "Rank": "42",
-      "Team": "Lake Superior St.",
-      "GM": "22",
-      "Goals": "57",
-      "Opp. Goals": "66",
-      "Margin": "-0.41"
+      "Team": "Lindenwood",
+      "GM": "30",
+      "Goals": "105",
+      "Opp. Goals": "114",
+      "Margin": "-0.30"
     },
     {
       "Rank": "43",
-      "Team": "UMass Lowell",
-      "GM": "21",
-      "Goals": "52",
-      "Opp. Goals": "61",
-      "Margin": "-0.43"
+      "Team": "Ohio St.",
+      "GM": "35",
+      "Goals": "113",
+      "Opp. Goals": "125",
+      "Margin": "-0.34"
     },
     {
       "Rank": "44",
-      "Team": "Canisius",
-      "GM": "20",
-      "Goals": "53",
-      "Opp. Goals": "63",
-      "Margin": "-0.50"
+      "Team": "Robert Morris",
+      "GM": "38",
+      "Goals": "98",
+      "Opp. Goals": "121",
+      "Margin": "-0.61"
     },
     {
-      "Rank": "-",
-      "Team": "Ohio St.",
-      "GM": "20",
-      "Goals": "59",
-      "Opp. Goals": "69",
-      "Margin": "-0.50"
+      "Rank": "45",
+      "Team": "Colgate",
+      "GM": "36",
+      "Goals": "98",
+      "Opp. Goals": "121",
+      "Margin": "-0.64"
     },
     {
       "Rank": "46",
-      "Team": "Minnesota",
-      "GM": "21",
-      "Goals": "60",
-      "Opp. Goals": "71",
-      "Margin": "-0.52"
+      "Team": "UMass Lowell",
+      "GM": "35",
+      "Goals": "91",
+      "Opp. Goals": "114",
+      "Margin": "-0.66"
     },
     {
       "Rank": "47",
-      "Team": "Colgate",
-      "GM": "20",
-      "Goals": "53",
-      "Opp. Goals": "66",
-      "Margin": "-0.65"
-    },
-    {
-      "Rank": "48",
-      "Team": "Omaha",
-      "GM": "22",
-      "Goals": "62",
-      "Opp. Goals": "77",
+      "Team": "Niagara",
+      "GM": "37",
+      "Goals": "93",
+      "Opp. Goals": "118",
       "Margin": "-0.68"
     },
     {
+      "Rank": "48",
+      "Team": "Arizona St.",
+      "GM": "36",
+      "Goals": "106",
+      "Opp. Goals": "132",
+      "Margin": "-0.72"
+    },
+    {
       "Rank": "49",
-      "Team": "Niagara",
-      "GM": "19",
-      "Goals": "50",
-      "Opp. Goals": "64",
-      "Margin": "-0.74"
+      "Team": "Minnesota",
+      "GM": "36",
+      "Goals": "97",
+      "Opp. Goals": "125",
+      "Margin": "-0.78"
     },
     {
       "Rank": "50",
-      "Team": "Lindenwood",
-      "GM": "20",
-      "Goals": "65",
-      "Opp. Goals": "81",
-      "Margin": "-0.80"
+      "Team": "Lake Superior St.",
+      "GM": "36",
+      "Goals": "92",
+      "Opp. Goals": "121",
+      "Margin": "-0.81"
     }
   ]
 }

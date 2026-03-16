@@ -1,409 +1,409 @@
 {
   "sport": "Men's Ice Hockey",
   "title": "Winning Percentage",
-  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "updated": "Saturday, March 14, 2026 6:03 am - Through games Friday, March 13, 2026",
   "page": 1,
   "pages": 2,
   "data": [
     {
       "Rank": "1",
       "Team": "Michigan",
-      "Goalie Won": "18",
-      "Goalie Loss": "4",
-      "Goalie Tied": "0",
-      "Pct.": ".818"
+      "Goalie Won": "27",
+      "Goalie Loss": "7",
+      "Goalie Tied": "1",
+      "Pct.": ".786"
     },
     {
       "Rank": "2",
-      "Team": "Wisconsin",
-      "Goalie Won": "15",
-      "Goalie Loss": "3",
+      "Team": "Michigan St.",
+      "Goalie Won": "25",
+      "Goalie Loss": "7",
       "Goalie Tied": "2",
-      "Pct.": ".800"
+      "Pct.": ".765"
     },
     {
       "Rank": "3",
       "Team": "North Dakota",
-      "Goalie Won": "17",
-      "Goalie Loss": "5",
-      "Goalie Tied": "0",
-      "Pct.": ".773"
+      "Goalie Won": "27",
+      "Goalie Loss": "8",
+      "Goalie Tied": "1",
+      "Pct.": ".764"
     },
     {
-      "Rank": "-",
+      "Rank": "4",
       "Team": "Quinnipiac",
-      "Goalie Won": "16",
-      "Goalie Loss": "4",
-      "Goalie Tied": "2",
-      "Pct.": ".773"
+      "Goalie Won": "26",
+      "Goalie Loss": "8",
+      "Goalie Tied": "3",
+      "Pct.": ".743"
     },
     {
       "Rank": "5",
-      "Team": "Dartmouth",
-      "Goalie Won": "13",
-      "Goalie Loss": "4",
-      "Goalie Tied": "0",
-      "Pct.": ".765"
+      "Team": "Western Mich.",
+      "Goalie Won": "26",
+      "Goalie Loss": "9",
+      "Goalie Tied": "1",
+      "Pct.": ".736"
     },
     {
       "Rank": "6",
-      "Team": "Michigan St.",
-      "Goalie Won": "15",
-      "Goalie Loss": "5",
-      "Goalie Tied": "0",
-      "Pct.": ".750"
+      "Team": "Dartmouth",
+      "Goalie Won": "20",
+      "Goalie Loss": "7",
+      "Goalie Tied": "4",
+      "Pct.": ".710"
     },
     {
       "Rank": "7",
-      "Team": "Cornell",
-      "Goalie Won": "11",
-      "Goalie Loss": "4",
-      "Goalie Tied": "0",
-      "Pct.": ".733"
+      "Team": "Providence",
+      "Goalie Won": "23",
+      "Goalie Loss": "9",
+      "Goalie Tied": "2",
+      "Pct.": ".706"
     },
     {
       "Rank": "8",
-      "Team": "Minn. Duluth",
-      "Goalie Won": "16",
-      "Goalie Loss": "6",
-      "Goalie Tied": "0",
-      "Pct.": ".727"
+      "Team": "Cornell",
+      "Goalie Won": "20",
+      "Goalie Loss": "9",
+      "Goalie Tied": "1",
+      "Pct.": ".683"
     },
     {
-      "Rank": "-",
-      "Team": "Western Mich.",
-      "Goalie Won": "16",
-      "Goalie Loss": "6",
-      "Goalie Tied": "0",
-      "Pct.": ".727"
-    },
-    {
-      "Rank": "10",
-      "Team": "Penn St.",
-      "Goalie Won": "14",
-      "Goalie Loss": "6",
-      "Goalie Tied": "0",
-      "Pct.": ".700"
-    },
-    {
-      "Rank": "11",
-      "Team": "Princeton",
-      "Goalie Won": "11",
-      "Goalie Loss": "5",
-      "Goalie Tied": "0",
-      "Pct.": ".688"
-    },
-    {
-      "Rank": "12",
+      "Rank": "9",
       "Team": "Augustana (SD)",
-      "Goalie Won": "14",
-      "Goalie Loss": "6",
-      "Goalie Tied": "3",
-      "Pct.": ".674"
-    },
-    {
-      "Rank": "13",
-      "Team": "Union (NY)",
-      "Goalie Won": "13",
-      "Goalie Loss": "6",
-      "Goalie Tied": "2",
+      "Goalie Won": "22",
+      "Goalie Loss": "10",
+      "Goalie Tied": "4",
       "Pct.": ".667"
     },
     {
-      "Rank": "14",
+      "Rank": "10",
+      "Team": "Denver",
+      "Goalie Won": "23",
+      "Goalie Loss": "11",
+      "Goalie Tied": "3",
+      "Pct.": ".662"
+    },
+    {
+      "Rank": "11",
+      "Team": "Union (NY)",
+      "Goalie Won": "22",
+      "Goalie Loss": "11",
+      "Goalie Tied": "3",
+      "Pct.": ".653"
+    },
+    {
+      "Rank": "12",
+      "Team": "Michigan Tech",
+      "Goalie Won": "23",
+      "Goalie Loss": "12",
+      "Goalie Tied": "3",
+      "Pct.": ".645"
+    },
+    {
+      "Rank": "13",
       "Team": "Bentley",
-      "Goalie Won": "12",
-      "Goalie Loss": "6",
-      "Goalie Tied": "2",
-      "Pct.": ".650"
+      "Goalie Won": "21",
+      "Goalie Loss": "11",
+      "Goalie Tied": "5",
+      "Pct.": ".635"
     },
     {
       "Rank": "-",
-      "Team": "Bowling Green",
-      "Goalie Won": "11",
-      "Goalie Loss": "5",
-      "Goalie Tied": "4",
-      "Pct.": ".650"
-    },
-    {
-      "Rank": "16",
-      "Team": "UConn",
-      "Goalie Won": "12",
-      "Goalie Loss": "6",
-      "Goalie Tied": "3",
-      "Pct.": ".643"
-    },
-    {
-      "Rank": "17",
-      "Team": "Boston College",
-      "Goalie Won": "11",
-      "Goalie Loss": "6",
-      "Goalie Tied": "1",
-      "Pct.": ".639"
-    },
-    {
-      "Rank": "18",
       "Team": "Minnesota St.",
-      "Goalie Won": "12",
-      "Goalie Loss": "6",
-      "Goalie Tied": "5",
-      "Pct.": ".630"
-    },
-    {
-      "Rank": "19",
-      "Team": "Michigan Tech",
-      "Goalie Won": "14",
-      "Goalie Loss": "8",
-      "Goalie Tied": "2",
-      "Pct.": ".625"
-    },
-    {
-      "Rank": "20",
-      "Team": "St. Thomas (MN)",
-      "Goalie Won": "12",
-      "Goalie Loss": "7",
-      "Goalie Tied": "3",
-      "Pct.": ".614"
-    },
-    {
-      "Rank": "21",
-      "Team": "Providence",
-      "Goalie Won": "11",
-      "Goalie Loss": "7",
-      "Goalie Tied": "2",
-      "Pct.": ".600"
+      "Goalie Won": "20",
+      "Goalie Loss": "10",
+      "Goalie Tied": "7",
+      "Pct.": ".635"
     },
     {
       "Rank": "-",
       "Team": "Sacred Heart",
-      "Goalie Won": "11",
-      "Goalie Loss": "7",
+      "Goalie Won": "22",
+      "Goalie Loss": "12",
+      "Goalie Tied": "3",
+      "Pct.": ".635"
+    },
+    {
+      "Rank": "16",
+      "Team": "Massachusetts",
+      "Goalie Won": "21",
+      "Goalie Loss": "12",
+      "Goalie Tied": "1",
+      "Pct.": ".632"
+    },
+    {
+      "Rank": "17",
+      "Team": "Penn St.",
+      "Goalie Won": "21",
+      "Goalie Loss": "12",
       "Goalie Tied": "2",
-      "Pct.": ".600"
+      "Pct.": ".629"
+    },
+    {
+      "Rank": "-",
+      "Team": "Wisconsin",
+      "Goalie Won": "21",
+      "Goalie Loss": "12",
+      "Goalie Tied": "2",
+      "Pct.": ".629"
+    },
+    {
+      "Rank": "19",
+      "Team": "Minn. Duluth",
+      "Goalie Won": "22",
+      "Goalie Loss": "13",
+      "Goalie Tied": "1",
+      "Pct.": ".625"
+    },
+    {
+      "Rank": "-",
+      "Team": "St. Thomas (MN)",
+      "Goalie Won": "20",
+      "Goalie Loss": "11",
+      "Goalie Tied": "5",
+      "Pct.": ".625"
+    },
+    {
+      "Rank": "21",
+      "Team": "UConn",
+      "Goalie Won": "18",
+      "Goalie Loss": "11",
+      "Goalie Tied": "5",
+      "Pct.": ".603"
+    },
+    {
+      "Rank": "22",
+      "Team": "Bowling Green",
+      "Goalie Won": "18",
+      "Goalie Loss": "11",
+      "Goalie Tied": "7",
+      "Pct.": ".597"
     },
     {
       "Rank": "23",
-      "Team": "Miami (OH)",
-      "Goalie Won": "12",
-      "Goalie Loss": "8",
-      "Goalie Tied": "2",
-      "Pct.": ".591"
+      "Team": "Boston College",
+      "Goalie Won": "20",
+      "Goalie Loss": "14",
+      "Goalie Tied": "1",
+      "Pct.": ".586"
     },
     {
-      "Rank": "-",
-      "Team": "RIT",
-      "Goalie Won": "13",
-      "Goalie Loss": "9",
-      "Goalie Tied": "0",
-      "Pct.": ".591"
+      "Rank": "24",
+      "Team": "Princeton",
+      "Goalie Won": "16",
+      "Goalie Loss": "12",
+      "Goalie Tied": "3",
+      "Pct.": ".565"
     },
     {
       "Rank": "25",
-      "Team": "New Hampshire",
-      "Goalie Won": "11",
-      "Goalie Loss": "8",
-      "Goalie Tied": "0",
-      "Pct.": ".579"
+      "Team": "Maine",
+      "Goalie Won": "18",
+      "Goalie Loss": "14",
+      "Goalie Tied": "3",
+      "Pct.": ".557"
     },
     {
       "Rank": "26",
-      "Team": "Denver",
-      "Goalie Won": "12",
-      "Goalie Loss": "9",
+      "Team": "Merrimack",
+      "Goalie Won": "18",
+      "Goalie Loss": "15",
       "Goalie Tied": "2",
-      "Pct.": ".565"
+      "Pct.": ".543"
     },
     {
-      "Rank": "-",
-      "Team": "Maine",
-      "Goalie Won": "12",
-      "Goalie Loss": "9",
-      "Goalie Tied": "2",
-      "Pct.": ".565"
+      "Rank": "27",
+      "Team": "Air Force",
+      "Goalie Won": "18",
+      "Goalie Loss": "15",
+      "Goalie Tied": "4",
+      "Pct.": ".541"
     },
     {
       "Rank": "28",
-      "Team": "Holy Cross",
-      "Goalie Won": "10",
-      "Goalie Loss": "8",
+      "Team": "Harvard",
+      "Goalie Won": "16",
+      "Goalie Loss": "14",
       "Goalie Tied": "2",
-      "Pct.": ".550"
+      "Pct.": ".531"
     },
     {
       "Rank": "29",
-      "Team": "Boston U.",
-      "Goalie Won": "11",
-      "Goalie Loss": "9",
-      "Goalie Tied": "1",
-      "Pct.": ".548"
+      "Team": "Miami (OH)",
+      "Goalie Won": "18",
+      "Goalie Loss": "16",
+      "Goalie Tied": "2",
+      "Pct.": ".528"
     },
     {
       "Rank": "30",
-      "Team": "Northeastern",
-      "Goalie Won": "10",
-      "Goalie Loss": "9",
-      "Goalie Tied": "0",
-      "Pct.": ".526"
-    },
-    {
-      "Rank": "31",
-      "Team": "Arizona St.",
-      "Goalie Won": "12",
-      "Goalie Loss": "11",
-      "Goalie Tied": "1",
-      "Pct.": ".521"
-    },
-    {
-      "Rank": "32",
-      "Team": "Air Force",
-      "Goalie Won": "10",
-      "Goalie Loss": "10",
+      "Team": "Boston U.",
+      "Goalie Won": "17",
+      "Goalie Loss": "16",
       "Goalie Tied": "2",
-      "Pct.": ".500"
+      "Pct.": ".514"
     },
     {
       "Rank": "-",
       "Team": "Canisius",
-      "Goalie Won": "9",
-      "Goalie Loss": "9",
+      "Goalie Won": "17",
+      "Goalie Loss": "16",
+      "Goalie Tied": "2",
+      "Pct.": ".514"
+    },
+    {
+      "Rank": "32",
+      "Team": "Clarkson",
+      "Goalie Won": "17",
+      "Goalie Loss": "16",
+      "Goalie Tied": "3",
+      "Pct.": ".514"
+    },
+    {
+      "Rank": "33",
+      "Team": "Holy Cross",
+      "Goalie Won": "18",
+      "Goalie Loss": "17",
+      "Goalie Tied": "2",
+      "Pct.": ".514"
+    },
+    {
+      "Rank": "34",
+      "Team": "Alas. Fairbanks",
+      "Goalie Won": "15",
+      "Goalie Loss": "15",
+      "Goalie Tied": "3",
+      "Pct.": ".500"
+    },
+    {
+      "Rank": "-",
+      "Team": "Lindenwood",
+      "Goalie Won": "15",
+      "Goalie Loss": "15",
+      "Goalie Tied": "0",
+      "Pct.": ".500"
+    },
+    {
+      "Rank": "-",
+      "Team": "Northeastern",
+      "Goalie Won": "17",
+      "Goalie Loss": "17",
+      "Goalie Tied": "1",
+      "Pct.": ".500"
+    },
+    {
+      "Rank": "-",
+      "Team": "RIT",
+      "Goalie Won": "17",
+      "Goalie Loss": "17",
       "Goalie Tied": "2",
       "Pct.": ".500"
     },
     {
-      "Rank": "-",
-      "Team": "Clarkson",
-      "Goalie Won": "11",
-      "Goalie Loss": "11",
-      "Goalie Tied": "0",
-      "Pct.": ".500"
-    },
-    {
-      "Rank": "-",
-      "Team": "Harvard",
-      "Goalie Won": "7",
-      "Goalie Loss": "7",
-      "Goalie Tied": "1",
-      "Pct.": ".500"
-    },
-    {
-      "Rank": "-",
-      "Team": "Massachusetts",
-      "Goalie Won": "10",
-      "Goalie Loss": "10",
-      "Goalie Tied": "0",
-      "Pct.": ".500"
-    },
-    {
-      "Rank": "-",
-      "Team": "Merrimack",
-      "Goalie Won": "10",
-      "Goalie Loss": "10",
-      "Goalie Tied": "0",
-      "Pct.": ".500"
-    },
-    {
-      "Rank": "-",
+      "Rank": "38",
       "Team": "St. Cloud St.",
-      "Goalie Won": "11",
-      "Goalie Loss": "11",
-      "Goalie Tied": "0",
-      "Pct.": ".500"
+      "Goalie Won": "16",
+      "Goalie Loss": "19",
+      "Goalie Tied": "1",
+      "Pct.": ".458"
     },
     {
       "Rank": "39",
-      "Team": "Bemidji St.",
-      "Goalie Won": "9",
-      "Goalie Loss": "10",
-      "Goalie Tied": "3",
-      "Pct.": ".477"
+      "Team": "Colorado Col.",
+      "Goalie Won": "13",
+      "Goalie Loss": "17",
+      "Goalie Tied": "6",
+      "Pct.": ".444"
     },
     {
-      "Rank": "-",
-      "Team": "Colorado Col.",
-      "Goalie Won": "9",
-      "Goalie Loss": "10",
-      "Goalie Tied": "3",
-      "Pct.": ".477"
+      "Rank": "40",
+      "Team": "LIU",
+      "Goalie Won": "14",
+      "Goalie Loss": "18",
+      "Goalie Tied": "1",
+      "Pct.": ".439"
     },
     {
       "Rank": "41",
-      "Team": "Army West Point",
-      "Goalie Won": "8",
-      "Goalie Loss": "10",
-      "Goalie Tied": "5",
-      "Pct.": ".457"
+      "Team": "Robert Morris",
+      "Goalie Won": "15",
+      "Goalie Loss": "20",
+      "Goalie Tied": "3",
+      "Pct.": ".434"
     },
     {
       "Rank": "42",
-      "Team": "Lindenwood",
-      "Goalie Won": "9",
-      "Goalie Loss": "11",
-      "Goalie Tied": "0",
-      "Pct.": ".450"
+      "Team": "Army West Point",
+      "Goalie Won": "12",
+      "Goalie Loss": "17",
+      "Goalie Tied": "6",
+      "Pct.": ".429"
     },
     {
       "Rank": "43",
-      "Team": "Vermont",
-      "Goalie Won": "8",
-      "Goalie Loss": "11",
-      "Goalie Tied": "0",
-      "Pct.": ".421"
-    },
-    {
-      "Rank": "44",
-      "Team": "LIU",
-      "Goalie Won": "8",
-      "Goalie Loss": "12",
-      "Goalie Tied": "1",
-      "Pct.": ".405"
+      "Team": "Bemidji St.",
+      "Goalie Won": "13",
+      "Goalie Loss": "19",
+      "Goalie Tied": "4",
+      "Pct.": ".417"
     },
     {
       "Rank": "-",
-      "Team": "Minnesota",
-      "Goalie Won": "8",
-      "Goalie Loss": "12",
+      "Team": "Colgate",
+      "Goalie Won": "13",
+      "Goalie Loss": "19",
+      "Goalie Tied": "4",
+      "Pct.": ".417"
+    },
+    {
+      "Rank": "45",
+      "Team": "New Hampshire",
+      "Goalie Won": "14",
+      "Goalie Loss": "20",
       "Goalie Tied": "1",
-      "Pct.": ".405"
+      "Pct.": ".414"
     },
     {
       "Rank": "46",
-      "Team": "Colgate",
-      "Goalie Won": "7",
-      "Goalie Loss": "11",
+      "Team": "Arizona St.",
+      "Goalie Won": "14",
+      "Goalie Loss": "21",
+      "Goalie Tied": "1",
+      "Pct.": ".403"
+    },
+    {
+      "Rank": "47",
+      "Team": "Ohio St.",
+      "Goalie Won": "13",
+      "Goalie Loss": "20",
       "Goalie Tied": "2",
       "Pct.": ".400"
     },
     {
-      "Rank": "47",
-      "Team": "Lake Superior St.",
-      "Goalie Won": "8",
-      "Goalie Loss": "13",
+      "Rank": "48",
+      "Team": "Vermont",
+      "Goalie Won": "13",
+      "Goalie Loss": "21",
       "Goalie Tied": "1",
       "Pct.": ".386"
     },
     {
-      "Rank": "48",
-      "Team": "UMass Lowell",
-      "Goalie Won": "8",
-      "Goalie Loss": "13",
-      "Goalie Tied": "0",
-      "Pct.": ".381"
-    },
-    {
       "Rank": "49",
-      "Team": "Ohio St.",
-      "Goalie Won": "7",
-      "Goalie Loss": "12",
-      "Goalie Tied": "1",
-      "Pct.": ".375"
+      "Team": "UMass Lowell",
+      "Goalie Won": "13",
+      "Goalie Loss": "22",
+      "Goalie Tied": "0",
+      "Pct.": ".371"
     },
     {
       "Rank": "50",
       "Team": "Niagara",
-      "Goalie Won": "7",
-      "Goalie Loss": "12",
-      "Goalie Tied": "0",
-      "Pct.": ".368"
+      "Goalie Won": "13",
+      "Goalie Loss": "23",
+      "Goalie Tied": "1",
+      "Pct.": ".365"
     }
   ]
 }

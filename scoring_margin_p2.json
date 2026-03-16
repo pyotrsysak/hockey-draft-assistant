@@ -1,113 +1,113 @@
 {
   "sport": "Men's Ice Hockey",
   "title": "Scoring Margin",
-  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "updated": "Saturday, March 14, 2026 6:03 am - Through games Friday, March 13, 2026",
   "page": 2,
   "pages": 2,
   "data": [
     {
       "Rank": "51",
-      "Team": "Yale",
-      "GM": "16",
-      "Goals": "39",
-      "Opp. Goals": "54",
-      "Margin": "-0.94"
+      "Team": "Stonehill",
+      "GM": "35",
+      "Goals": "88",
+      "Opp. Goals": "118",
+      "Margin": "-0.86"
     },
     {
       "Rank": "52",
-      "Team": "Brown",
-      "GM": "17",
-      "Goals": "40",
-      "Opp. Goals": "60",
-      "Margin": "-1.18"
+      "Team": "Omaha",
+      "GM": "36",
+      "Goals": "95",
+      "Opp. Goals": "129",
+      "Margin": "-0.94"
     },
     {
       "Rank": "53",
-      "Team": "Stonehill",
-      "GM": "20",
-      "Goals": "45",
-      "Opp. Goals": "70",
-      "Margin": "-1.25"
+      "Team": "Rensselaer",
+      "GM": "35",
+      "Goals": "80",
+      "Opp. Goals": "115",
+      "Margin": "-1.00"
     },
     {
       "Rank": "54",
-      "Team": "Vermont",
-      "GM": "19",
-      "Goals": "35",
-      "Opp. Goals": "60",
-      "Margin": "-1.32"
+      "Team": "New Hampshire",
+      "GM": "35",
+      "Goals": "68",
+      "Opp. Goals": "105",
+      "Margin": "-1.06"
     },
     {
       "Rank": "55",
-      "Team": "Alas. Fairbanks",
-      "GM": "19",
-      "Goals": "41",
-      "Opp. Goals": "69",
-      "Margin": "-1.47"
+      "Team": "Yale",
+      "GM": "31",
+      "Goals": "79",
+      "Opp. Goals": "115",
+      "Margin": "-1.16"
     },
     {
       "Rank": "56",
-      "Team": "Robert Morris",
-      "GM": "20",
-      "Goals": "45",
-      "Opp. Goals": "75",
-      "Margin": "-1.50"
+      "Team": "Vermont",
+      "GM": "35",
+      "Goals": "73",
+      "Opp. Goals": "115",
+      "Margin": "-1.20"
     },
     {
       "Rank": "57",
-      "Team": "Rensselaer",
-      "GM": "21",
-      "Goals": "41",
-      "Opp. Goals": "74",
-      "Margin": "-1.57"
+      "Team": "Ferris St.",
+      "GM": "37",
+      "Goals": "91",
+      "Opp. Goals": "138",
+      "Margin": "-1.27"
     },
     {
       "Rank": "58",
       "Team": "Notre Dame",
-      "GM": "20",
-      "Goals": "51",
-      "Opp. Goals": "85",
-      "Margin": "-1.70"
+      "GM": "37",
+      "Goals": "103",
+      "Opp. Goals": "151",
+      "Margin": "-1.30"
     },
     {
       "Rank": "59",
-      "Team": "Ferris St.",
-      "GM": "24",
-      "Goals": "55",
-      "Opp. Goals": "97",
-      "Margin": "-1.75"
+      "Team": "Brown",
+      "GM": "31",
+      "Goals": "63",
+      "Opp. Goals": "119",
+      "Margin": "-1.81"
     },
     {
       "Rank": "60",
-      "Team": "Northern Mich.",
-      "GM": "24",
-      "Goals": "35",
-      "Opp. Goals": "88",
-      "Margin": "-2.21"
+      "Team": "St. Lawrence",
+      "GM": "35",
+      "Goals": "85",
+      "Opp. Goals": "151",
+      "Margin": "-1.89"
     },
     {
       "Rank": "61",
-      "Team": "St. Lawrence",
-      "GM": "22",
-      "Goals": "45",
-      "Opp. Goals": "100",
-      "Margin": "-2.50"
+      "Team": "Mercyhurst",
+      "GM": "37",
+      "Goals": "65",
+      "Opp. Goals": "143",
+      "Margin": "-2.11"
     },
     {
       "Rank": "62",
-      "Team": "Alas. Anchorage",
-      "GM": "18",
-      "Goals": "30",
-      "Opp. Goals": "77",
-      "Margin": "-2.61"
+      "Team": "Northern Mich.",
+      "GM": "34",
+      "Goals": "56",
+      "Opp. Goals": "132",
+      "Margin": "-2.24"
     },
     {
       "Rank": "63",
-      "Team": "Mercyhurst",
-      "GM": "20",
-      "Goals": "26",
-      "Opp. Goals": "87",
-      "Margin": "-3.05"
+      "Team": "Alas. Anchorage",
+      "GM": "33",
+      "Goals": "57",
+      "Opp. Goals": "134",
+      "Margin": "-2.33"
     }
   ]
 }

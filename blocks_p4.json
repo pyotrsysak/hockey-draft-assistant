@@ -1,50 +1,98 @@
 {
   "sport": "Men's Ice Hockey",
   "title": "Blocks",
-  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "updated": "Saturday, March 14, 2026 6:03 am - Through games Friday, March 13, 2026",
   "page": 4,
-  "pages": 16,
+  "pages": 5,
   "data": [
     {
       "Rank": "-",
-      "Name": "Evan Bushy",
-      "Team": "Lake Superior St.",
+      "Name": "Duncan Ramsay",
+      "Team": "Vermont",
       "Cl": "Jr."
     },
     {
       "Rank": "-",
-      "Name": "Evan Bushy",
-      "Team": "Lake Superior St.",
-      "Cl": "Jr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Evan Bushy",
-      "Team": "Lake Superior St.",
-      "Cl": "Jr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Evan Bushy",
-      "Team": "Lake Superior St.",
-      "Cl": "Jr."
-    },
-    {
-      "Rank": "19",
-      "Name": "Brasen Boser",
-      "Team": "Arizona St.",
-      "Cl": "So."
-    },
-    {
-      "Rank": "-",
-      "Name": "Valtteri Piironen",
-      "Team": "Ferris St.",
+      "Name": "Campbell Cichosz",
+      "Team": "Minnesota St.",
       "Cl": "Sr."
     },
     {
-      "Rank": "21",
-      "Name": "Alex Pineau",
-      "Team": "Brown",
+      "Rank": "-",
+      "Name": "Kazimier Sobieski",
+      "Team": "Rensselaer",
+      "Cl": "So."
+    },
+    {
+      "Rank": "-",
+      "Name": "Duncan Ramsay",
+      "Team": "Vermont",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Campbell Cichosz",
+      "Team": "Minnesota St.",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Kazimier Sobieski",
+      "Team": "Rensselaer",
+      "Cl": "So."
+    },
+    {
+      "Rank": "-",
+      "Name": "Duncan Ramsay",
+      "Team": "Vermont",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Campbell Cichosz",
+      "Team": "Minnesota St.",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Kazimier Sobieski",
+      "Team": "Rensselaer",
+      "Cl": "So."
+    },
+    {
+      "Rank": "-",
+      "Name": "Duncan Ramsay",
+      "Team": "Vermont",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Campbell Cichosz",
+      "Team": "Minnesota St.",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Kazimier Sobieski",
+      "Team": "Rensselaer",
+      "Cl": "So."
+    },
+    {
+      "Rank": "37",
+      "Name": "Gavin McCarthy",
+      "Team": "Boston U.",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Mike Brown",
+      "Team": "Lake Superior St.",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "39",
+      "Name": "Austin Oravetz",
+      "Team": "Merrimack",
       "Cl": "Jr."
     },
     {
@@ -54,255 +102,207 @@
       "Cl": "Fr."
     },
     {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Ryder Thompson",
-      "Team": "Miami (OH)",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "-",
-      "Name": "Alex Carr",
-      "Team": "New Hampshire",
-      "Cl": "Fr."
-    },
-    {
-      "Rank": "24",
-      "Name": "Christopher Lie",
-      "Team": "Ferris St.",
+      "Rank": "41",
+      "Name": "Christian Kocsis",
+      "Team": "Mercyhurst",
       "Cl": "So."
     },
     {
       "Rank": "-",
-      "Name": "Ryan Philbrick",
-      "Team": "New Hampshire",
+      "Name": "Noah Ellis",
+      "Team": "Sacred Heart",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "43",
+      "Name": "Tyler Dunbar",
+      "Team": "Union (NY)",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "44",
+      "Name": "Carter Patterson",
+      "Team": "Canisius",
+      "Cl": "So."
+    },
+    {
+      "Rank": "-",
+      "Name": "Kalem Parker",
+      "Team": "Michigan Tech",
       "Cl": "Fr."
     },
     {
       "Rank": "-",
-      "Name": "Ryan Philbrick",
-      "Team": "New Hampshire",
+      "Name": "Nick Williams",
+      "Team": "St. Thomas (MN)",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Gustavs Ozolins",
+      "Team": "Rensselaer",
+      "Cl": "So."
+    },
+    {
+      "Rank": "-",
+      "Name": "Austen May",
+      "Team": "Northeastern",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Quinn Mantei",
+      "Team": "Providence",
       "Cl": "Fr."
     },
     {
       "Rank": "-",
-      "Name": "Ryan Philbrick",
-      "Team": "New Hampshire",
+      "Name": "Ryan Koering",
+      "Team": "Colorado Col.",
+      "Cl": "So."
+    },
+    {
+      "Rank": "-",
+      "Name": "Nick Williams",
+      "Team": "St. Thomas (MN)",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Gustavs Ozolins",
+      "Team": "Rensselaer",
+      "Cl": "So."
+    },
+    {
+      "Rank": "-",
+      "Name": "Austen May",
+      "Team": "Northeastern",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Quinn Mantei",
+      "Team": "Providence",
       "Cl": "Fr."
     },
     {
       "Rank": "-",
-      "Name": "Ryan Philbrick",
-      "Team": "New Hampshire",
+      "Name": "Ryan Koering",
+      "Team": "Colorado Col.",
+      "Cl": "So."
+    },
+    {
+      "Rank": "-",
+      "Name": "Nick Williams",
+      "Team": "St. Thomas (MN)",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Gustavs Ozolins",
+      "Team": "Rensselaer",
+      "Cl": "So."
+    },
+    {
+      "Rank": "-",
+      "Name": "Austen May",
+      "Team": "Northeastern",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Quinn Mantei",
+      "Team": "Providence",
       "Cl": "Fr."
     },
     {
       "Rank": "-",
-      "Name": "Ryan Philbrick",
-      "Team": "New Hampshire",
+      "Name": "Ryan Koering",
+      "Team": "Colorado Col.",
+      "Cl": "So."
+    },
+    {
+      "Rank": "-",
+      "Name": "Nick Williams",
+      "Team": "St. Thomas (MN)",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Gustavs Ozolins",
+      "Team": "Rensselaer",
+      "Cl": "So."
+    },
+    {
+      "Rank": "-",
+      "Name": "Austen May",
+      "Team": "Northeastern",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Quinn Mantei",
+      "Team": "Providence",
       "Cl": "Fr."
     },
     {
       "Rank": "-",
-      "Name": "Ryan Philbrick",
-      "Team": "New Hampshire",
+      "Name": "Ryan Koering",
+      "Team": "Colorado Col.",
+      "Cl": "So."
+    },
+    {
+      "Rank": "-",
+      "Name": "Nick Williams",
+      "Team": "St. Thomas (MN)",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Gustavs Ozolins",
+      "Team": "Rensselaer",
+      "Cl": "So."
+    },
+    {
+      "Rank": "-",
+      "Name": "Austen May",
+      "Team": "Northeastern",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Quinn Mantei",
+      "Team": "Providence",
+      "Cl": "Fr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Ryan Koering",
+      "Team": "Colorado Col.",
+      "Cl": "So."
+    },
+    {
+      "Rank": "-",
+      "Name": "Nick Williams",
+      "Team": "St. Thomas (MN)",
+      "Cl": "Jr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Gustavs Ozolins",
+      "Team": "Rensselaer",
+      "Cl": "So."
+    },
+    {
+      "Rank": "-",
+      "Name": "Austen May",
+      "Team": "Northeastern",
+      "Cl": "Sr."
+    },
+    {
+      "Rank": "-",
+      "Name": "Quinn Mantei",
+      "Team": "Providence",
       "Cl": "Fr."
     }
   ]

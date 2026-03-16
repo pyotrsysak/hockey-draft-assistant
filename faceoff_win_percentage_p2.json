@@ -1,113 +1,113 @@
 {
   "sport": "Men's Ice Hockey",
   "title": "Faceoff win percentage",
-  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "updated": "Saturday, March 14, 2026 6:03 am - Through games Friday, March 13, 2026",
   "page": 2,
   "pages": 2,
   "data": [
     {
       "Rank": "51",
-      "Team": "Boston College",
-      "GM": "18",
-      "FO won": "486",
-      "FO lost": "538",
-      "Pct.": ".475"
+      "Team": "Northern Mich.",
+      "GM": "34",
+      "FO won": "999",
+      "FO lost": "1090",
+      "Pct.": ".478"
     },
     {
       "Rank": "52",
-      "Team": "Massachusetts",
-      "GM": "20",
-      "FO won": "586",
-      "FO lost": "650",
-      "Pct.": ".474"
+      "Team": "Harvard",
+      "GM": "32",
+      "FO won": "960",
+      "FO lost": "1051",
+      "Pct.": ".477"
     },
     {
       "Rank": "53",
-      "Team": "Omaha",
-      "GM": "22",
-      "FO won": "633",
-      "FO lost": "718",
-      "Pct.": ".469"
+      "Team": "Massachusetts",
+      "GM": "34",
+      "FO won": "985",
+      "FO lost": "1080",
+      "Pct.": ".477"
     },
     {
       "Rank": "54",
-      "Team": "Mercyhurst",
-      "GM": "20",
-      "FO won": "552",
-      "FO lost": "637",
-      "Pct.": ".464"
+      "Team": "Boston College",
+      "GM": "35",
+      "FO won": "941",
+      "FO lost": "1047",
+      "Pct.": ".473"
     },
     {
       "Rank": "55",
-      "Team": "Harvard",
-      "GM": "15",
-      "FO won": "442",
-      "FO lost": "515",
-      "Pct.": ".462"
+      "Team": "Omaha",
+      "GM": "36",
+      "FO won": "1014",
+      "FO lost": "1145",
+      "Pct.": ".470"
     },
     {
       "Rank": "56",
-      "Team": "Miami (OH)",
-      "GM": "22",
-      "FO won": "622",
-      "FO lost": "726",
-      "Pct.": ".461"
+      "Team": "Canisius",
+      "GM": "35",
+      "FO won": "979",
+      "FO lost": "1131",
+      "Pct.": ".464"
     },
     {
       "Rank": "57",
-      "Team": "Canisius",
-      "GM": "20",
-      "FO won": "558",
-      "FO lost": "660",
-      "Pct.": ".458"
+      "Team": "Miami (OH)",
+      "GM": "36",
+      "FO won": "1029",
+      "FO lost": "1199",
+      "Pct.": ".462"
     },
     {
       "Rank": "58",
-      "Team": "Yale",
-      "GM": "16",
-      "FO won": "431",
-      "FO lost": "518",
-      "Pct.": ".454"
+      "Team": "Mercyhurst",
+      "GM": "37",
+      "FO won": "982",
+      "FO lost": "1192",
+      "Pct.": ".452"
     },
     {
       "Rank": "59",
-      "Team": "Sacred Heart",
-      "GM": "20",
-      "FO won": "553",
-      "FO lost": "674",
+      "Team": "Yale",
+      "GM": "31",
+      "FO won": "810",
+      "FO lost": "986",
       "Pct.": ".451"
     },
     {
       "Rank": "60",
-      "Team": "Alas. Fairbanks",
-      "GM": "19",
-      "FO won": "551",
-      "FO lost": "673",
-      "Pct.": ".450"
+      "Team": "Sacred Heart",
+      "GM": "37",
+      "FO won": "1001",
+      "FO lost": "1226",
+      "Pct.": ".449"
     },
     {
       "Rank": "61",
-      "Team": "Minnesota",
-      "GM": "21",
-      "FO won": "567",
-      "FO lost": "699",
-      "Pct.": ".448"
+      "Team": "Alas. Anchorage",
+      "GM": "33",
+      "FO won": "887",
+      "FO lost": "1089",
+      "Pct.": ".449"
     },
     {
       "Rank": "62",
-      "Team": "Alas. Anchorage",
-      "GM": "18",
-      "FO won": "504",
-      "FO lost": "631",
-      "Pct.": ".444"
+      "Team": "Minnesota",
+      "GM": "36",
+      "FO won": "974",
+      "FO lost": "1198",
+      "Pct.": ".448"
     },
     {
       "Rank": "63",
       "Team": "St. Lawrence",
-      "GM": "22",
-      "FO won": "605",
-      "FO lost": "761",
-      "Pct.": ".443"
+      "GM": "35",
+      "FO won": "960",
+      "FO lost": "1252",
+      "Pct.": ".434"
     }
   ]
 }

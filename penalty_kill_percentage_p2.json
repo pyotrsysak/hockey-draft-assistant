@@ -1,100 +1,100 @@
 {
   "sport": "Men's Ice Hockey",
   "title": "Penalty Killing Percentage",
-  "updated": "Tuesday, January 13, 2026 8:01 am - Through games Monday, January 12, 2026",
+  "updated": "Saturday, March 14, 2026 6:03 am - Through games Friday, March 13, 2026",
   "page": 2,
   "pages": 2,
   "data": [
     {
       "Rank": "51",
-      "Team": "Northern Mich.",
-      "Opp PPG": "20",
-      "Opp PP Att.": "82",
-      "Pct.": ".756"
+      "Team": "Colorado Col.",
+      "Opp PPG": "29",
+      "Opp PP Att.": "120",
+      "Pct.": ".758"
     },
     {
       "Rank": "52",
-      "Team": "Vermont",
-      "Opp PPG": "15",
-      "Opp PP Att.": "61",
-      "Pct.": ".754"
+      "Team": "Lake Superior St.",
+      "Opp PPG": "30",
+      "Opp PP Att.": "124",
+      "Pct.": ".758"
     },
     {
       "Rank": "53",
-      "Team": "Lake Superior St.",
-      "Opp PPG": "19",
-      "Opp PP Att.": "75",
-      "Pct.": ".747"
+      "Team": "Lindenwood",
+      "Opp PPG": "27",
+      "Opp PP Att.": "110",
+      "Pct.": ".755"
     },
     {
       "Rank": "54",
-      "Team": "Rensselaer",
-      "Opp PPG": "16",
-      "Opp PP Att.": "63",
-      "Pct.": ".746"
+      "Team": "Omaha",
+      "Opp PPG": "33",
+      "Opp PP Att.": "134",
+      "Pct.": ".754"
     },
     {
       "Rank": "55",
-      "Team": "Ferris St.",
-      "Opp PPG": "25",
-      "Opp PP Att.": "98",
-      "Pct.": ".745"
+      "Team": "St. Lawrence",
+      "Opp PPG": "30",
+      "Opp PP Att.": "120",
+      "Pct.": ".750"
     },
     {
       "Rank": "56",
-      "Team": "Alas. Anchorage",
-      "Opp PPG": "16",
-      "Opp PP Att.": "60",
-      "Pct.": ".733"
+      "Team": "Northern Mich.",
+      "Opp PPG": "32",
+      "Opp PP Att.": "124",
+      "Pct.": ".742"
     },
     {
       "Rank": "57",
-      "Team": "St. Cloud St.",
-      "Opp PPG": "18",
-      "Opp PP Att.": "66",
-      "Pct.": ".727"
+      "Team": "Brown",
+      "Opp PPG": "30",
+      "Opp PP Att.": "115",
+      "Pct.": ".739"
     },
     {
       "Rank": "58",
-      "Team": "Brown",
-      "Opp PPG": "17",
-      "Opp PP Att.": "62",
-      "Pct.": ".726"
+      "Team": "Ohio St.",
+      "Opp PPG": "36",
+      "Opp PP Att.": "131",
+      "Pct.": ".725"
     },
     {
       "Rank": "59",
-      "Team": "Omaha",
-      "Opp PPG": "23",
-      "Opp PP Att.": "82",
-      "Pct.": ".720"
+      "Team": "Mercyhurst",
+      "Opp PPG": "32",
+      "Opp PP Att.": "115",
+      "Pct.": ".722"
     },
     {
       "Rank": "60",
-      "Team": "Lindenwood",
-      "Opp PPG": "23",
-      "Opp PP Att.": "79",
-      "Pct.": ".709"
+      "Team": "Wisconsin",
+      "Opp PPG": "28",
+      "Opp PP Att.": "98",
+      "Pct.": ".714"
     },
     {
       "Rank": "61",
-      "Team": "St. Lawrence",
-      "Opp PPG": "21",
-      "Opp PP Att.": "67",
-      "Pct.": ".687"
+      "Team": "Alas. Anchorage",
+      "Opp PPG": "31",
+      "Opp PP Att.": "108",
+      "Pct.": ".713"
     },
     {
       "Rank": "62",
-      "Team": "Minnesota",
-      "Opp PPG": "19",
-      "Opp PP Att.": "57",
-      "Pct.": ".667"
+      "Team": "Vermont",
+      "Opp PPG": "30",
+      "Opp PP Att.": "104",
+      "Pct.": ".712"
     },
     {
       "Rank": "63",
-      "Team": "Mercyhurst",
-      "Opp PPG": "23",
-      "Opp PP Att.": "63",
-      "Pct.": ".635"
+      "Team": "Minnesota",
+      "Opp PPG": "29",
+      "Opp PP Att.": "94",
+      "Pct.": ".691"
     }
   ]
 }
